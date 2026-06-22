@@ -44,5 +44,8 @@ next-env.d.ts
 # generated source data (built at prebuild / deploy time)
 /src/data/json/
 
+# large local database (not for git)
+/data/content.db
+
 
 supabase.txt
