@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book name="Leviticus" abbr="Lev">
+<h>The Day of Atonement</h>
+
+<v id="Lev 16:1"><w m="1" l="1">And</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="2">spoke</w>
+<w m="3" l="4">to</w>
+<pn trans="Mosheh" m="4" l="-">Moses</pn>
+<w m="5" l="6">after</w>
+<w m="6" l="7,8">the death</w>
+<w m="7,8" l="9,10,11">of two sons</w>
+<pn trans="Aharon" m="9" l="12">of Aaron</pn>,
+<w m="10" l="13,14,16">when they approached</w>
+<w m="11" l="19">the presence of</w>
+<pn trans="Yahweh" m="12" l="20">the LORD</pn>,
+<w m="13" l="21">and</w>
+<w m="13" l="22">died</w><note type="variant" covers="l=5,15,17-18">The Septuagint adds "Moses", "to offer", "fire", and "strange" — clarifying details absent in the Hebrew text. The Hebrew text's terser reading is preferred</note><note type="crossref">This refers to the death of Nadab and Abihu in Lev 10:1-2, who offered "strange fire" before the LORD. The Septuagint makes this explicit by adding the word "strange" (ἀλλότριον)</note>.</v>
+
+<v id="Lev 16:2"><w m="1" l="1">And</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="2">said</w>
+<w m="3" l="4">to</w>
+<pn trans="Mosheh" m="4" l="-">Moses</pn>:
+"<divine><w m="5" l="6">Tell</w>
+<w m="6,8" l="7,9,10,11">your brother</w>
+<pn trans="Aharon" m="7" l="8">Aaron</pn>
+<w m="9,10" l="12,13,14">not to come</w>
+<w m="11,12" l="15,16">at any time</w>
+<w m="13" l="17">into</w>
+<w m="14" l="18,19">the Most Holy Place</w><note type="lexical">Hebrew הַקֹּדֶשׁ (ha-qodesh, "the holy [place]"). In this context — behind the veil, before the atonement cover — it refers specifically to the Holy of Holies (קֹדֶשׁ הַקֳּדָשִׁים), the innermost room of the sanctuary where God's presence dwelt</note>,
+<w m="15" l="-">behind</w>
+<w m="16" l="21,22">the veil</w>,
+<w m="17,18" l="23,24">before</w>
+<w m="19" l="25,26">the atonement cover</w>
+<w m="20,21" l="27,28,29">that is on</w>
+<w m="22" l="30,31">the ark</w>,
+<w m="23,24" l="34,35,36">so that he will not die</w>,
+<w m="25" l="38">because</w>
+<w m="26" l="39">in the cloud</w>
+<w m="27" l="40">I appear</w>
+<w m="28" l="41">above</w>
+<w m="29" l="42,43">the atonement cover</w></divine>.<note type="variant" covers="l=5,20,32-33,37">The Septuagint adds "Moses", "inner", "of the testimony", and "in" — expansions that clarify the geography of the sanctuary. The Hebrew text's briefer reading is preferred</note><note type="lexical">The "atonement cover" (כַּפֹּרֶת, kapporet) is the gold lid of the ark of the covenant. It is the place where atonement was made on the Day of Atonement. The Hebrew root connects to kippur (atonement), indicating that this cover is where the blood of atonement was applied. The Septuagint renders it ἱλαστήριον, the same word Paul uses for Jesus in Rom 3:25, presenting Him as the place where atonement is made</note></v>
+
+<v id="Lev 16:3">"<divine><w m="1" l="1">This is how</w>
+<pn trans="Aharon" m="3" l="3">Aaron</pn>
+<w m="2,4" l="2,4">is to come</w>
+<w m="5" l="5,6">into the sanctuary</w>:
+<w m="6,7,8" l="7,8,9,10">with a young bull</w>
+<w m="9" l="11,12">for a sin offering</w>,
+<w m="10" l="13,14">and a ram</w>
+<w m="11" l="15,16">for a burnt offering</w></divine>.</v>
+
+<v id="Lev 16:4">"<divine><w m="4" l="5">He is to wear</w>
+<w m="1,2,3" l="1,2,3,4">the sacred linen tunic</w>,
+<w m="5,6" l="6,7,8">with linen undergarments</w>
+<w m="7,8,9" l="9,10,11,12,13">on his body</w>,
+<w m="10,11,12" l="14,15,16,17">and tie a linen sash</w>,
+<w m="13,14,15" l="18,19,20,21">and put on a linen turban</w>.
+<w m="16,17" l="22,23">These are holy garments</w>,
+<w m="18" l="24">and</w>
+<w m="19,21,22" l="25,26,28,29,31">he must bathe his body</w>
+<w m="20" l="27">with water</w>
+<w m="23" l="32,33">and then</w>
+<w m="23" l="34">wear them</w></divine><note type="lexical">The high priest wears special white linen garments only on the Day of Atonement, distinguishing this day from all others. The linen (בַּד, bad) symbolizes purity</note><note type="variant" covers="l=30">The Septuagint adds "body" (σῶμα) here, absent in the Hebrew text. The Hebrew reading is preferred here</note>.</v>
+
+<v id="Lev 16:5">"<divine><w m="1" l="1,2">And from</w>
+<w m="2" l="3,4">the congregation</w>
+<w m="3" l="5,6">of the sons</w>
+<pn trans="Yisra'el" m="4" l="7">of Israel</pn>
+<w m="5" l="8">he shall take</w>
+<w m="6,7" l="9,10">two male goats</w>
+<w m="8" l="12">from the goats</w>
+<w m="9" l="13,14">for a sin offering</w>,
+<w m="10,11" l="15,16,17">and one ram</w>
+<w m="12" l="18,19">for a burnt offering</w></divine><note type="variant" covers="l=11">The Septuagint adds "from" (ἐξ) here, absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:6">"<divine><w m="1,2" l="1,3">Aaron is to present</w>
+<w m="3" l="4">the</w>
+<w m="4" l="5">bull</w>
+<w m="5" l="6,7,8,9">of the sin offering</w>
+<w m="6,7" l="10">which is for himself</w>,
+<w m="8,9" l="11,12,13,14">and make atonement</w>
+<w m="10,11" l="15,16,17,18">for himself and his household</w></divine><note type="lexical">This is the first occurrence of כִּפֶּר (kippur, "make atonement") in Leviticus 16. The verb's core meaning is to cover, purge, or wipe away impurity — not merely to reconcile. The blood manipulation purges the sanctuary from accumulated contamination, making "make atonement" a fitting and theologically rich rendering</note><note type="variant" covers="l=2">The Septuagint adds "shall bring forward" (προσάξει) here, absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:7">"<divine><w m="1" l="1,2">Then he shall take</w>
+<w m="2" l="3">the</w>
+<w m="3,4" l="4,5">two goats</w>
+<w m="5,6" l="6,7,8">and present them</w>
+<w m="7" l="9">before</w>
+<pn trans="Yahweh" m="8" l="10">the LORD</pn>
+<w m="9" l="12,13">at the entrance</w>
+<w m="10,11" l="14,15,16,17">to the Tent of Meeting</w></divine><note type="variant" covers="l=11">The Septuagint adds "by" (παρὰ) here, absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:8">"<divine><w m="1,2" l="1,2,3">Aaron shall place</w>
+<w m="6" l="-">lots</w>
+<w m="3" l="4">for</w>
+<w m="4,5" l="5,6,7">the two goats</w>,
+<w m="7,8" l="8,9">one lot</w>
+<pn trans="Yahweh" m="9" l="10,11">for the LORD</pn>,
+<w m="10,11" l="12,13,14">and the other lot</w>
+<pn trans="Azazel" m="12" l="15,16">for Azazel</pn></divine><note type="lexical">עֲזָאזֵל (Azazel) appears only in Lev 16:8, 10, 26. The lot is cast "for Yahweh" and "for Azazel" in parallel, suggesting Azazel is a proper name. Debated interpretations: a wilderness figure or demon (per Enochic tradition), a place name, or etymologically "goat of departure" (עֵז + אָזַל). The Septuagint renders it τῷ ἀποπομπαίῳ ("the one sent away"), which influenced the traditional "scapegoat" rendering</note>.</v>
+
+<v id="Lev 16:9">"<divine><w m="1,2" l="1,3">Aaron shall present</w>
+<w m="3,4" l="4,5">the goat</w>
+<w m="5" l="7">on which</w>
+<w m="7,8" l="10,11,12">the lot</w>
+<w m="6" l="8">fell</w>
+<pn trans="Yahweh" m="9" l="13,14">for the LORD</pn>,
+<w m="10,11" l="15,16,17,18">and sacrifice it as a sin offering</w></divine><note type="variant" covers="l=2,6,9">The Septuagint adds "shall bring forward", "on", and "on" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:10">"<divine><w m="1" l="1,2,3">But the goat</w>
+<w m="2" l="5">chosen</w>
+<w m="3,4,5" l="6,8,9,10">by lot</w>
+<pn trans="Azazel" m="6" l="11,12">for Azazel</pn>
+<w m="7" l="13">shall be presented</w>
+<w m="8" l="15">alive</w>
+<w m="9" l="16">before</w>
+<pn trans="Yahweh" m="10" l="17">the LORD</pn>
+<w m="11,12" l="18,19,21">to make atonement over it</w>,
+<w m="13,14" l="22,23,24">by sending it</w>
+<pn trans="Azazel" m="15" l="25,26,27">to Azazel</pn>
+<w m="16" l="30,31,32">into the wilderness</w></divine><note type="lexical">The live goat is not sacrificed but sent away, carrying the sins of the people. This is the "goat for Azazel" — the second movement of atonement, where the sins are removed from the community. The goat is presented alive "before the LORD" even though it is destined for Azazel, emphasizing that the entire ritual is under God's authority</note><note type="variant" covers="l=4,7,14,20,28-29">The Septuagint adds "on", "on", "him", "on", "dismiss", and "him" — absent in the Hebrew text</note>.</v>
+
+<para />
+
+<v id="Lev 16:11">"<divine><w m="1,2" l="1,3">When Aaron presents</w>
+<w m="3" l="4">the</w>
+<w m="4" l="5">bull</w>
+<w m="5" l="6,7,8,9">of the sin offering</w>
+<w m="6,7" l="10,11">which is for himself</w>,
+<w m="8,9" l="12,18,19,20">and makes atonement</w>
+<w m="10,11" l="21,22,23,24">for himself and his household</w>,
+<w m="12,13" l="25,26,27">he shall slaughter</w>
+<w m="14" l="28">the bull</w>
+<w m="15" l="29,30,31,32">of the sin offering</w>
+<w m="16,17" l="33,34">which is for himself</w></divine><note type="variant" covers="l=2,13-17">The Septuagint adds "shall bring forward", "the", "household", "his", "only", and "and" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:12">"<divine><w m="1" l="1,2">Then he shall take</w>
+<w m="2,3" l="3,4">a censer</w>
+<w m="4" l="6">full of coals</w>
+<w m="5" l="7">of fire</w>
+<w m="6" l="8">from</w>
+<w m="7" l="9,10">the altar</w>
+<w m="8" l="11,12">before</w>
+<pn trans="Yahweh" m="9" l="13">the LORD</pn>,
+<w m="10,11" l="14,15,16,17">and fill his hands</w><note type="lexical">Hebrew: מָלֵא חַפְנָיו (male chafnav), literally "fill his palms." This is the standard idiom for taking handfuls — the priest cups both hands to scoop up the incense, creating a vivid image of the priest's hands full of incense</note>
+<w m="12,13,14" l="18,19,20">with finely ground incense</w>,
+<w m="15" l="21,22">and bring it</w>
+<w m="16,17" l="-,24,25">inside the veil</w></divine><note type="variant" covers="l=5,23">The Septuagint adds "full" and "inner" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:13">"<divine><w m="1" l="1,2">He shall put</w>
+<w m="2,3" l="3,4">the incense</w>
+<w m="4" l="5">on</w>
+<w m="5" l="6,7">the fire</w>
+<w m="6" l="8">before</w>
+<pn trans="Yahweh" m="7" l="9">the LORD</pn>,
+<w m="8,9,10" l="10,11,12,13,14,15">so that the cloud of incense</w>
+<w m="11" l="16">covers</w>
+<w m="12" l="17">the atonement cover</w>
+<w m="13" l="18">that is</w>
+<w m="14" l="19">above</w>
+<w m="15" l="20,21">the Testimony</w><note type="lexical">עֵדוּת (edut, "testimony") refers to the two stone tablets of the Ten Commandments kept inside the ark (Exod 25:16, 21). The ark's lid (the atonement cover) is thus "above the Testimony." The term reflects the covenant witness between God and Israel</note>,
+<w m="16,17" l="22,23,24">so that he will not die</w></divine><note type="theological">The cloud of incense creates a protective barrier between the high priest and the divine presence. The incense cloud shields Aaron from the lethal holiness of God's presence — a vivid picture of the danger of approaching God without proper covering</note>.</v>
+
+<v id="Lev 16:14">"<divine><w m="1" l="1,2">And he shall take</w>
+<w m="2,3" l="3,4,5,6,7">some of the blood of the bull</w>,
+<w m="4,5" l="8,9,10,11">and sprinkle it with his finger</w>
+<w m="6,7" l="12">on the front of</w>
+<w m="8" l="13,14">the atonement cover</w>
+<w m="9,10" l="15,16,17,18">on the east side and before</w>
+<w m="11" l="19,20">the atonement cover</w>
+<w m="12,13,14" l="21,22">he shall sprinkle seven times</w>
+<w m="15,16" l="23,24,25">some of the blood</w>
+<w m="17" l="26,27">with his finger</w></divine>.</v>
+
+<v id="Lev 16:15">"<divine><w m="1,2" l="1,2,3">He shall slaughter</w>
+<w m="3" l="4">the goat</w>
+<w m="4" l="5,6,7,8">of the sin offering</w>
+<w m="5,6" l="9,10,11,12">which is for the people</w>,
+<w m="7,8" l="15,16,17">and bring</w>
+<w m="9" l="20">its blood</w>
+<w m="10,11" l="-">behind</w>
+<w m="12" l="22,23">the veil</w>,
+<w m="13,14,15" l="24,25,26,28">and do with its blood</w>
+<w m="16,17" l="29,30,31">as he did</w>
+<w m="18,19" l="32,33,34,35">with the blood of the bull</w>,
+<w m="20,21" l="36,37,38,39,40">and sprinkle it</w>
+<w m="22" l="41">against</w>
+<w m="23" l="42,43">the atonement cover</w>
+<w m="24,25" l="44,45,46,47">and in front of it</w></divine><note type="variant" covers="l=13,14,18,19,21,27">The Septuagint adds "before", "the LORD", "the", "blood", "inner", and "blood" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:16">"<divine><w m="1,2" l="1,2,3">He shall make atonement</w>
+<w m="3" l="4">for the Most Holy Place</w>
+<w m="4,5,6" l="5,6,7,8,9,10">because of the impurities of the Israelites</w>
+<w m="7" l="11,12,13,14,15">and their rebellious acts</w>,
+<w m="8,9" l="16,18,19,20">in regard to all their sins</w>.
+<w m="10,11" l="21,22,23">He shall do the same</w>
+<w m="12,13" l="24,25,26,27">for the Tent of Meeting</w>
+<w m="14,15" l="28,29,30,31">which dwells among them</w>
+<w m="16,17" l="32,34,36">in the midst of their impurities</w></divine><note type="theological">The sanctuary itself needs purification because the sins of the people have contaminated it. The Day of Atonement reverses the accumulation of impurity throughout the year. The tent "dwells with them" — God's presence is in the midst of an unclean people, requiring regular atonement</note><note type="variant" covers="l=17,33,35">The Septuagint adds "all", "midst", and "uncleanness" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:17">"<divine><w m="1,2" l="1,2,3">No one</w>
+<w m="3,4" l="4,5">may be</w>
+<w m="5,6" l="6,7,8,9,10">in the Tent of Meeting</w>
+<w m="7" l="11,12">from the time he goes in</w>
+<w m="8" l="13">to make atonement</w>
+<w m="9" l="14,15,16">in the Most Holy Place</w>
+<w m="10,11" l="17,18,19">until he leaves</w>,
+<w m="12,13" l="20,21,22,23">after he has made atonement for himself</w>
+<w m="14,15" l="24,25,26,27">and his household</w>,
+<w m="16,17,18" l="28,29,30,31">and the whole assembly</w>
+<pn trans="Yisra'el" m="19" l="33">of Israel</pn></divine><note type="variant" covers="l=32">The Septuagint adds "sons" before "Israel," which is absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:18">"<divine><w m="1" l="1,2">Then he shall go out</w>
+<w m="2,3" l="3,4,5">to the altar</w>
+<w m="4,5" l="6,7,8">that is before</w>
+<pn trans="Yahweh" m="6" l="9">the LORD</pn>
+<w m="7,8" l="10,11,13">and make atonement for it</w>,
+<w m="9,10,11" l="14,15,16,17,18,19,20">taking some of the blood of the bull</w>,
+<w m="12,13" l="21,22,23,24,25,26">and some of the blood of the goat</w>,
+<w m="14,15" l="27,28,29">and put it</w>
+<w m="16" l="30,31">on the horns</w>
+<w m="17,18" l="32,33,34">of the altar all around</w></divine><note type="variant" covers="l=12">The Septuagint adds "on" here, absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:19">"<divine><w m="1,2" l="1,2">He shall sprinkle</w>
+<w m="2" l="4">on it</w>
+<w m="3,4" l="5,6,7">some of the blood</w>
+<w m="5" l="8,9">with his finger</w>
+<w m="6,7" l="10">seven times</w>,
+<w m="8,9" l="11,12,13,14,15,16">to cleanse it and consecrate it</w>
+<w m="10,11,12" l="17,18,19,20,21,22">from the uncleanness of the Israelites</w></divine><note type="variant" covers="l=3">The Septuagint adds "on" here, absent in the Hebrew text</note>.</v>
+
+<para />
+
+<v id="Lev 16:20">"<divine><w m="1,2" l="1,2">When he has finished</w>
+<w m="2" l="3">purifying</w>
+<w m="3,4" l="4,5">the Most Holy Place</w>,
+<w m="5,6,7" l="6,8,9,10">the Tent of Meeting</w>,
+<w m="8,9" l="11,13">and the altar</w>,
+<w m="10" l="14">he shall bring forward</w>
+<w m="11,12,13" l="21,22,23,24">the live goat</w></divine><note type="variant" covers="l=7,12,15-20">The Septuagint adds "the", "the", "about", "the", "priests", "cleanse", "and", and "bring forward" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:21">"<divine><w m="1,2" l="1,2,3">Then Aaron shall lay</w>
+<w m="3,4,5" l="4,4,5">both his hands</w>
+<w m="6" l="7">on</w>
+<w m="7,8,9" l="8,9,10,11,12,13">the head of the live goat</w>,
+<w m="10,11" l="14,15,17">and confess over</w>
+<w m="12,13" l="18,18">it all</w>
+<w m="14,15,16" l="19,20,21,22,23">the iniquities of the Israelites</w>
+<w m="17,18,19" l="24,25,26,27,28">and all their rebellious acts</w>
+<w m="20,21" l="29,30,31,32,33">in regard to all their sins</w>,
+<w m="22,23,24" l="34,35,36,37">and put them on</w>
+<w m="25,26" l="38,39,40,41">the head of the goat</w>,
+<w m="27" l="44,45">and send it away</w>
+<w m="28,29" l="46,47,48">by the hand of a man</w>
+<w m="30,31" l="49,50,51,52">appointed for the task into the wilderness</w></divine><note type="lexical">עִתִּי (itti) means "appointed" or "ready" for a specific purpose. The man who leads the live goat into the wilderness is designated for this task</note><note type="variant" covers="l=6,16,42-43">The Septuagint adds "his", "on", "the", and "living" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:22">"<divine><w m="1,2" l="1,2,3,4">The goat shall carry</w>
+<w m="3,4,5" l="6,7,7">on itself all</w>
+<w m="6" l="8,9">their iniquities</w>
+<w m="7,8,9" l="10,11,12">into a solitary place</w>,
+<w m="10,11,12" l="13,14,15,16">and the man shall release the goat</w>
+<w m="13" l="17,18,19">into the wilderness</w></divine><note type="lexical">גְּזֵרָה (gezerah) means a cut-off or uninhabited region, from גָּזַר "to cut off." The Septuagint renders it ἄβατον ("impassable"). The goat carries the sins to a place completely separated from the community</note><note type="variant" covers="l=5">The Septuagint adds "on" here, absent in the Hebrew text</note>.</v>
+
+<para />
+
+<v id="Lev 16:23">"<divine><w m="1,2" l="1,2,3">Then Aaron shall come</w>
+<w m="3,4,5" l="4,5,6,7,8">into the Tent of Meeting</w>,
+<w m="6,7,8" l="9,10,11,12">and take off the garments</w>
+<w m="9,10,11" l="13,14,15,16">of linen he put on</w>
+<w m="12,13,14" l="17,18,19,20,21">before entering the Most Holy Place</w>,
+<w m="15,16" l="22,23,24,25">and leave them there</w></divine>.</v>
+
+<v id="Lev 16:24">"<divine><w m="1,2,3" l="1,2,3,5">He shall bathe his body</w>
+<w m="4" l="6">with water</w>
+<w m="5,6" l="7,8,9">in a holy place</w>,
+<w m="7,8,9" l="10,11,12,14">and put on his own clothes</w>,
+<w m="10" l="15,16">and go out</w>
+<w m="11,12,13" l="17,18,20">and sacrifice his burnt offering</w>
+<w m="14,15,16" l="21,23,24,25">and the people's burnt offering</w>,
+<w m="17" l="26,27">and make atonement</w>
+<w m="18,19" l="28,29,30,31">for himself</w>
+<w m="20" l="32,38">and the people</w></divine><note type="cultural">After completing the sanctuary rituals, Aaron changes out of the special linen garments back into his regular high priestly garments to offer the burnt offerings on the outer altar</note><note type="variant" covers="l=4,13,19,22,33-42">The Septuagint adds "body", "robe", "the", "household", "his", "and", "about", "the", "priests", "as", "about", and "the" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:25">"<divine><w m="1,2" l="1,3">He shall burn</w>
+<w m="3" l="4,5,6,7">the fat of the sin offering</w>
+<w m="4,5" l="8,9,10,11">on the altar</w></divine><note type="variant" covers="l=2">The Septuagint adds "the" here, absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:26">"<divine><w m="1,2" l="1,2,3,4">The man who released</w>
+<w m="3" l="5">the goat</w>
+<pn trans="Azazel" m="4" l="8,9">for Azazel</pn>
+<w m="5,6" l="10,11,12">must wash his clothes</w>
+<w m="7,8,9" l="13,14,15,17">and bathe himself</w>
+<w m="10" l="18">with water</w>,
+<w m="11,12,13" l="19,21,22,23">and afterward he may come</w>
+<w m="14,15" l="-,24,25">into the camp</w></divine><note type="variant" covers="l=6,7,16,20">The Septuagint adds "the", "separated", "body", and "with" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:27">"<divine><w m="1,2,3" l="1,3,4,5,6,7">The bull for the sin offering</w>,
+<w m="4,5,6" l="8,10,11,12,13,14">and the goat for the sin offering</w>,
+<w m="7" l="15">whose</w>
+<w m="8,9,10" l="16,17,18">blood was brought</w>
+<w m="11,12" l="19,20,21,22">to make atonement into the Most Holy Place</w>,
+<w m="13" l="23">must be taken</w>
+<w m="14,15,16" l="25,25,26,27">outside the camp</w>.
+<w m="19,20" l="33,36">Their hides</w>,
+<w m="21,22" l="37,40">flesh</w>,
+<w m="23,24" l="41,44">and dung</w>
+<w m="17,18" l="28,29,31,32">must be burned up</w></divine><note type="lexical">The remains of the sin offerings are burned outside the camp because they have absorbed the impurity of the people's sins. Hebrews 13:11-13 draws on this imagery: Jesus suffered "outside the camp" to sanctify the people through His own blood</note><note type="crossref">Heb 13:11-13 applies this imagery to Jesus, who suffered "outside the camp" to sanctify the people through His own blood</note><note type="variant" covers="l=2,9,24,30,34-35,38-39,42-43">The Septuagint adds "the", "the", "them", "them", "the", "skins", "the", "meat", "the", and "dung" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:28">"<divine><w m="1,2" l="1,2,3,4">The one who burns them</w>
+<w m="3,4" l="5,6,7">must wash his clothes</w>
+<w m="5,6,7" l="8,9,10,12">and bathe himself</w>
+<w m="8" l="13">with water</w>,
+<w m="9,10,11" l="14,16,17,18">and afterward he may come</w>
+<w m="12,13" l="-,19,20">into the camp</w></divine><note type="variant" covers="l=11,15">The Septuagint adds "body" and "with" — absent in the Hebrew text</note>.</v>
+
+<para />
+
+<v id="Lev 16:29">"<divine><w m="1" l="1,2">This is to be</w>
+<w m="2" l="4">for you</w>
+<w m="3,4" l="5,6">a permanent statute</w>:
+<w m="5,6" l="7,8,9,10,11">in the seventh month</w>,
+<w m="7,8" l="12,13,14">on the tenth day of the month</w>,
+<w m="9,10" l="15,16">you shall humble</w>
+<w m="11" l="-">yourselves</w>
+<w m="14,15" l="22,23">and do</w>
+<w m="12,13" l="19,20,21">no work</w>,
+<w m="16" l="24,25">the native</w>
+<w m="17" l="26,27">and the foreigner</w>
+<w m="18,19" l="29,30,31,32">who resides among you</w></divine><note type="cultural">The "seventh month" (Tishrei) and "tenth day" correspond to Yom Kippur, the Day of Atonement, still observed in Judaism as the holiest day of the year. "Humble yourselves" (תְּעַנּוּ) traditionally involves fasting and affliction of the soul</note><note type="variant" covers="l=3,17,18,28">The Septuagint adds "this", "souls", and "proselyte" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:30">"<divine><w m="1" l="2">Because</w>
+<w m="2,3" l="3,4,5">on this day</w>
+<w m="4" l="6">he will make atonement</w>
+<w m="5" l="7,8">for you</w>,
+<w m="6,7" l="9,10">to cleanse you</w>
+<w m="8,9" l="11,13,14,15">from all your sins</w>
+<w m="10" l="16">before</w>
+<pn trans="Yahweh" m="11" l="17">the LORD</pn>,
+<w m="12" l="18,19">and you will be clean</w></divine><note type="variant" covers="l=1,12">The Septuagint adds "in" and "all" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:31">"<divine><w m="1,2" l="-,2,3">It is a Sabbath of complete rest</w>
+<w m="3,4" l="4,5,6">for you</w>,
+<w m="5,6" l="7,8,9">and you shall humble</w>
+<w m="7" l="-">yourselves</w>—<w m="8,9" l="12,13">a permanent statute</w></divine><note type="variant" covers="l=1,10,11">The Septuagint adds "Sabbath", "souls", and "your" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:32">"<divine><w m="2" l="2,3">The priest</w>
+<w m="3,4,5" l="4,5,6,7">who is anointed</w>
+<w m="6,7" l="8,9,10,11">and ordained</w>
+<w m="8,9,10" l="12,14,15">to serve as priest</w>
+<w m="11" l="16">in place of</w>
+<w m="12" l="17,18,19">his father</w>
+<w m="1" l="1">shall make atonement</w>.
+<w m="13" l="20,21">He shall put on</w>
+<w m="14,15,16" l="22,23,24,25">the linen garments</w>,
+<w m="17,18" l="26,27">the sacred garments</w></divine><note type="variant" covers="l=13">The Septuagint adds "hands" here, absent in the Hebrew text</note>,</v>
+
+<v id="Lev 16:33">"<divine><w m="1" l="1,2">and make atonement</w>
+<w m="2,3,4" l="3,4,5,6">for the Most Holy Place</w>,
+<w m="5,6,7" l="7,9,10,11">the Tent of Meeting</w>,
+<w m="8,9" l="12,14">and the altar</w>,
+<w m="10,17" l="15,24">and make atonement</w>
+<w m="11,12" l="16,17,18,19">for the priests</w>
+<w m="13,14" l="20,21,22">and all the people</w>
+<w m="15,16" l="-,23">of the assembly</w></divine><note type="lexical">The Hebrew repeats the verb יְכַפֵּר ("he shall make atonement") twice in this verse — once for the sanctuary items and once for the priests and people. The second instance is carried by the first for English readability, as is standard in translations</note><note type="variant" covers="l=8,13">The Septuagint adds "the" and "the" — absent in the Hebrew text</note>.</v>
+
+<v id="Lev 16:34">"<divine><w m="1,2" l="1,2,3">This is to be</w>
+<w m="3" l="4">for you</w>
+<w m="4,5" l="5,6">a permanent statute</w>:
+<w m="6,7" l="7,8">to make atonement for</w>
+<w m="8,9" l="9,10,11">the Israelites</w>
+<w m="10,11" l="12,14,15,16">for all their sins</w>
+<w m="12,13" l="17,18,19">once a year</w></divine>."
+<w m="14" l="20">And</w>
+<w m="14" l="20">he did</w>
+<w m="15" l="21">as</w>
+<pn trans="Yahweh" m="17" l="23">the LORD</pn>
+<w m="16,18" l="22,24">had commanded</w>
+<pn trans="Mosheh" m="19" l="-">Moses</pn><note type="variant" covers="l=13,25">The Septuagint adds "all" and "Moses" — absent in the Hebrew text. The Hebrew reading is preferred here</note>.</v>
+
+<para />
+
+</book>

@@ -1,0 +1,2477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book name="Genesis" abbr="Gen">
+<h>The Creation</h>
+
+<v id="Gen 1:1">
+<w m="1" l="1,2">In the beginning</w>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="2" l="3">created</w>
+<w m="4,5" l="6,7">the heavens</w>
+<w m="6" l="8">and</w>
+<w m="7" l="9,10">the earth</w>.
+<note type="crossref">"In the beginning" is echoed in John 1:1, "In the beginning was the Word," establishing the parallel between God's creative word and the incarnate Word (Messiah)</note></v>
+
+<v id="Gen 1:2">
+<w m="1,2" l="1,2,3,4">Now the earth was</w>
+<w m="3" l="5">unformed</w>
+<w m="4" l="6,7">and void</w>,
+<w m="5" l="8,9">and darkness</w>
+<w m="6,7" l="10">was over the surface of</w>
+<w m="8" l="11,12">the deep</w>.
+<note type="lexical">Hebrew: פָּנִים (panim), literally "face." When used of water, it means "surface"; when used of land, it means "face" (as in the English expression "face of the earth")</note>
+<note type="idiom">Hebrew: תֹהוּ וָבֹהוּ, a rhyming pair meaning "unformed and empty." The two words together describe the pre-creation state — not yet shaped (unformed) and not yet filled (void). The Septuagint renders it ἀόρατος καὶ ἀκατασκεύαστος ("unseen and unprepared")</note>
+<w m="9" l="13,14">And the Spirit</w>
+<pn trans="Elohim" m="10" l="15">of God</pn>
+<w m="11" l="16">was hovering</w>
+<note type="idiom">Hebrew: מְרַחֶפֶת (merachefet), from the root רָחַף, used only 3× in the OT. The imagery is of a bird brooding or hovering over its nest — God's Spirit is pictured as watching over creation like a mother bird over her young. The Septuagint uses ἐπεφέρετο ("was carried over")</note>
+<w m="12,13" l="17">over the surface of</w>
+<w m="14" l="18,19">the waters</w>.</v>
+
+<v id="Gen 1:3">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine><w m="3,4" l="5,6">Let there be light</w></divine>,”
+<w m="5,6" l="7,8,9">and there was light</w>.</v>
+
+<v id="Gen 1:4">
+<w m="1" l="1">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">saw</w>
+<w m="3,4,5" l="5,6,7">that the light</w>
+<w m="6" l="8">was good</w>,
+<w m="7" l="9">and</w>
+<pn trans="Elohim" m="8" l="11,12">God</pn>
+<w m="7" l="10">separated</w>
+<w m="9,10" l="13,14,15,16">the light</w>
+<w m="11" l="17,18,19">from</w>
+<w m="12" l="20,21">the darkness</w>.</v>
+
+<v id="Gen 1:5">
+<w m="1" l="1">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">called</w>
+<w m="3" l="5,6">the light</w>
+“<w m="4" l="7">day</w>,”
+<w m="5" l="8,9,10">and the darkness</w>
+<w m="6" l="11">He called</w>
+“<w m="7" l="12">night</w>.”
+<w m="8" l="13,14">And there was</w>
+<w m="9" l="15">evening</w>,
+<w m="10" l="16,17">and there was</w>
+<w m="11" l="18">morning</w>—<w m="12,13" l="19,20">day one</w><note type="lexical">Hebrew uses the cardinal number אֶחָד ("one") rather than the ordinal ("first") used for days 2-6. This may simply reflect that there is no "first" until there is a "second," though some see it as emphasizing the unity and completeness of the opening day</note>.</v>
+
+<para />
+
+<v id="Gen 1:6">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="3" l="5">Let there be</w>
+<w m="4" l="6">a vault</w>
+<note type="lexical">Hebrew: רָקִיעַ, from the root רָקַע ("to beat out, stamp"). The Septuagint translates it στερέωμα ("solidity, firmament"). The imagery is of a solid vault or dome stretched over the earth, separating the waters above from the waters below</note>
+<w m="5" l="7,8">between</w>
+<w m="6" l="9,10">the waters</w>,
+<w m="7" l="11,12">and let it</w>
+<w m="8" l="13">separate</w>
+<w m="10" l="16">the waters</w>
+<w m="9" l="14,15">from</w>
+<w m="11" l="17,18">the waters</w></divine>.”
+<note type="variant" covers="l=19-21">The Septuagint adds "καὶ ἐγένετο οὕτως" ("and it was so") at the end of v.6, absent in the Hebrew text. The Hebrew text reserves this formula for v.7</note></v>
+
+<v id="Gen 1:7">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">made</w>
+<w m="3,4" l="5,6">the vault</w>
+<w m="5" l="7,8">and separated</w>
+<note type="variant" covers="l=9-10">The Septuagint repeats "ὁ θεὸς" ("God") before "separated," absent in the Hebrew text</note>
+<note type="idiom" covers="m=6;l=11-12">Hebrew: בֵּין...וּבֵין (between...and between), a distributive pair meaning "between X and Y" or "X from Y." With the verb "separated," the first בֵּין is part of the verb's meaning and וּבֵין carries the sense "from"</note>
+<w m="7" l="13,14">the waters</w>
+<w m="8" l="15,16">which</w>
+<w m="9" l="17">were beneath</w>
+<w m="10" l="18,19">the vault</w>
+<w m="11" l="20,21,22">from</w>
+<w m="12" l="23,24">the waters</w>
+<w m="13" l="25">which</w>
+<w m="14" l="26">were above</w>
+<w m="15" l="27,28">the vault</w>.
+<w m="16,17" l="-">And it was so</w>.</v>
+
+<v id="Gen 1:8">
+<w m="1" l="1">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">called</w>
+<w m="3" l="5,6">the vault</w>
+“<w m="4" l="7">sky</w>.”
+<note type="variant" covers="l=9-14">The Septuagint adds "καὶ εἶδεν ὁ θεὸς ὅτι καλόν" ("and God saw that it was good") at this point, absent in the Hebrew text. The Hebrew text's omission of the "good" formula on day 2 is likely intentional, as the work of separation begun on day 2 is not complete until day 3</note>
+<w m="5" l="8,15">And there was</w>
+<w m="6" l="16">evening</w>,
+<w m="7" l="17,18">and there was</w>
+<w m="8" l="19">morning</w>—<w m="9,10" l="20,21">the second day</w>.</v>
+
+<para />
+
+<v id="Gen 1:9">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="4" l="6,7">Let the waters</w>
+<w m="3" l="5">be gathered</w>
+<w m="5" l="9">under</w>
+<w m="6" l="10,11">the sky</w>
+<w m="7" l="12">to</w>
+<w m="8,9" l="13,14">one place</w>,
+<w m="10" l="15,16">and let</w>
+<w m="11" l="17,18">the dry land</w>
+<w m="-" l="-">appear</w></divine>.”
+<w m="12,13" l="19,20,21">And it was so</w>.
+<note type="variant" covers="l=8,22-37">The Septuagint expands "and it was so" into a full fulfillment narrative: "and the waters were gathered under the sky to their gathering places, and the dry land appeared." The Hebrew text preserves the more concise formula. The Septuagint also adds an article (τὸ) before "waters" that has no Hebrew equivalent</note></v>
+
+<v id="Gen 1:10">
+<w m="1" l="1">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">called</w>
+<w m="3" l="5,6">the dry land</w>
+“<w m="4" l="7">earth</w>,”
+<w m="5" l="8,9,10">and the gathering</w>
+<w m="6" l="11,12">of waters</w>
+<w m="7" l="13">He called</w>
+“<w m="8" l="14">seas</w>.”
+<w m="9" l="15">And</w>
+<pn trans="Elohim" m="10" l="17,18">God</pn>
+<w m="9" l="16">saw</w>
+<w m="11" l="19">that</w>
+<w m="12" l="20">it was good</w>.</v>
+
+<v id="Gen 1:11">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="3" l="-">Let</w>
+<w m="4" l="6,7">the earth</w>
+<w m="3" l="5">bring forth</w>
+<w m="5" l="8">plant life</w>:
+<w m="6" l="9">plants</w>
+<w m="7" l="10">bearing</w>
+<w m="8" l="11">seed</w>,
+<w m="9,10" l="14,18,19">and fruit trees</w>
+<w m="11" l="20">bearing</w>
+<w m="12" l="21">fruit</w>
+<w m="13" l="28,29">each according to its kind</w>,
+<w m="14" l="22">with</w>
+<w m="15" l="23,24,25">their seed</w>
+<w m="16" l="26,27">in them</w>
+<w m="17,18" l="30,31,32">on the earth</w></divine>.”
+<note type="variant" covers="l=12-13,15-17">The Septuagint adds "κατὰ γένος" ("according to kind") after "seed" and "καὶ καθ᾿ ὁμοιότητα" ("and according to likeness") after the first "according to kind," neither of which appear in the Hebrew text. The Hebrew text has only one "according to its kind" (after "fruit")</note>
+<w m="19,20" l="33,34,35">And it was so</w>.</v>
+
+<v id="Gen 1:12">
+<w m="1" l="1">So</w>
+<w m="2" l="3,4">the earth</w>
+<w m="1" l="2">brought forth</w>
+<w m="3" l="5">plant life</w>:
+<w m="4" l="6">plants</w>
+<w m="5" l="7">bearing</w>
+<w m="6" l="8">seed</w>
+<w m="7" l="9,10">each according to its kind</w>,
+<w m="8" l="14,15">and trees</w>
+<w m="9" l="17">bearing</w>
+<w m="10" l="18">fruit</w>
+<w m="11" l="19">with</w>
+<w m="12" l="20,21,22">their seed</w>
+<w m="13" l="23,24">in them</w>
+<w m="14" l="25,26">each according to its kind</w>.
+<note type="variant" covers="l=11-13,16,27-29">The Septuagint adds "and according to likeness" after the first "according to kind," "fruitful" before the participle, and "on the earth" at the end, all absent in the Hebrew text</note>
+<w m="15" l="30">And</w>
+<pn trans="Elohim" m="16" l="32,33">God</pn>
+<w m="15" l="31">saw</w>
+<w m="17" l="34">that</w>
+<w m="18" l="35">it was good</w>.</v>
+
+<v id="Gen 1:13">
+<w m="1" l="1,2">And there was</w>
+<w m="2" l="3">evening</w>,
+<w m="3" l="4,5">and there was</w>
+<w m="4" l="6">morning</w>—<w m="5,6" l="7,8">the third day</w>.</v>
+
+<para />
+
+<v id="Gen 1:14">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="3" l="5">Let there be</w>
+<w m="4" l="6">lights</w>
+<w m="5" l="7,8,9">in the vault</w>
+<w m="6" l="10,11">of the heavens</w>
+<w m="7" l="16,17">to distinguish</w>
+<w m="8" l="18,19">between</w>
+<w m="9" l="20,21">the day</w>
+<w m="10" l="22,23,24">and</w>
+<w m="11" l="25,26">the night</w>,
+<w m="12" l="27,28">and let them be</w>
+<w m="13" l="29,30">for signs</w>
+<w m="14" l="31,32,33">and for appointed times</w><note type="lexical">Hebrew: מוֹעֲדִים (mo'adim), from the root יָעַד ("to appoint, designate"). These are not just seasons of the year (spring, summer, etc.) but appointed times — festivals, sacred assemblies, and designated occasions. The same word is used throughout Leviticus 23 for the appointed festivals of Israel</note>,
+<w m="15" l="34,35,36">and for days</w>,
+<w m="16" l="37,38,39">and years</w></divine>,
+<note type="variant" covers="l=12-15">The Septuagint adds "for illumination of the earth" after "in the vault of the heavens," absent in the Hebrew text</note></v>
+
+<v id="Gen 1:15">
+“<divine>
+<w m="1" l="1,2">And let them serve</w>
+<w m="2" l="3,4">as lights</w>
+<w m="3" l="5,6,7">in the vault</w>
+<w m="4" l="8,9">of the heavens</w>
+<w m="5" l="10,11">to shine</w>
+<w m="6" l="12">upon</w>
+<w m="7" l="13,14">the earth</w></divine>.”
+<w m="8,9" l="15,16,17">And it was so</w>.</v>
+
+<v id="Gen 1:16">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">made</w>
+<w m="3,4" l="5,6">two</w>
+<w m="5,6" l="7,8,9">great lights</w>:
+<w m="7,8,9" l="10,11,12,13">the greater light</w>
+<w m="10" l="14,15">to rule</w>
+<w m="11" l="16,17">the day</w>,
+<w m="12,13,14" l="18,19,20,21,22">and the lesser light</w>
+<w m="15" l="23,24">to rule</w>
+<w m="16" l="25,26">the night</w>—<w m="17,18" l="27,28,29">and the stars</w>.</v>
+
+<v id="Gen 1:17">
+<w m="1" l="1,2">Then</w>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="-">set</w>
+<w m="2" l="3">them</w>
+<w m="4" l="6,7,8">in the vault</w>
+<w m="5" l="9,10">of the heavens</w>
+<w m="6" l="11,12">to shine</w>
+<w m="7" l="13">upon</w>
+<w m="8" l="14,15">the earth</w>,</v>
+
+<v id="Gen 1:18">
+<w m="1" l="1,2">to govern</w>
+<w m="2" l="3,4">the day</w>
+<w m="3" l="5,6,7">and the night</w>,
+<w m="4" l="8,9">and to separate</w>
+<w m="6" l="12,13">the light</w>
+<w m="7" l="14,15,16">from</w>
+<w m="8" l="17,18">the darkness</w>.
+<note type="idiom" covers="m=5;l=10-11">Same distributive pair as in 1:7 — Hebrew בֵּין...וּבֵין ("between...and between") used with "separate" to mean "X from Y"</note>
+<w m="9" l="19,20">And</w>
+<pn trans="Elohim" m="10" l="21,22">God</pn>
+<w m="9" l="-">saw</w>
+<w m="11" l="23">that</w>
+<w m="12" l="24">it was good</w>.</v>
+
+<v id="Gen 1:19">
+<w m="1" l="1,2">And there was</w>
+<w m="2" l="3">evening</w>,
+<w m="3" l="4,5">and there was</w>
+<w m="4" l="6">morning</w>—<w m="5,6" l="7,8">the fourth day</w>.</v>
+
+<para />
+
+<v id="Gen 1:20">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="4" l="6,7">Let the waters</w>
+<w m="3" l="5">swarm with</w>
+<w m="5,6,7" l="8,9,10">living beings</w><note type="lexical">Hebrew: נֶפֶשׁ חַיָּה (nephesh chayyah), literally "living soul" or "living breathing-creature." נֶפֶשׁ refers to a breathing being with vitality, not merely a "creature." The same term is used of mankind in Gen 2:7 ("a living being"), underscoring the shared animating breath of life across all creatures</note>,
+<w m="8" l="11,12">and let birds</w>
+<w m="9" l="13">fly</w>
+<w m="10" l="14">above</w>
+<w m="11" l="15,16">the earth</w>
+<w m="12,13" l="17">across</w>
+<w m="14" l="18,19">the vault</w>
+<w m="15" l="20,21">of the heavens</w></divine>.”
+<note type="variant" covers="l=22-24">The Septuagint adds "καὶ ἐγένετο οὕτως" ("and it was so") at the end of v.20, absent in the Hebrew text</note></v>
+
+<v id="Gen 1:21">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">created</w>
+<w m="3,4,5" l="5,6,7,8">the great sea creatures</w>
+<note type="lexical">Hebrew: הַתַּנִּינִים, from תַּנִּין (sea monster, dragon, serpent). The Septuagint renders it κήτη ("large sea creatures"). The term is used elsewhere for dragons (e.g. Isa 27:1) and Egypt (Ezek 29:3)</note>
+<w m="6" l="9">and</w>
+<w m="7,8,9" l="10,11,12">every living being</w>
+<w m="10" l="13">that moves</w>,
+<w m="11" l="14">with which</w>
+<w m="13" l="16,17">the waters</w>
+<w m="12" l="15">swarmed</w>
+<w m="14" l="18,19,20">according to their kinds</w>,
+<w m="15,16" l="21,22">and every</w>
+<w m="18" l="24">winged</w>
+<w m="17" l="23">bird</w>
+<w m="19" l="25,26">according to its kind</w>.
+<w m="20" l="27,28">And</w>
+<pn trans="Elohim" m="21" l="29,30">God</pn>
+<w m="20" l="-">saw</w>
+<w m="22" l="31">that</w>
+<w m="23" l="32">it was good</w>.</v>
+
+<v id="Gen 1:22">
+<w m="1" l="1,2">Then</w>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="-">blessed</w>
+<w m="2" l="3">them</w>,
+<w m="4" l="6">saying</w>:
+“<divine>
+<w m="5" l="7">Be fruitful</w>
+<w m="6" l="8,9">and multiply</w>,
+<w m="7" l="10,11">and fill</w>
+<w m="8" l="12">the</w>
+<w m="9" l="13">waters</w>
+<w m="10" l="14,15,16">in the seas</w>,
+<w m="11" l="17,18,19">and let birds</w>
+<w m="12" l="20">multiply</w>
+<w m="13" l="21,22,23">on the earth</w></divine>.”</v>
+
+<v id="Gen 1:23">
+<w m="1" l="1,2">And there was</w>
+<w m="2" l="3">evening</w>,
+<w m="3" l="4,5">and there was</w>
+<w m="4" l="6">morning</w>—<w m="5,6" l="7,8">the fifth day</w>.</v>
+
+<para />
+
+<v id="Gen 1:24">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="4" l="6,7">Let the earth</w>
+<w m="3" l="5">bring forth</w>
+<w m="6" l="9">living</w>
+<w m="5" l="8">beings</w>
+<w m="7" l="10,11">according to their kinds</w>:
+<w m="8" l="12">livestock</w>,
+<w m="9" l="13,14">crawling creatures</w>,
+<w m="10,11" l="15,16,17,18">and wild animals</w>
+<w m="12" l="19,20">according to their kinds</w></divine>.”
+<w m="13,14" l="21,22,23">And it was so</w>.</v>
+
+<v id="Gen 1:25">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">made</w>
+<w m="3" l="5">the</w>
+<w m="4,5" l="6,7,8">wild animals</w>
+<w m="6" l="9,10">according to their kinds</w>,
+<w m="7" l="11">and</w>
+<w m="8" l="12,13">the livestock</w>
+<w m="9" l="14,15">according to their kinds</w>,
+<w m="10" l="16">and</w>
+<w m="11" l="17">everything</w>
+<w m="12,13" l="18,19,20,21">that crawls on the ground</w>
+<w m="14" l="22,23,24">according to its kind</w>.
+<w m="15" l="25,26">And</w>
+<pn trans="Elohim" m="16" l="27,28">God</pn>
+<w m="15" l="-">saw</w>
+<w m="17" l="29">that</w>
+<w m="18" l="30">it was good</w>.</v>
+
+<para />
+
+<v id="Gen 1:26">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="3" l="5">Let Us make</w>
+<w m="4" l="6">mankind</w>
+<note type="idiom">Hebrew: אָדָם (adam), used here collectively for humanity/mankind, not a personal name. The Septuagint renders it ἄνθρωπον ("human")</note>
+<w m="5" l="8,9">in Our image</w>,
+<w m="6" l="10,12">after Our likeness</w>,
+<w m="7" l="13,14">and let them rule</w>
+<w m="8" l="15,16">over the fish</w>
+<w m="9" l="17,18">of the sea</w>,
+<w m="10" l="19,20,21">and over the birds</w>
+<w m="11" l="22,23">of the sky</w>,
+<w m="12" l="24,25,26">and over the livestock</w>,
+<w m="13,14" l="27,28,29,30">and over all the earth</w>,
+<w m="15,16,17" l="31,32,33,34,35,36">and over every crawling creature</w>
+<w m="18" l="37">that crawls</w>
+<w m="19" l="38,39">upon the earth</w></divine>.”
+<note type="theological">The plural "Let us make...in our image" has been understood in several ways: (1) God addressing a heavenly court (cf. 1 Kgs 22:19, Job 38:4-7), (2) a plural of majesty or deliberation, (3) an early hint of the Trinity. The earliest Christian writers saw here a Trinitarian foreshadowing. The translation preserves the plural faithfully without resolving the ambiguity</note>
+<note type="variant" covers="l=7,11">The Septuagint lacks the explicit pronoun "our" with "likeness," reading only "according to likeness" rather than "according to our likeness," though it includes it with "image"</note></v>
+
+<v id="Gen 1:27">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">created</w>
+<w m="3,4" l="5,6">mankind</w>
+<w m="5" l="8">in His image</w>;<br />
+<w m="6" l="-">in the image</w>
+<w m="7" l="9">of God</w>
+<w m="8,9" l="10,11">He created him</w>;<br />
+<w m="10" l="12">male</w>
+<w m="11" l="13,14">and female</w>
+<w m="12,13" l="15,16">He created them</w>.
+<note type="crossref">Jesus cites this verse in Mark 10:6 and Matt 19:4, affirming the creation of male and female as the foundation for marriage. The "image of God" is echoed in Col 3:10 and James 3:9</note>
+<note type="literary">This verse exhibits a chiastic poetic structure: A (created) B (mankind) C (image) | C' (image of God) B' (created him) A' (created) | D (male and female) A'' (created them). The threefold repetition of "created" emphasizes God as the sole actor, while the parallel image clauses frame mankind as God's crowning work</note>
+<note type="variant" covers="l=7">The Septuagint lacks the preposition "κατ᾿" before the second "εἰκόνα," reading simply "ἐποίησεν αὐτόν" without "in the image of God He created him" as a separate clause. The Hebrew text has the full chiastic repetition</note></v>
+
+<v id="Gen 1:28">
+<w m="1" l="1,2">Then</w>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="-">blessed</w>
+<w m="2" l="3">them</w>,
+<w m="4,6" l="6">and said</w>
+<w m="5" l="-">to them</w>,
+“<divine>
+<w m="7" l="7">Be fruitful</w>
+<w m="8" l="8,9">and multiply</w>,
+<w m="9" l="10,11">and fill</w>
+<w m="10" l="12">the</w>
+<w m="11" l="13">earth</w>
+<w m="12" l="14,15,16">and subdue it</w>;
+<w m="13" l="17,18">and rule</w>
+<w m="14" l="19,20">over the fish</w>
+<w m="15" l="21,22">of the sea</w>,
+<w m="16" l="23,24,25">and over the birds</w>
+<w m="17" l="26,27">of the sky</w>,
+<w m="18" l="28,29">and over every</w>
+<w m="19,20" l="36,37,38,39,40,41">living being that moves</w>
+<w m="21" l="42">upon</w>
+<w m="22" l="43,44">the earth</w></divine>.”
+<note type="variant" covers="l=30-35">The Septuagint expands "every living being that moves" with "the cattle" and "and all the earth," both absent in the Hebrew text</note></v>
+
+<v id="Gen 1:29">
+<w m="1" l="1">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="3" l="5">Behold</w>,
+<w m="4" l="6">I have given</w>
+<w m="5" l="7">you</w>
+<w m="6,7,8" l="8,9">every plant</w>
+<w m="9,10" l="10,11,12">bearing seed</w>,
+<w m="11" l="13,14">that</w>
+<w m="12,13" l="15">is on the face of</w>
+<w m="14,15" l="16,17,18">all the earth</w>,
+<w m="16,17,18" l="19,20,21">and every tree</w>
+<w m="19,20" l="22,23,24,25">that has</w>
+<w m="21,22,23,24" l="26,27,28">seed-bearing fruit in it</w>—<w m="25" l="29">for you</w>
+<w m="26" l="30">it will be</w>
+<w m="27" l="31,32">food</w></divine>,
+<note type="idiom">Hebrew: פְּרִי־ עֵץ זֹרֵ֣עַ זָ֑רַע, literally "fruit-tree bearing seed." The Hebrew links "fruit" and "tree" as a single unit (a grammatical pairing called a construct chain). Since the context already mentions "every tree," the focus falls on the fruit that the trees bear</note></v>
+
+<v id="Gen 1:30">
+“<divine>
+<w m="1,2,3" l="1,2,3,4,5,6">And to every wild animal</w>,
+<w m="4,5,6" l="7,8,9,10,11,12">and to every bird of the sky</w>,
+<w m="7,8" l="13,14,15,16,17">and to every creature</w>
+<w m="9,10" l="18,19,20">that moves on the earth</w>—<w m="11" l="21">that</w>
+<w m="12" l="22,23,24">has in it</w>
+<w m="13,14" l="25,26">the breath of life</w>—<w m="-" l="-">I have given</w>
+<note type="idiom">The verb "I have given" (נָתַ֫תִּי) is implied from v.29, governing both the plants for humans and the plants for animals</note>
+<w m="15,16,17,18" l="27,28,29">every green plant</w>
+<w m="19" l="30,31">for food</w></divine>.”
+<w m="20,21" l="32,33,34">And it was so</w>.</v>
+
+<v id="Gen 1:31">
+<w m="1" l="1">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">saw</w>
+<w m="3,4,5,6" l="5,6,7,8">all that He had made</w>,
+<w m="7" l="9,10">and behold</w>,
+<w m="8,9" l="11,12">it was very good</w>.
+<w m="10" l="13,14">And there was</w>
+<w m="11" l="15">evening</w>,
+<w m="12" l="16,17">and there was</w>
+<w m="13" l="18">morning</w>—<w m="14,15" l="19,20">the sixth day</w>.</v>
+
+<para />
+
+<v id="Gen 2:1">
+<w m="1" l="1">So</w>
+<w m="2" l="3,4">the heavens</w>
+<w m="3" l="5,6,7">and the earth</w>
+<w m="1" l="2">were completed</w>,
+<w m="4,5" l="8,9,10,11,12">and all their array</w><note type="lexical">Hebrew: צְבָאָם (tseva'am), literally "their host/army." The word describes the full ordered multitude of everything in the heavens and on the earth. The term "array" captures this sense without the military overtones "host" carries in modern English</note>.</v>
+
+<v id="Gen 2:2">
+<w m="1" l="1">By</w>
+<w m="3,4" l="-">the seventh day</w><note type="variant" covers="l=5-9">The Septuagint reads "on the sixth day" instead of "by the seventh day." This is likely a smoothing change to avoid implying that God was still working on the Sabbath. The Hebrew reading is followed here</note>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">had finished</w>
+<w m="5" l="10,11,12">His work</w>
+<w m="6,7" l="13,14">that He had done</w>,
+<w m="8" l="15">and</w>
+<w m="9,10" l="17,18,19,20">on the seventh day</w>
+<w m="8" l="16">He rested</w>
+<w m="11,12" l="21,22,23,24,25">from all His work</w>
+<w m="13,14" l="26,27">that He had done</w>.</v>
+
+<v id="Gen 2:3">
+<w m="1" l="1">Then</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="2">blessed</w>
+<w m="3,4,5" l="5,6,7,8">the seventh day</w>
+<w m="6,7" l="9,10,11">and made it holy</w>,
+<w m="8" l="12">because</w>
+<w m="9,10" l="13,14,15">on it He rested</w>
+<w m="11,12" l="16,17,18,19,20">from all the work</w>
+<w m="13,14,15,16" l="-">that God had created to accomplish</w><note type="idiom" covers="m=13-16">Hebrew literally says, "which God created to do/make." The phrase gathers God's whole creative activity into one expression — the work He created and then completed</note><note type="variant" covers="l=21-25">The Septuagint reads "which God began to do," whereas the Hebrew reads "which God created to do." The Hebrew reading is followed here</note>.</v>
+
+<para />
+
+<h>The Generations of the Heavens and the Earth</h>
+
+<v id="Gen 2:4">
+<w m="1,2" l="1,4">This is the account</w><note type="lexical">Hebrew: תּוֹלְדוֹת (toledot), literally "generations." In Genesis this word functions as a heading formula introducing the account or history that follows, not only a list of descendants</note>
+<note type="variant" covers="l=2-3">The Septuagint adds "the book of" before "account/generations," absent in the Hebrew text</note>
+<w m="3" l="5">of the heavens</w>
+<w m="4" l="6,7">and the earth</w>
+<w m="5" l="8,9">when they were created</w>,
+<w m="6" l="10,11">when the</w>
+<pn trans="Yahweh" m="8" l="-">LORD</pn><note type="lexical">Hebrew: יְהוָה (YHWH), the personal name of God. English translations traditionally render it as "LORD" rather than pronouncing the name directly. Here it is paired with אֱלֹהִים (Elohim, "God")</note>
+<pn trans="Elohim" m="9" l="13,14">God</pn>
+<w m="7" l="12">made</w>
+<w m="10" l="15,16">the earth</w>
+<w m="11" l="17,18,19">and the heavens</w>.</v>
+
+<v id="Gen 2:5">
+<w m="1,2,3" l="1,2,3,4">Now no shrub of the field</w>
+<w m="4,5" l="5,6,7">had yet appeared</w>
+<w m="6" l="8,9,10">on the earth</w>,
+<w m="7,8,9" l="11,12,13,14">and no plant of the field</w>
+<w m="10,11" l="15,16,17">had yet sprouted</w>,
+<w m="12" l="19">for the</w>
+<pn trans="Yahweh" m="15" l="-">LORD</pn>
+<pn trans="Elohim" m="16" l="21,22">God</pn>
+<w m="13,14" l="18,20">had not sent rain</w>
+<w m="17,18" l="23,24,25">on the earth</w>,
+<w m="19,20" l="26,27,28,29">and there was no man</w>
+<w m="21,22,23" l="30,31,32">to cultivate the ground</w>.</v>
+
+<v id="Gen 2:6">
+<w m="1" l="1,2">But a stream</w><note type="lexical">Hebrew: אֵד (ed), a rare word of debated meaning. It has been understood as "mist," "stream," or subterranean water flow. The context — rising from the earth and watering the ground — favors the sense of a stream or underground flow</note>
+<w m="2" l="3">rose</w>
+<w m="3,4" l="4,5,6">from the earth</w>
+<w m="5,6" l="7,8">and watered</w>
+<w m="7,8,9" l="9,10,11,12,13">the whole surface of the ground</w>.</v>
+
+<v id="Gen 2:7">
+<w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="-">LORD</pn>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="1" l="2">formed</w>
+<w m="4,5" l="5,6">the man</w><note type="idiom">Hebrew: אָדָם (adam, "man/human") is related by sound to אֲדָמָה (adamah, "ground/soil"), creating a wordplay: the man is formed from the ground</note>
+<w m="6,7,8" l="7,8,9,10">from the dust of the ground</w>,
+<w m="9" l="11">and</w>
+<w m="9" l="12">breathed</w>
+<w m="11,12" l="17,18">the breath of life</w>
+<w m="10" l="13,14,15,16">into his nostrils</w>,
+<w m="13" l="19">and</w>
+<w m="14" l="21,22">the man</w>
+<w m="13" l="20">became</w>
+<w m="15,16" l="23,24,25">a living being</w>.</v>
+
+<v id="Gen 2:8">
+<w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">planted</w>
+<w m="4" l="6">a garden</w>
+<pn trans="Eden" m="5" l="7,8">in Eden</pn>
+<w m="6" l="9,10">in the east</w>,
+<w m="7" l="11">and</w>
+<w m="7" l="12">placed</w>
+<w m="8" l="13">there</w>
+<w m="9,10" l="14,15">the man</w>
+<w m="11,12" l="16,17">whom He had formed</w>.</v>
+
+<v id="Gen 2:9">
+<w m="1" l="1">And the</w>
+<pn trans="Yahweh" m="2" l="-">LORD</pn>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="1" l="1">caused</w>
+<w m="6,7" l="9,10">every tree</w>
+<w m="1,4,5" l="2,6,7,8">to grow from the ground</w>,
+<w m="8,9" l="11,12,13">pleasing to the sight</w>
+<w m="10,11" l="14,15,16,17">and good for food</w>,
+<w m="12,13" l="18,19,20,21,22">including the tree of life</w>
+<w m="14,15" l="23,24,25">in the middle of the garden</w>,
+<w m="16,17" l="27,28,29,30,31,32">and the tree of the knowledge</w>
+<w m="18,19" l="33,34,35">of good and evil</w><note type="lexical">The expression "good and evil" marks the full range of moral discernment. The issue is not mere information but the grasping and judging of what is good and what is evil</note><note type="variant" covers="l=5,26">The Septuagint adds ἔτι ("still/further") after "God" and uses παράδεισος ("paradise") for "garden." The Hebrew reading is followed here</note>.</v>
+
+<v id="Gen 2:10">
+<w m="1,2" l="1,2,3">Now a river flowed out</w>
+<pn trans="Eden" m="3" l="4,5">from Eden</pn>
+<w m="4,5,6" l="6,7,8">to water the garden</w>,
+<w m="7,8" l="9,10">from there it divided</w>
+<w m="9,10,11" l="11,12,13">and became four headwaters</w>.</v>
+
+<v id="Gen 2:11">
+<w m="1,2" l="1,2,3">The name of the first is</w>
+<pn trans="Pishon" m="3" l="4">Pishon</pn>.
+<w m="4,5" l="5,6,7">It winds through</w>
+<w m="6,7,8" l="8,9,10">the whole land</w>
+<pn trans="Havilah" m="9" l="11">of Havilah</pn>,
+<w m="10,11,12" l="12,13,14,15,16">where there is gold</w>.</v>
+
+<v id="Gen 2:12">
+<w m="1,2,3" l="1,2,3,4,5,6">And the gold of that land</w>
+<w m="4" l="7">is good</w>.
+<w m="5,6,7,8" l="8,9,10,11,12,13,14,15,16,17">Bdellium and onyx stone are there</w><note type="lexical">Hebrew: בְּדֹלַח (bedolach) is a fragrant resin or precious substance of uncertain identity. שֹׁהַם (shoham) is traditionally rendered "onyx," though the exact stone is uncertain</note>.</v>
+
+<v id="Gen 2:13">
+<w m="1,2,3" l="1,2,3,4,5,6">And the name of the second river</w>
+<pn trans="Gihon" m="4" l="7">is Gihon</pn>.
+<w m="5,6" l="8,9,10">It winds through</w>
+<w m="7,8,9" l="11,12,13">the whole land</w>
+<pn trans="Kush" m="10" l="14">of Cush</pn>.</v>
+
+<v id="Gen 2:14">
+<w m="1,2,3" l="1,2,3,4,5">And the name of the third river</w>
+<pn trans="Hiddekel" m="4" l="6">is Tigris</pn>.
+<w m="5,6,7" l="7,8,9,10">It runs east of</w>
+<pn trans="Ashshur" m="8" l="11">Assyria</pn>.
+<w m="9,10,11" l="12,13,14,15,16,17">And the fourth river is</w>
+<pn trans="Perath" m="12" l="18">Euphrates</pn>.</v>
+
+<para />
+
+<v id="Gen 2:15">
+<w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">took</w>
+<w m="4,5" l="6,7">the man</w>
+<w m="6" l="10,11,12">and placed him</w>
+<w m="7" l="13,14">in the garden</w>
+<pn trans="Eden" m="8" l="-">of Eden</pn>
+<w m="9,10" l="16,17,18,19">to cultivate it and keep it</w><note type="variant" covers="l=8-9,15">The Septuagint adds "whom He had formed" after "the man" and uses παράδεισος ("paradise") for "garden," both absent from or different from the Hebrew text wording</note>.</v>
+
+<v id="Gen 2:16">
+<w m="1" l="1">And the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">commanded</w>
+<w m="4,5" l="6,7">the man</w>,
+<w m="6" l="8">saying</w>:
+“<divine>
+<w m="7,8,9" l="9,10,11,12,13,14,15">From every tree of the garden</w>
+<w m="10,11" l="16,17">you are free to eat</w></divine>,
+<note type="idiom">Hebrew: אָכֹל תֹאכֵל combines an infinitive absolute with a finite verb for emphasis. The construction conveys generous permission — "you are free to eat" — rather than a simple command</note></v>
+
+<v id="Gen 2:17">
+“<divine>
+<w m="1,2" l="1,2,3,4,5,6">but from the tree of the knowledge</w>
+<w m="3,4" l="7,8,9">of good and evil</w>
+<w m="5,6,7" l="10,11,12,13">you must not eat from it</w>,
+<w m="8,9,10,11" l="14,15,16,17,18,19,20">for on the day you eat of it</w>,
+<w m="12,13" l="21,22">you will surely die</w><note type="idiom">Hebrew: מוֹת תָּמוּת (mot tamut), literally "dying you shall die." Like v.16, this uses an infinitive absolute with a finite verb for emphasis, expressing the certainty of the warning</note></divine>.”</v>
+
+<para />
+
+<v id="Gen 2:18">
+<w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="4,5" l="6,7">It is not good</w>
+<w m="6,7" l="8,9,10">for the man</w>
+<w m="8" l="11">to be alone</w>.
+<w m="9,10" l="12,13">I will make</w>
+<w m="11,12" l="14,15,16">for him a helper who matches him</w><note type="lexical">Hebrew: עֵזֶר כְּנֶגְדּוֹ (ezer kenegdo), literally "a helper corresponding to him" — one who answers to him as his counterpart, standing face-to-face with him, not a lesser assistant</note></divine>.”</v>
+
+<v id="Gen 2:19">
+<w m="1" l="1">Now the</w>
+<pn trans="Yahweh" m="2" l="-">LORD</pn>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="1" l="2">had formed</w>
+<w m="4,5" l="6,7,8">from the ground</w>
+<w m="6,7,8" l="9,10,11,12,13">every wild animal of the field</w>
+<w m="9,10,11,12" l="14,15,16,17,18,19">and every bird of the sky</w>,
+<w m="13" l="20">and</w>
+<w m="13" l="21,22">brought them</w>
+<w m="14,15" l="23,24,25">to the man</w>
+<w m="16" l="26">to see</w>
+<w m="17,18,19" l="27,28,29">what he would call them</w>.
+<w m="20,21" l="30,31,32,33">And whatever</w>
+<w m="24" l="36">the man</w>
+<w m="22,23" l="34,35">called</w>
+<w m="25,26" l="37,38">each living being</w>,
+<w m="27,28" l="39,40,41">that was its name</w><note type="variant" covers="l=5">The Septuagint adds ἔτι ("still/further") after "God," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 2:20">
+<w m="1" l="1">So</w>
+<w m="2" l="3">the man</w>
+<w m="1" l="2">gave</w>
+<w m="3" l="4">names</w>
+<w m="4,5" l="5,6,7">to all the livestock</w>,
+<w m="6,7" l="8,9,10,11,12,13">and to the birds of the sky</w>,
+<w m="8,9,10" l="14,15,16,17,18,19">and to every wild animal of the field</w>.
+<w m="11" l="20,21,22">But for the man</w>
+<w m="12,13" l="23,24">no helper</w>
+<w m="14,15" l="25,26,27">who matched him was found</w>.</v>
+
+<v id="Gen 2:21">
+<w m="1" l="1">So the</w>
+<pn trans="Yahweh" m="2" l="-">LORD</pn>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="1" l="2">caused</w>
+<w m="4,5,6" l="5,6,7,8">a deep sleep to fall upon the man</w>,
+<w m="7" l="9">and</w>
+<w m="7" l="10">he slept</w>.
+<w m="8" l="11">Then</w>
+<w m="8" l="12">He took</w>
+<w m="9,10" l="13,14,15,16">one of his ribs</w><note type="lexical">Hebrew: צֵלָע (tselaʿ) can mean "side" or "rib." In this bodily context the traditional rendering "rib" fits naturally, though the broader sense of "side" may still echo in the background</note>,
+<w m="11,12,13" l="17,18,19,20,21">and closed up the flesh in its place</w>.</v>
+
+<v id="Gen 2:22">
+<w m="1" l="1">And the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1,4,5" l="2,6,7">built the rib</w><note type="lexical">Hebrew: בָּנָה (banah), literally "built." The verb is normally used for constructing a house or structure. Its use here creates a striking image of God deliberately building the woman from the man's side, rather than simply "making" her</note>
+<w m="6,7" l="8,9">that He had taken</w>
+<w m="8,9" l="10,11,12">from the man</w>
+<w m="10" l="13,14">into a woman</w>,
+<w m="11" l="15">and</w>
+<w m="11" l="16,17">brought her</w>
+<w m="12,13" l="18,19,20">to the man</w>.</v>
+
+<v id="Gen 2:23">
+<w m="1" l="1">Then</w>
+<w m="2" l="3">the man</w>
+<w m="1" l="2">said</w>,
+“<w m="3,4" l="4,5">This time</w>,<br />
+<w m="5,6" l="6,7,8,9,10">bone from my bones</w><br />
+<w m="7,8" l="11,12,13,14,15,16">and flesh from my flesh</w>;<br />
+<w m="9,10,11" l="17,18,19">this one shall be called woman</w>,<br />
+<w m="12,13,14,15" l="20,21,22,23,24,25,26">for out of man she was taken</w>.”
+<note type="literary">The man speaks in poetic lines here, celebrating the woman's correspondence to him. The Hebrew also plays on the sound of אִישׁ (ish, "man") and אִשָּׁה (ishah, "woman"), a wordplay that English preserves only partially</note></v>
+
+<v id="Gen 2:24">
+<w m="1,2" l="1,2">For this reason</w>
+<w m="3,4" l="3,4">a man leaves</w>
+<w m="5,6" l="5,6,7">his father</w>
+<w m="7,8" l="8,9,10,11">and his mother</w>
+<w m="9,10" l="12,13,14,15,16,17">and holds fast to his wife</w>,
+<w m="11,12,13" l="18,19,20,21,22,23,24">and they become one flesh</w><note type="crossref">Jesus quotes Gen 1:27 and 2:24 together in Matt 19:4-6 and Mark 10:6-8, grounding marriage in the creation of male and female becoming one flesh</note>.</v>
+
+<v id="Gen 2:25">
+<w m="1" l="1">And</w>
+<w m="2,3" l="2,3,4,5">both of them were naked</w>,
+<w m="4" l="6,7,8">the man</w>
+<w m="5" l="9,10,11,12">and his wife</w>,
+<w m="6,7" l="13,14,15">and they were not ashamed</w>.</v>
+
+<para />
+
+<h>The Fall</h>
+
+<v id="Gen 3:1">
+<w m="1" l="1,2,3">Now the serpent</w>
+<w m="2" l="4">was</w>
+<w m="3" l="5">more crafty</w><note type="literary">Hebrew עָרוּם (arum, "crafty/shrewd") sounds like עֲרוּמִּים (arummim, "naked") in Gen 2:25. The narrative turns immediately from the humans being "naked and not ashamed" to the serpent being "crafty"</note>
+<w m="4,5,6" l="6,7,8,9,10,11,12">than any wild animal of the field</w>
+<w m="7" l="13">that the</w>
+<pn trans="Yahweh" m="9" l="15">LORD</pn>
+<pn trans="Elohim" m="10" l="16,17">God</pn>
+<w m="8" l="14">had made</w>.
+<w m="11" l="18">So</w>
+<w m="11" l="19">he said</w>
+<w m="12,13" l="22,23">to the woman</w>,
+“<w m="14" l="24">Did</w>
+<pn trans="Elohim" m="17" l="27,28">God</pn>
+<w m="15,16" l="25,26">really say</w>,
+‘<w m="18,19" l="29,30,31">You must not eat</w>
+<w m="20,21" l="32,33,34">from any tree</w>
+<w m="22" l="35,36,37,38">in the garden</w>?’”
+<note type="variant" covers="l=20-21">The Septuagint repeats "the serpent" before "said," absent in the Hebrew text</note></v>
+
+<v id="Gen 3:2"><w m="1" l="1">And</w>
+<w m="2" l="3,4">the woman</w>
+<w m="1" l="2">said</w>
+<w m="3,4" l="5,6">to the serpent</w>,
+“<w m="5" l="7,8">From the fruit</w>
+<w m="6" l="9">of the trees</w>
+<w m="7" l="10,11">in the garden</w>
+<w m="8" l="12">we may eat</w>,</v>
+
+<v id="Gen 3:3"><w m="1,2" l="1,2,3,4,5">but about the fruit of the tree</w>
+<w m="3,4,5" l="6,7,8,9,10,11">that is in the middle of the garden</w>,
+<pn trans="Elohim" m="7" l="13,14">God</pn>
+<w m="6" l="12">has said</w>,
+‘<w m="8,9,10" l="15,16,17,18">You must not eat from it</w>,
+<w m="11,12,13" l="19,20,21,22">and you must not touch it</w>,
+<w m="14,15" l="23,24,25">or you will die</w>.’”</v>
+
+<v id="Gen 3:4"><w m="1" l="1">Then</w>
+<w m="2" l="3,4">the serpent</w>
+<w m="1" l="2">said</w>
+<w m="3,4" l="5,6">to the woman</w>,
+“<w m="5,6,7" l="7,8,9">You certainly will not die</w><note type="idiom">Hebrew: לֹא מוֹת תְּמֻתוּן (lo mot temutun), literally "not dying you will die." This negates the same emphatic construction used in Gen 2:17</note>,</v>
+
+<v id="Gen 3:5"><w m="1" l="2">For</w>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="2" l="1">does know</w>
+<w m="4" l="5">that</w>
+<w m="5,6,7" l="6,7,8,9,10,11,12">on the day you eat from it</w>,
+<w m="9" l="14,15,16">your eyes</w>
+<w m="8" l="13">will be opened</w>,
+<w m="10" l="17,18">and you will be</w>
+<w m="11" l="19,20">like God</w><note type="lexical">Hebrew literally says "like God/Elohim." The phrase can be understood as "like God" or more broadly "like divine beings." Here the singular sense fits the serpent's promise of rivaling God's moral prerogative. The Septuagint renders this as plural "gods" (ὡς θεοί), interpreting the phrase as referring to divine beings rather than the one God</note>,
+<w m="12,13,14" l="21,22,23,24">knowing good and evil</w>.”</v>
+
+<v id="Gen 3:6">
+<w m="1" l="1">Then</w>
+<w m="2" l="3,4">the woman</w>
+<w m="1" l="2">saw</w>
+<w m="3,4,5" l="5,6,7,8">that the tree was good</w>
+<w m="6" l="9,10">for food</w>,
+<w m="7,8,9,10" l="11,12,13,14,15,16">and that it was pleasing to the eyes</w>,
+<w m="11,12,13" l="17,18,19,20,21">and desirable for gaining wisdom</w>,
+<w m="14" l="22,23">and took</w>
+<w m="15" l="24,25,26">from its fruit</w>
+<w m="16" l="27">and ate</w>.
+<w m="17,18" l="28,29,30">She also gave</w>
+<w m="19,20" l="31,32,33,34,35">some to her husband with her</w>,
+<w m="21" l="36,37">and he ate</w>.</v>
+
+<v id="Gen 3:7">
+<w m="1" l="1">Then</w>
+<w m="2,3" l="3,4,5,6">the eyes of both of them</w>
+<w m="1" l="2">were opened</w>,
+<w m="4,5,6,7" l="7,8,9,10,11">and they knew that they were naked</w>.
+<w m="8" l="12">So</w>
+<w m="8" l="13">they sewed together</w>
+<w m="9,10" l="14,15">fig leaves</w>
+<w m="11" l="16">and</w>
+<w m="11" l="17">made</w>
+<w m="12,13" l="18,19">coverings for themselves</w>.</v>
+
+<para />
+
+<v id="Gen 3:8">
+<w m="1" l="1">Then</w>
+<w m="1,2,3" l="2,3,4">they heard the sound of the</w>
+<pn trans="Yahweh" m="4" l="5">LORD</pn>
+<pn trans="Elohim" m="5" l="6,7">God</pn>
+<w m="6" l="8">walking</w>
+<w m="7" l="9,10,11">in the garden</w>
+<w m="8,9" l="12,13">in the breeze of the day</w><note type="lexical">Hebrew: לְרוּחַ הַיּוֹם (leruach hayom), literally "to/for the wind-breeze of the day." This likely refers to the breezy or cool part of the day. The Septuagint interprets it as "evening"</note>,
+<w m="10,11,12" l="14,15,16,17,18,19,20,21,22">and the man and his wife hid themselves</w>
+<w m="13" l="23,24">from the presence of the</w>
+<pn trans="Yahweh" m="14" l="25">LORD</pn>
+<pn trans="Elohim" m="15" l="26,27">God</pn>
+<w m="16,17,18" l="28,29,30,31,32,33">among the trees of the garden</w>.</v>
+
+<v id="Gen 3:9">
+<w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">called</w>
+<w m="4,5" l="6,7">to the man</w>
+<w m="6,7" l="8,9,10">and said to him</w>,
+“<w m="8" l="12,13">Where are you</w>?<note type="variant" covers="l=11">The Septuagint adds "Adam" as a direct address, absent in the Hebrew text</note>”</v>
+
+<v id="Gen 3:10"><w m="1" l="1">And</w>
+<w m="1" l="2">he said</w>,
+“<w m="2,3,4,5" l="3,4,5,6,7,8,9,10,11">I heard You in the garden</w><note type="variant" covers="l=3,5,8,11">The Septuagint more explicitly says "I heard Your voice ... walking ... in paradise." The Hebrew text is more compact</note>,
+<w m="6" l="12">and I</w>
+<w m="6" l="13">became afraid</w>,
+<w m="7,8,9" l="14,15,16">because I was naked</w>,
+<w m="10" l="17">so I</w>
+<w m="10" l="18">went and hid</w>.”</v>
+
+<v id="Gen 3:11"><w m="1" l="1">And</w>
+<w m="1" l="2">He said</w>,
+“<w m="2,3,4,5,6,7" l="4,5,6,7,8,9">Who told you that you were naked</w>?
+<w m="8,9" l="10,11,12,13">Have you eaten from the tree</w>
+<w m="10,11,12,13,14,15" l="14,15,16,17,18,19,20,21,22,23">that I commanded you not to eat from</w><note type="variant" covers="l=3,17-18">The Septuagint adds "to him" and "this only," absent in the Hebrew text</note>?”</v>
+
+<v id="Gen 3:12"><w m="1" l="1">Then</w>
+<w m="2" l="3,4">the man</w>
+<w m="1" l="2">said</w>,
+“<w m="3,4,5,6" l="5,6,7,8,9,10">The woman whom You gave to be with me</w>,
+<w m="7,8,9" l="11,12,13">she gave me</w>
+<w m="10,11" l="14,15,16">from the tree</w>,
+<w m="12" l="17,18">and I ate</w>.”</v>
+
+<v id="Gen 3:13"><w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">said</w>
+<w m="4" l="6,7">to the woman</w>,
+“<w m="5,6,7" l="8,9,10">What is this you have done</w>?”
+<w m="8,9" l="11,12,13,14">And the woman said</w>,
+“<w m="10,11" l="15,16,17,18">The serpent deceived me</w>,
+<w m="12" l="19,20">and I ate</w>.”</v>
+
+<para />
+
+<v id="Gen 3:14"><w m="1" l="1">So the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">said</w>
+<w m="4,5" l="6,7">to the serpent</w>,
+“<divine>
+<w m="6,7,8" l="8,9,10">Because you have done this</w>,
+<w m="9,10" l="11,12">cursed are you</w>
+<w m="11,12" l="13,14,15,16">above all livestock</w>
+<w m="13,14,15" l="17,18,19,20,21,22,23">and every wild animal of the field</w>.
+<w m="16,17,18" l="24,25,26,27,28,29,30,31">On your belly you will go</w>,
+<w m="19,20" l="32,33,34">and dust you will eat</w><note type="idiom">"Eating dust" is an ancient image of humiliation and defeat, not necessarily a claim that snakes literally feed on dirt</note>
+<w m="21,22,23" l="35,36,37,38,39,40">all the days of your life</w></divine>,</v>
+
+<v id="Gen 3:15">“<divine>
+<w m="1,2" l="1,2,3">And I will put enmity</w>
+<w m="3,4,5" l="4,5,6,7,8,9,10,11">between you and the woman</w>,
+<w m="6,7,8,9" l="12,13,14,15,16,17,18,19,20,21,22,23">and between your offspring and her offspring</w><note type="lexical">Hebrew: זֶרַע (zeraʿ), literally "seed." In contexts of descendants, it is rendered "offspring." The word can function collectively for a line of descendants or point to a representative descendant</note>.
+<w m="10" l="24">He</w>
+<w m="11,12" l="25,26,27">will strike your head</w><note type="lexical">The same Hebrew verb (שׁוּף, shuf) is used for both actions in this verse. The asymmetry comes from the body parts — head versus heel — rather than from two different verbs</note>,
+<w m="13" l="28,29">and you</w>
+<w m="14,15" l="30,31,32">will strike his heel</w><note type="theological">Many Christians have seen this verse as an early hint of the Messiah's victory over the serpent. That reading is possible, but in its immediate context the verse describes ongoing hostility between the serpent and the woman's offspring. The Septuagint uses a masculine pronoun (αὐτός) for the neuter σπέρμα ("seed"), which may reflect an early messianic interpretation pointing to a specific individual rather than a collective offspring. Additionally, the LXX renders the verb as τηρέω ("watch/observe") rather than the Hebrew שׁוּף ("strike/bruise"), giving the verse a slightly different nuance</note></divine>.</v>
+
+<v id="Gen 3:16">“<divine>
+<w m="1,2" l="1,2,3">To the woman</w>
+<w m="3" l="4">He said</w>,
+<w m="4,5" l="5,6">I will greatly increase</w><note type="idiom">Hebrew: הַרְבָּה אַרְבֶּה (harbah arbeh) combines an infinitive absolute with a finite verb for emphasis, conveying "I will greatly increase"</note>
+<w m="6,7" l="7,8,9,10,11,12,13">your pain in pregnancy</w><note type="lexical">The Hebrew word family עֶצֶב / עִצָּבוֹן covers pain, hardship, and toil. In this verse it refers to pain in pregnancy and childbearing; in v.17 the related form describes Adam's painful toil from the ground</note>.
+<w m="8,9,10" l="14,15,16,17">In pain you will bear children</w>.
+<w m="11,12,13" l="18,19,20,21,22,23,24,25">Your desire will be for your husband</w><note type="lexical">Hebrew: תְּשׁוּקָה (teshuqah), "desire" or strong turning toward. The same rare word appears in Gen 4:7 and Song 7:10</note>,
+<w m="14,15,16" l="26,27,28,29">and he will rule over you</w></divine>.</v>
+
+<v id="Gen 3:17">“<divine>
+<w m="1" l="1,2">And to</w>
+<pn trans="Adam" m="1" l="3">Adam</pn>
+<w m="2" l="4">He said</w>,
+<w m="3,4,5,6" l="5,6,7,8,9,10,11">Because you listened to the voice of your wife</w>
+<w m="7,8,9" l="12,13,14,15,16">and ate from the tree</w>
+<w m="10,11,12" l="17,18,19">that I commanded you</w><note type="variant" covers="l=20-21">The Septuagint adds "this only," absent in the Hebrew text</note>
+<w m="13,14,15" l="22,23,24,25">not to eat from</w>,
+<w m="16,17,18" l="26,27,28,29,30,31,32">cursed is the ground because of you</w>.
+<w m="19,20" l="33,34,35,36">Through toil you will eat from it</w>
+<w m="21,22,23" l="37,38,39,40,41,42">all the days of your life</w></divine>.</v>
+
+<v id="Gen 3:18">“<divine>
+<w m="1,2,3,4" l="1,2,3,4,5">It will cause thorns and thistles to sprout for you</w>,
+<w m="5,6,7,8" l="6,7,8,9,10,11">and you will eat the plants of the field</w></divine>.</v>
+
+<v id="Gen 3:19">“<divine>
+<w m="1,2,3,4" l="1,2,3,4,5,6,7,8,9">By the sweat of your brow you will eat bread</w>,
+<w m="5,6,7,8" l="10,11,12,13,14,15,16">until you return to the ground</w>,
+<w m="9,10,11" l="17,18,19">for out of it you were taken</w>.
+<w m="12,13,14" l="20,21,22">For you are dust</w>,
+<w m="15,16,17" l="23,24,25,26">and to dust you will return</w></divine>.”</v>
+
+<para />
+
+<v id="Gen 3:20"><w m="1" l="1">And</w>
+<w m="2" l="3">the man</w>
+<w m="1,3,4" l="2,4,5,6,7,8">named his wife</w>
+<pn trans="Chavvah" m="5" l="9">Eve</pn><note type="lexical">Hebrew: חַוָּה (Chavvah, "Eve") sounds like חַי / חַיָּה ("living, life"), matching the explanation that she is the mother of all the living. The Septuagint makes the wordplay explicit by rendering her name Ζωή ("Life")</note>,
+<w m="6,7,8,9,10,11" l="10,11,12,13,14,15">because she was the mother of all the living</w>.</v>
+
+<v id="Gen 3:21"><w m="1" l="1">And the</w>
+<pn trans="Yahweh" m="2" l="3">LORD</pn>
+<pn trans="Elohim" m="3" l="4,5">God</pn>
+<w m="1" l="2">made</w>
+<w m="4" l="6">for</w>
+<pn trans="Adam" m="4" l="7">Adam</pn>
+<w m="5" l="8,9,10,11">and his wife</w>
+<w m="6,7" l="12,13">garments of skin</w><note type="cultural">Hebrew כֻּתָּנוֹת עוֹר refers to tunic-like garments made from skin or hide, more substantial than the makeshift coverings of fig leaves in v.7</note>,
+<w m="8" l="14,15,16">and clothed them</w>.</v>
+
+<v id="Gen 3:22"><w m="1" l="1">Then the</w>
+<pn trans="Yahweh" m="2" l="-">LORD</pn>
+<pn trans="Elohim" m="3" l="3,4">God</pn>
+<w m="1" l="2">said</w>,
+“<divine>
+<w m="4" l="5">Behold</w>,
+<w m="5,6" l="6,7">the man has become</w>
+<w m="7,8" l="8,9,10,11">like one of Us</w><note type="theological">As in Gen 1:26, the plural "Us" is best taken as divine deliberation. The verse does not define the grammar further, so the translation preserves the plural without forcing a narrower interpretation</note>,
+<w m="9,10,11" l="12,13,14,15,16">knowing good and evil</w>.
+<w m="12" l="17,18">And now</w>,
+<w m="13" l="19">lest</w>
+<w m="14,15" l="20,21,22">he reach out his hand</w>
+<w m="16,17" l="23,24">and also take</w>
+<w m="18,19" l="25,26,27,28">from the tree of life</w>
+<w m="20" l="29,30">and eat</w>
+<w m="21,22" l="31,32,33,34,35">and live forever</w><note type="literary">The sentence breaks off abruptly, leaving the consequence to be carried out immediately in v.23. The broken syntax conveys urgency</note></divine>—”</v>
+
+<v id="Gen 3:23"><w m="1" l="1">So the</w>
+<pn trans="Yahweh" m="2" l="4">LORD</pn>
+<pn trans="Elohim" m="3" l="5,6">God</pn>
+<w m="1" l="2,3">sent him out</w>
+<w m="4" l="7,8,9">from the garden</w>
+<pn trans="Eden" m="5" l="-">of Eden</pn>
+<w m="6,7,8,9,10,11" l="12,13,14,15,16,17">to work the ground from which he had been taken</w><note type="variant" covers="l=10-11">The Septuagint reads "paradise of delight" for "garden of Eden." The Hebrew reading is followed here</note>.</v>
+
+<v id="Gen 3:24"><w m="1" l="1">So He</w>
+<w m="1" l="2">expelled</w>
+<w m="2,3" l="3,4">the man</w>,
+<w m="4" l="5,6">and He stationed</w>
+<w m="8,9" l="15,16">the cherubim</w><note type="cultural">Cherubim are heavenly throne-guardians in biblical imagery, not the later artistic picture of winged infants. Here they stand as sacred guardians barring return to the tree of life</note>
+<w m="10,11,12,13" l="17,18,19,20,21,22">and the flaming sword that whirled around</w>
+<w m="5,6" l="7,8,9,10">on the east side of the garden</w>
+<pn trans="Eden" m="7" l="-">of Eden</pn>
+<w m="14,15,16,17,18" l="23,24,25,26,27,28,29">to guard the way to the tree of life</w><note type="variant" covers="l=11-14">The Septuagint reads "paradise of delight" for Eden and adds an explicit verb ("and He appointed/set") before "the cherubim." The Hebrew reading is followed here</note>.</v>
+
+<h>Cain and Abel</h>
+
+<v id="Gen 4:1">
+<w m="1" l="2">And</w>
+<pn trans="Adam" m="1" l="1">Adam</pn>
+<w m="2" l="3">had relations with</w>
+<pn trans="Chavvah" m="3,4" l="4">Eve</pn>
+<w m="5" l="5,6,7">his wife</w>,
+<w m="6" l="8">and</w>
+<w m="6" l="9">she conceived</w>
+<w m="7" l="-">and</w>
+<w m="7" l="10">gave birth to</w>
+<pn trans="Qayin" m="8,9" l="11,12">Cain</pn>.
+<w m="10" l="13">And</w>
+<w m="10" l="14">she said</w>,
+"<w m="11" l="-">I have acquired</w>
+<w m="12" l="16">a man</w>
+<w m="13" l="17">with the help of</w>
+<pn trans="Yahweh" m="14" l="18,19">the LORD</pn>."<note type="lexical">Hebrew: קָנִיתִי (qaniti), "I have acquired," from the root קָנָה (qanah). The name קַיִן (Cain) sounds like this verb, creating a naming wordplay: Eve "acquired" (qaniti) a man and named him Cain</note><note type="variant" covers="l=15">The Septuagint uses ἐκτησάμην ("I acquired") for the Hebrew קָנִיתִי (qaniti, "I have acquired"). The meaning is the same, but the Greek verb is not aligned word-for-word in the source data</note>.</v>
+
+<v id="Gen 4:2">
+<w m="1" l="1">And</w>
+<w m="1" l="-">she continued</w>
+<w m="2" l="3">to give birth to</w>
+<w m="3,4" l="4,6">his brother</w>
+<pn trans="Hevel" m="5,6" l="7,8">Abel</pn><note type="variant" covers="l=2,5">The Septuagint adds "added" and "brother" as explicit words, which are implied in the Hebrew</note>.
+<w m="7" l="9">Now</w>
+<pn trans="Hevel" m="8" l="11">Abel</pn>
+<w m="7" l="10">was</w>
+<w m="9" l="12">a keeper</w>
+<w m="10" l="13">of sheep</w>,
+<w m="11" l="15">while</w>
+<pn trans="Qayin" m="11" l="14">Cain</pn>
+<w m="12" l="16">was</w>
+<w m="13" l="17">a tiller</w>
+<w m="14" l="18,19">of the soil</w>.</v>
+
+<v id="Gen 4:3">
+<w m="1" l="1">So</w>
+<w m="1" l="2">in the course</w>
+<w m="2" l="-">of</w>
+<w m="3" l="4">time</w>,
+<pn trans="Qayin" m="5" l="6">Cain</pn>
+<w m="4" l="5">brought</w>
+<w m="6" l="7,8,9">some of the fruit</w>
+<w m="7" l="10,11">of the soil</w>
+<w m="8" l="-">as an offering</w>
+<pn trans="Yahweh" m="9" l="13,14">to the LORD</pn><note type="variant" covers="l=3,12">The Septuagint adds "with" and renders "offering" as "sacrifice," both absent in the Hebrew text</note>.</v>
+
+<v id="Gen 4:4">
+<w m="1" l="1">And</w>
+<pn trans="Hevel" m="1" l="2">Abel</pn>
+<w m="3,4" l="4,5">also</w>
+<w m="2" l="3">brought</w>
+<w m="5,6" l="6,7,8,9,10,11">from the firstborn of his flock</w>,
+<w m="7" l="12,13,14,15,16">and from their best portions</w>.
+<w m="8" l="17">And</w>
+<pn trans="Yahweh" m="9" l="19,20">the LORD</pn>
+<w m="8" l="18">looked with favor</w>
+<w m="10" l="21">on</w>
+<pn trans="Hevel" m="11" l="22">Abel</pn>
+<w m="12,13" l="23,24,25,26,27">and his offering</w>.</v>
+
+<v id="Gen 4:5">
+<w m="1,2,3,4" l="1,2,3,4,5,6,8">but for Cain and his offering</w>
+<w m="5" l="9">He had no</w>
+<w m="6" l="-">regard</w>.
+<w m="7" l="11">So</w>
+<pn trans="Qayin" m="8" l="13,14">Cain</pn>
+<w m="7" l="12">became</w>
+<w m="9" l="15">exceedingly</w>
+<w m="7" l="-">angry</w>,
+<w m="10" l="16">and</w>
+<w m="11" l="18">his countenance</w>
+<w m="10" l="17">fell</w><note type="variant" covers="l=7,10,19">The Septuagint adds "sacrifices," "regarded," and "face" as explicit words, which are implied or different in the Hebrew</note>.</v>
+
+<v id="Gen 4:6">
+<w m="1" l="1">And</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="2">said</w>
+<w m="3" l="6">to</w>
+<pn trans="Qayin" m="4" l="7">Cain</pn>,
+"<divine><w m="5" l="8,9">Why</w>
+<w m="6,7" l="10,11">are you angry</w>,
+<w m="8" l="12,13,14">and why</w>
+<w m="10" l="16,17,18">has your countenance</w>
+<w m="9" l="15">fallen</w>?</divine>"<note type="variant" covers="l=4,5">The Septuagint adds "God" after "Lord," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 4:7">
+<divine><w m="1" l="1">If</w>
+<w m="2" l="2">you</w>
+<w m="3" l="3">do what is right</w>,
+<w m="4" l="4">will you not be accepted</w>?
+<w m="5" l="-">But if</w>
+<w m="6" l="-">you</w>
+<w m="7" l="5">refuse to do what is right</w>,
+<w m="8" l="8">at the door</w>
+<w m="9" l="9">sin</w><note type="theological">Hebrew: חַטָּאת (chata't), the same word that means both "sin" and "sin offering." Here sin is personified as a crouching predator at the door, waiting to pounce. The imagery conveys sin as an active force lurking at the threshold of human choice</note>
+<w m="10" l="-">is crouching</w>.
+<w m="12" l="13,14,15">Its desire</w><note type="crossref">The Hebrew word תְּשׁוּקָה (teshuqah, "desire") is the same rare word used in Gen 3:16 for the woman's desire. Here it describes sin's desire to consume Cain — a predatory longing rather than a romantic one</note>
+<w m="11" l="11">is for you</w>,
+<w m="13" l="16">but you</w>
+<w m="14" l="18">must master</w>
+<w m="15" l="19">it</w></divine>."<note type="variant" covers="l=6,7,10,12,17">The Septuagint renders this verse quite differently, interpreting it as a cultic/sacrificial issue: "if you offer correctly but do not divide correctly, have you not sinned? Be still." This suggests Cain's failure was in improper division of the sacrifice, aligning with later Levitical prescriptions. The MT's reading is preferred as more original: it presents sin as a personified predator (not a ritual error) and is more consistent with the narrative's poetic imagery. Several pronouns in the LXX also have no direct Hebrew equivalent</note>.</v>
+
+<v id="Gen 4:8">
+<w m="1" l="1">Then</w>
+<pn trans="Qayin" m="2" l="3">Cain</pn>
+<w m="1" l="2">said</w>
+<w m="3" l="4">to</w>
+<pn trans="Hevel" m="4" l="5">Abel</pn>
+<w m="5" l="6,7,8">his brother</w>,
+"<w m="-" l="9,10,11,12">Let us go out to the field</w>."<note type="variant" covers="l=9,11-12">The Hebrew text lacks Cain's words to Abel. The Septuagint and Samaritan Pentateuch include "Let us go out to the field," which clarifies what Cain said before the murder. The Hebrew reading is followed here, with the words supplied from the Septuagint tradition</note>
+<w m="6" l="13,14">And while</w>
+<w m="7" l="15,16,17,18">they were</w>
+<w m="8" l="19,20,21">in the field</w>,
+<pn trans="Qayin" m="10" l="24">Cain</pn>
+<w m="9" l="22,23">rose up</w>
+<w m="11" l="25">against</w>
+<pn trans="Hevel" m="12" l="26">Abel</pn>
+<w m="13" l="27,28,29">his brother</w>
+<w m="14" l="30,31,32">and killed him</w>.</v>
+
+<v id="Gen 4:9">
+<w m="1" l="1">And</w>
+<pn trans="Yahweh" m="2" l="3,4">the LORD</pn>
+<w m="1" l="2">said</w>
+<w m="3" l="5">to</w>
+<pn trans="Qayin" m="4" l="6">Cain</pn>,
+"<divine><w m="5" l="7,8">Where</w>
+<w m="6" l="9">is</w>
+<pn trans="Hevel" m="6" l="-">Abel</pn>
+<w m="7" l="10,11,12">your brother</w>?</divine>"
+<w m="8" l="13,14,15">He answered</w>,
+"<w m="9" l="16">I do not</w>
+<w m="10" l="17">know</w>.
+<w m="13" l="23,24">Am I</w>
+<w m="12" l="20,21,22">my brother's</w>
+<w m="11" l="18,19">keeper</w>?"</v>
+
+<v id="Gen 4:10">
+<w m="1" l="1,2">And He said</w>,
+"<divine><w m="2" l="5">What</w>
+<w m="3" l="6">have you done</w>?
+<w m="4" l="7">The voice</w>
+<w m="6" l="9,10,11">of your brother's</w>
+<w m="5" l="8">blood</w><note type="theological">Hebrew: דְּמֵי (demei), literally "bloods" — the plural form emphasizes the gravity of the shedding of innocent blood. The blood cries out from the ground, personifying the murdered Abel's appeal for justice. This is the first mention of blood in the Bible after the implicit blood of animal skins in Gen 3:21</note>
+<w m="7" l="12">cries out</w>
+<w m="8" l="13,14">to Me</w>
+<w m="9" l="15">from</w>
+<w m="10" l="16,17">the ground</w></divine>."<note type="variant" covers="l=3,4">The Septuagint adds "God" after "said," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 4:11">
+<divine><w m="1" l="1,2">Now</w>
+<w m="2" l="3">cursed and banished</w>
+<w m="3" l="-">are you</w>
+<w m="4" l="5">from</w>
+<w m="5" l="6,7">the ground</w>,
+<w m="6" l="8">which</w>
+<w m="7" l="9">has opened</w>
+<w m="8,9" l="10,12">its mouth</w>
+<w m="10" l="13">to receive</w>
+<w m="13" l="16,17,18">your brother's</w>
+<w m="11,12" l="14,15">blood</w>
+<w m="14" l="19,20,21,22">from your hand</w></divine><note type="variant" covers="l=4,11">The Septuagint adds "you" and "mouth" as explicit words, which are implied in the Hebrew</note>.</v>
+
+<v id="Gen 4:12">
+<divine><w m="1" l="1">When</w>
+<w m="2" l="2">you till</w>
+<w m="3" l="-">the</w>
+<w m="4" l="3,4">ground</w>,
+<w m="5" l="5,6">it will no longer</w>
+<w m="6" l="7">yield</w>
+<w m="7" l="-">its</w>
+<w m="8" l="-">produce</w>
+<w m="9" l="12">to you</w>.
+<w m="10" l="13">A fugitive</w>
+<w m="11" l="14,15">and a wanderer</w>
+<w m="12" l="-">you will be</w>
+<w m="13" l="17,18,19">on the earth</w></divine>."<note type="variant" covers="l=8,9,10,11,16">The Septuagint adds "the strength," "its," "to give," and "you will be" as explicit words, which are implied in the Hebrew</note>.</v>
+
+<v id="Gen 4:13">
+<w m="1" l="1,2">But</w>
+<pn trans="Qayin" m="2" l="3">Cain</pn>
+<w m="1" l="-">said</w>
+<w m="3" l="4">to</w>
+<pn trans="Yahweh" m="4" l="5,6">the LORD</pn>,
+"<w m="6" l="8,9,10">My punishment</w><note type="lexical">Hebrew: עָוֺן (avon), a word that carries both the sense of the sin itself and its consequence — "iniquity" and "punishment" at once. Cain acknowledges that his guilt is greater than he can bear</note>
+<w m="5" l="7">is greater</w>
+<w m="7" l="11,12,13">than I can bear</w>.</v>
+
+<v id="Gen 4:14">
+<w m="1" l="1">Behold</w>,
+<w m="2" l="2">You have driven me</w>
+<w m="3" l="3">this day</w>
+<w m="4" l="-">from</w>
+<w m="5" l="5">the face</w>
+<w m="6" l="-">of</w>
+<w m="7" l="7,8">the earth</w>,
+<w m="8" l="9,10,11,12,13">and from Your face</w>
+<w m="9" l="14">I will be hidden</w>.
+<w m="10" l="15,16">I will be</w>
+<w m="11" l="17">a fugitive</w>
+<w m="12" l="18,19">and a wanderer</w>
+<w m="13" l="20,21,22">on the earth</w>,
+<w m="14" l="23,24">and</w>
+<w m="15" l="25">whoever</w>
+<w m="16" l="26,27,28">finds me</w>
+<w m="17" l="29,30">will kill me</w>."<note type="variant" covers="l=4,6,12">The Septuagint adds "today," "face," and "on" as explicit words, some of which are implied in the Hebrew</note>.</v>
+
+<v id="Gen 4:15">
+<w m="1" l="1,2">But</w>
+<pn trans="Yahweh" m="3" l="4">the LORD</pn>
+<w m="1" l="-">replied</w>
+<w m="2" l="3">to him</w>,
+"<divine><w m="4" l="7,8">Not so</w>!
+<w m="5" l="9">If anyone</w>
+<w m="6" l="10,11">slays</w>
+<pn trans="Qayin" m="7" l="12">Cain</pn>,
+<w m="8" l="13">sevenfold</w>
+<w m="9" l="14,15">he will be avenged</w></divine>."
+<w m="10" l="16,17">And</w>
+<pn trans="Yahweh" m="11" l="18,19,20">the LORD</pn>
+<w m="10" l="-">placed</w>
+<w m="13" l="21">a mark</w>
+<w m="12" l="22,23">on Cain</w>,
+<w m="14" l="24,25">so that no one</w>
+<w m="15" l="26">would kill</w>
+<w m="16" l="27">him</w>,
+<w m="17" l="28">whoever</w>
+<w m="18" l="29,30,31">found him</w><note type="variant" covers="l=5,6,19,20">The Septuagint adds "God" after "Lord" in both occurrences, absent in the Hebrew text</note>.</v>
+
+<para />
+
+<h>The Line of Cain</h>
+
+<v id="Gen 4:16">
+<w m="1" l="1,2">So</w>
+<pn trans="Qayin" m="2" l="3">Cain</pn>
+<w m="1" l="-">went out</w>
+<w m="3" l="4">from the presence</w>
+<pn trans="Yahweh" m="4" l="6,7">of the LORD</pn><note type="variant" covers="l=5">The Septuagint adds "face" as an explicit word, which is implied in the Hebrew</note>,
+<w m="5" l="8,9">and settled</w>
+<w m="6" l="10,11">in the land</w>
+<pn trans="Nod" m="7" l="12">of Nod</pn>,
+<w m="8" l="13">east</w>
+<pn trans="Eden" m="9" l="14">of Eden</pn>.</v>
+
+<v id="Gen 4:17">
+<w m="1" l="1,2">And</w>
+<pn trans="Qayin" m="2" l="3">Cain</pn>
+<w m="1" l="-">had relations with</w>
+<w m="3" l="-">his</w>
+<w m="4" l="4,5,6">wife</w>,
+<w m="5" l="7,8">and she conceived</w>
+<w m="6" l="9">and gave birth to</w>
+<pn trans="Chanokh" m="7,8" l="10,11">Enoch</pn>.
+<w m="9" l="12,13">Then</w>
+<pn trans="Qayin" m="-" l="-">Cain</pn>
+<w m="9" l="-">was</w>
+<w m="10" l="14">building</w>
+<w m="11" l="15">a city</w><note type="cultural">This is the first city mentioned in the Bible. Cain, condemned to wander, ironically builds a city — perhaps an attempt to settle himself and resist God's decree of wandering. The name "Enoch" means "dedication" or "initiation," fitting for the founding of a city</note>,
+<w m="12" l="16,17">and named</w>
+<w m="13" l="-">it</w>
+<w m="14" l="18,19">the city</w>
+<w m="15" l="20,21,22">after</w>
+<w m="16" l="23,24,25">his son</w>
+<pn trans="Chanokh" m="17" l="26">Enoch</pn><note type="variant" covers="l=5">The Septuagint adds "wife" as an explicit word, which is implied in the Hebrew</note>.</v>
+
+<v id="Gen 4:18">
+<w m="1" l="1,2">Now</w>
+<pn trans="Chanokh" m="2" l="3,4">to Enoch</pn>
+<w m="1" l="-">was born</w>
+<pn trans="Irad" m="3,4" l="5">Irad</pn>,
+<w m="5" l="6,7">and Irad</w>
+<w m="6" l="8">was the father of</w>
+<pn trans="Mechuya'el" m="7,8" l="9,10">Mehujael</pn>,
+<w m="9" l="11,12">and Mehujael</w>
+<w m="10" l="13">was the father of</w>
+<pn trans="Metusha'el" m="11,12" l="14,15">Methusael</pn>,
+<w m="13" l="16,17">and Methusael</w>
+<w m="14" l="18">was the father of</w>
+<pn trans="Lamekh" m="15,16" l="19,20">Lamech</pn>.</v>
+
+<v id="Gen 4:19">
+<w m="1" l="1,2">And</w>
+<pn trans="Lamekh" m="2,3" l="3,4">Lamech</pn>
+<w m="1" l="-">married</w>
+<w m="4" l="5">two</w>
+<w m="5" l="6">wives</w><note type="cultural">This is the first instance of polygamy in the Bible. Lamech's taking of two wives marks a departure from the created order of Gen 2:24, where one man and one woman become one flesh. The narrative presents this without explicit comment, but it occurs within the context of Cain's line, which is characterized by escalating violence and self-assertion</note>,
+<w m="6" l="7">the name</w>
+<w m="7" l="8,9">of one</w>
+<pn trans="Adah" m="8" l="10">Adah</pn>,
+<w m="9" l="11,12">and the name</w>
+<w m="10" l="13,14">of the other</w>
+<pn trans="Zillah" m="11" l="15">Zillah</pn>.</v>
+
+<v id="Gen 4:20">
+<w m="1" l="1,2">And</w>
+<pn trans="Adah" m="2" l="3">Adah</pn>
+<w m="1" l="-">gave birth</w>
+<w m="3" l="4">to</w>
+<pn trans="Yaval" m="3,4" l="5">Jabal</pn>.
+<w m="5" l="6">He</w>
+<w m="6" l="7">was</w>
+<w m="7" l="8,9">the father</w>
+<w m="8" l="10">of those who dwell</w>
+<w m="9" l="12">in tents</w>
+<w m="10" l="13">and raise livestock</w><note type="variant" covers="l=11">The Septuagint adds "in" as an explicit word, which is implied in the Hebrew</note>.</v>
+
+<v id="Gen 4:21">
+<w m="1" l="1,2">And his brother's</w>
+<w m="2" l="3,4,5">name</w>
+<w m="-" l="-">was</w>
+<pn trans="Yuval" m="3" l="6">Jubal</pn>.
+<w m="4" l="7">He</w>
+<w m="5" l="8">was</w>
+<w m="6" l="9">the father</w>
+<w m="7" l="-">of all</w>
+<w m="8" l="10">who play</w>
+<w m="9" l="11">the harp</w>
+<w m="10" l="12,13">and flute</w>.</v>
+
+<v id="Gen 4:22">
+<w m="1" l="2">And</w>
+<pn trans="Zillah" m="1" l="1">Zillah</pn>
+<w m="2,3" l="3,4">also</w>
+<w m="4" l="5">gave birth to</w>
+<pn trans="Tuval-Qayin" m="5,6,7" l="6,8,9">Tubal-cain</pn>,
+<w m="8" l="10">a forger</w>
+<w m="9" l="-">of every</w>
+<w m="10" l="11">implement</w>
+<w m="11" l="12">of bronze</w>
+<w m="12" l="13,14">and iron</w>.
+<w m="13" l="15,16">And the sister</w>
+<pn trans="Tuval-Qayin" m="14,15" l="17">of Tubal-cain</pn>
+<w m="-" l="-">was</w>
+<pn trans="Naamah" m="16" l="18">Naamah</pn><note type="variant" covers="l=7">The Septuagint renders the name as "Thobel" rather than "Tubal-cain," treating it as a single name</note>.</v>
+
+<v id="Gen 4:23">
+<w m="1" l="1,2">Then</w>
+<pn trans="Lamekh" m="2" l="3">Lamech</pn>
+<w m="1" l="-">said</w>
+<w m="3" l="4,5,6">to his wives</w>,
+"<pn trans="Adah" m="4" l="7">Adah</pn>
+<w m="5" l="8,9">and Zillah</w>,
+<w m="6" l="10">hear</w>
+<w m="7" l="11,12,13">my voice</w>,
+<w m="8" l="14">wives</w>
+<pn trans="Lamekh" m="9" l="15">of Lamech</pn>,
+<w m="10" l="16">listen</w>
+<w m="11" l="17,18,19">to my speech</w><note type="literary">Lamech's words are the earliest recorded poem in the Bible. The parallel structure — "hear my voice" / "listen to my speech" — follows Hebrew poetic parallelism. The song escalates from Cain's sevenfold vengeance to Lamech's seventy-sevenfold, revealing the spiraling violence of Cain's line</note>.
+<br />
+<w m="12" l="20">For</w>
+<w m="14" l="21">I have slain</w>
+<w m="13" l="22">a man</w>
+<w m="15" l="23,24,25">for wounding me</w>,
+<br />
+<w m="16" l="26,27">a young man</w>
+<w m="17" l="28,29,30">for striking me</w>.</v>
+
+<v id="Gen 4:24">
+<w m="1" l="1">If</w>
+<pn trans="Qayin" m="4" l="5">Cain</pn>
+<w m="3" l="3">is avenged</w>
+<w m="2" l="2">sevenfold</w>,
+<w m="5" l="7">then</w>
+<pn trans="Lamekh" m="5" l="8">Lamech</pn>
+<w m="6,7" l="9,10">seventy-sevenfold</w><note type="theological">Lamech's song escalates the blood vengeance. God promised sevenfold vengeance for Cain; Lamech boasts of seventy-sevenfold. Jesus later reverses this escalation: "I do not tell you to forgive seven times, but seventy-seven times" (Matt 18:22), answering Lamech's sword song with a call to boundless forgiveness</note><note type="variant" covers="l=4,6">The Septuagint adds "from" before both Cain and Lamech, absent in the Hebrew text</note>.</v>
+
+<para />
+
+<h>The Birth of Seth</h>
+
+<v id="Gen 4:25">
+<w m="1" l="1,2">And</w>
+<pn trans="Adam" m="2" l="3">Adam</pn>
+<w m="1" l="-">had relations with</w>
+<w m="4" l="4">his</w>
+<w m="5" l="5,6,7">wife</w>
+<w m="3" l="-">again</w>,
+<w m="6" l="10">and she gave birth to</w>
+<w m="7" l="11">a son</w>,
+<w m="8" l="12,13">and named</w>
+<w m="9,10" l="14,16">him</w>
+<pn trans="Shet" m="11" l="17">Seth</pn><note type="lexical">Hebrew: שֵׁת (Shet, "Seth") sounds like שָׁת (shat, "appointed" or "granted"). Eve names Seth based on this wordplay: "God has appointed (shat) for me another offspring"</note>,
+<w m="12" l="-">saying</w>,
+"<pn trans="Elohim" m="15" l="22,23">God</pn>
+<w m="13" l="19">has granted</w>
+<w m="14" l="21">me</w>
+<w m="17" l="25">another</w>
+<w m="16" l="24">offspring</w>
+<w m="18" l="26">in place of</w>
+<pn trans="Hevel" m="19" l="27">Abel</pn>,
+<w m="20" l="28">since</w>
+<pn trans="Qayin" m="22" l="30">Cain</pn>
+<w m="21" l="29">killed him</w><note type="variant" covers="l=8,9,15,18,20">The Septuagint adds "and conceived," "name," "saying," and "for" as explicit words, which are implied or different in the Hebrew</note>.</v>
+
+<v id="Gen 4:26">
+<w m="1" l="1,2,3">And to Seth</w>
+<w m="2,3" l="-">also</w>
+<w m="5" l="5">a son</w>
+<w m="4" l="4">was born</w>.
+<w m="6" l="6,7">And he named</w>
+<w m="7,8" l="8,10">him</w>
+<pn trans="Enosh" m="9" l="11">Enosh</pn>.
+<w m="10" l="12">At that time</w>
+<w m="-" l="-">men</w>
+<w m="11" l="13">began</w>
+<w m="12" l="14">to call upon</w>
+<w m="13" l="15,16">the name</w>
+<pn trans="Yahweh" m="14" l="-">of the LORD</pn><note type="theological">This verse marks a significant milestone: the beginning of public worship and invocation of God's name. The Hebrew verb הוּחַל (huchal, "began") is in the Hophal stem, suggesting that "men began to call upon the name of the LORD" — the first organized worship in the Bible. Alternatively, some read it as "men began to profane the name of the LORD," from the root חָלַל ("to profane"), but the worship reading is more widely accepted</note><note type="variant" covers="l=9,17,18,19">The Septuagint renders "began to call" as "hoped to call upon" and adds "God" after "Lord," absent in the Hebrew text</note>.</v>
+
+<h>The Generations of Adam</h>
+
+<v id="Gen 5:1">
+<w m="1" l="1">This</w>
+<w m="2" l="2,3">is the account</w>
+<w m="3" l="4"></w>
+<pn trans="Adam" m="4" l="5">of Adam</pn>.
+<w m="5" l="6,7">In the day</w>
+<w m="7" l="9,10">that God</w>
+<w m="6" l="8">created</w>
+<w m="8" l="11,12">man</w>,
+<w m="11" l="16">He made</w>
+<w m="12" l="17">him</w>
+<w m="9" l="14">in the likeness</w>
+<w m="10" l="15">of God</w><note type="variant" covers="l=13">The Septuagint adds the preposition "according to" before "image," absent in the Hebrew text</note><note type="variant">The ages in this chapter follow the Septuagint (LXX) chronology for the first five patriarchs and Enoch, where the begetting ages are 100 years higher and the remaining years 100 years lower than the Masoretic Text (MT), while the total lifespans remain identical. This LXX chronology is independently corroborated by Josephus (Antiquities 1.83-87, using a Hebrew text, not the LXX) and by the Liber Antiquitatum Biblicarum (1st century AD Hebrew text). The MT appears to have undergone systematic deflation of begetting ages by 100 years for these patriarchs, likely in the early rabbinic period. For Jared, Methuselah, Lamech, and Noah, the MT and LXX agree (except Lamech, where the MT reading is preferred — see note at v28). The Samaritan Pentateuch (SP) preserves further deflated ages for Jared, Methuselah, and Lamech, apparently to make all three die before the Flood in the SP chronology; Jerome (5th century AD) reports that his SP manuscripts had the longer MT/LXX readings, suggesting the SP deflation occurred later. The Dead Sea Scrolls preserve only the name "Kenan" from Gen 5:13, providing no chronological evidence</note>.</v>
+
+<v id="Gen 5:2">
+<w m="1" l="1">Male</w>
+<w m="2" l="2,3">and female</w>
+<w m="3" l="4,5">He created them</w>,
+<w m="4" l="6,7">and He blessed</w>
+<w m="5" l="8">them</w>,
+<w m="6" l="9,10">and He called</w>
+<w m="7" l="-"></w>
+<w m="8" l="11,13">them</w>
+<w m="9" l="14">man</w>
+<w m="10" l="15,16">in the day</w>
+<w m="11" l="-">they were created</w><note type="variant" covers="l=12,17,18">The Septuagint adds "name" after "the" and repeats "He made them" at the end of the verse, absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:3">
+<w m="1" l="1,2">When</w>
+<pn trans="Adam" m="2" l="3">Adam</pn>
+<w m="1" l="-">was</w>
+<w m="3,4" l="4,6">230</w>
+<w m="5" l="7">years old</w>,
+<w m="6" l="8,9">he had a son</w>
+<w m="7" l="10,11,12,13">in his own likeness</w>
+<w m="8" l="14,15,16,17,18">after his own image</w>,
+<w m="9" l="19,20">and he named</w>
+<w m="10" l="-"></w>
+<w m="11" l="21,23">him</w>
+<pn trans="Shet" m="12" l="24">Seth</pn><note type="variant" covers="m=3,4">The Masoretic Text reads "130" (שְׁלֹשִׁים וּמְאַת, "thirty and a hundred") rather than "230." The LXX reads διακόσια καὶ τριάκοντα ("two hundred and thirty"). Josephus (Antiquities 1.83) also gives 230, using a Hebrew text independent of the LXX. The LXX reading is preferred as the more likely original: the MT appears to have systematically deflated the begetting ages of the first five patriarchs by 100 years, while preserving the total lifespan (930 years, v5) unchanged</note><note type="variant" covers="l=5,22">The Septuagint adds "and" before "thirty" and "name" after "the," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:4">
+<w m="1" l="1,2">And</w>
+<w m="4" l="6">after</w>
+<pn trans="Adam" m="3" l="5">Adam</pn>
+<w m="5" l="7,8,9">had become the father of</w>
+<w m="6" l="-"></w>
+<pn trans="Shet" m="7" l="10,11">Seth</pn>,
+<w m="1" l="-">he lived</w>
+<w m="2" l="3,4"></w>
+<w m="8,9" l="12">700</w>
+<w m="10" l="13">years</w>,
+<w m="11" l="14,15">and had</w>
+<w m="12" l="16">sons</w>
+<w m="13" l="17,18">and daughters</w><note type="variant" covers="m=8,9">The Masoretic Text reads "800" (שְׁמֹנֶה מֵאֹת, "eight hundred") rather than "700." The LXX reads ἑπτακόσια ("seven hundred"). Josephus (Antiquities 1.83) also gives 700. Since the total lifespan remains 930 years in both traditions (v5), the LXX reading is preferred: the MT deflated the begetting age by 100 years (v3) and inflated the remaining years by 100 to compensate, preserving the same total</note>.</v>
+
+<v id="Gen 5:5">
+<w m="1" l="1,2">So</w>
+<pn trans="Adam" m="4" l="6">Adam</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6" l="7,8"></w>
+<w m="7,8" l="9">930</w>
+<w m="9" l="-"></w>
+<w m="10" l="10,11"></w>
+<w m="11" l="12">years</w>,
+<w m="12" l="-">and then he died</w><note type="variant" covers="l=13,14">The Septuagint renders "and he died" as "and he died" (ἀπέθανεν), matching the Hebrew. The Hebrew wayyiqtol וַיָּמֹת is split into "and then he died" for English readability</note>.</v>
+
+<v id="Gen 5:6">
+<w m="1" l="1,2">When</w>
+<pn trans="Shet" m="2" l="3">Seth</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5" l="4,5,6,7">205</w>
+<w m="6" l="-">years old</w>,
+<w m="7" l="8,9">he became the father of</w>
+<w m="8" l="-"></w>
+<pn trans="Enosh" m="9" l="10,11">Enosh</pn><note type="variant" covers="m=3,4,5">The Masoretic Text reads "105" (חָמֵשׁ שָׁנִים וּמְאַת, "five years and a hundred") rather than "205." The LXX reads διακόσια καὶ πέντε ("two hundred and five"). Josephus (Antiquities 1.83) also gives 205. The LXX reading is preferred as the more likely original, consistent with the pattern seen in v3</note>.</v>
+
+<v id="Gen 5:7">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Shet" m="2" l="3">Seth</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Enosh" m="6" l="8,9">Enosh</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8" l="-"></w>
+<w m="9,10" l="10">707</w>
+<w m="11" l="12,13">years</w>,
+<w m="12" l="14,15">and had</w>
+<w m="13" l="16">sons</w>
+<w m="14" l="17,18">and daughters</w><note type="variant" covers="m=9,10">The Masoretic Text reads "807" (שֶׁבַע שָׁנִים וּשְׁמֹנֶה מֵאֹת, "seven years and eight hundred") rather than "707." The LXX reads ἑπτακόσια καὶ ἑπτά ("seven hundred and seven"). Josephus also gives 707. The total lifespan remains 912 years in both traditions (v8), so the LXX reading is preferred: the MT inflated the remaining years by 100 to compensate for deflating the begetting age (v6)</note><note type="variant" covers="l=11">The Septuagint adds "and" before "seven," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:8">
+<w m="1" l="1,2">So</w>
+<pn trans="Shet" m="4" l="6">Seth</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6,7" l="-"></w>
+<w m="8,9" l="7">912</w>
+<w m="10" l="9,10">years</w>,
+<w m="11" l="-">and then he died</w><note type="variant" covers="l=8,11,12">The Septuagint adds "and" before "twelve" (l=8) and renders "and he died" as "and he died" (ἀπέθανεν, l=11-12), absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:9">
+<w m="1" l="1,2">When</w>
+<pn trans="Enosh" m="2" l="3">Enosh</pn>
+<w m="1" l="-">was</w>
+<w m="3" l="4,5">190</w>
+<w m="4" l="6">years old</w>,
+<w m="5" l="7,8">he became the father of</w>
+<w m="6" l="-"></w>
+<pn trans="Qenan" m="7" l="9,10">Kenan</pn><note type="variant" covers="m=3">The Masoretic Text reads "90" (תִּשְׁעִים, "ninety") rather than "190." The LXX reads ἑκατὸν ἐνενήκοντα ("one hundred ninety"). Josephus (Antiquities 1.83) also gives 190. The LXX reading is preferred as the more likely original, consistent with the pattern seen in v3 and v6</note>.</v>
+
+<v id="Gen 5:10">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Enosh" m="2" l="3">Enosh</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Qenan" m="6" l="8,9">Kenan</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8,9" l="-">715</w>
+<w m="10,11" l="10"></w>
+<w m="12" l="14">years</w>,
+<w m="13" l="15,16">and had</w>
+<w m="14" l="17">sons</w>
+<w m="15" l="18,19">and daughters</w><note type="variant" covers="m=7,8,9">The Masoretic Text reads "815" (חֲמֵשׁ עֶשְׂרֵה שָׁנָה וּשְׁמֹנֶה מֵאֹת, "fifteen years and eight hundred") rather than "715." The LXX reads ἑπτακόσια καὶ δέκα πέντε ("seven hundred and fifteen"). Josephus also gives 715. The total lifespan remains 905 years in both traditions (v11), so the LXX reading is preferred: the MT inflated the remaining years by 100 to compensate for deflating the begetting age (v9)</note><note type="variant" covers="l=11,12,13">The Septuagint renders the number as "700 and ten and five" (715), using three Greek words where the Hebrew uses two. The Greek words καὶ ("and"), δέκα ("ten"), and πέντε ("five") have no direct MT equivalent</note>.</v>
+
+<v id="Gen 5:11">
+<w m="1" l="1,2">So</w>
+<pn trans="Enosh" m="4" l="6">Enosh</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6" l="-"></w>
+<w m="7,8" l="7">905</w>
+<w m="9" l="9,10">years</w>,
+<w m="10" l="-">and then he died</w><note type="variant" covers="l=8,11,12">The Septuagint adds "and" before "five" and renders "and he died" as "and he died" (ἀπέθανεν)</note>.</v>
+
+<v id="Gen 5:12">
+<w m="1" l="1,2">When</w>
+<pn trans="Qenan" m="2" l="3">Kenan</pn>
+<w m="1" l="-">was</w>
+<w m="3" l="4,5">170</w>
+<w m="4" l="6">years old</w>,
+<w m="5" l="7,8">he became the father of</w>
+<w m="6" l="-"></w>
+<pn trans="Mahalal'el" m="7" l="9,10">Mahalalel</pn><note type="variant" covers="m=3">The Masoretic Text reads "70" (שִׁבְעִים, "seventy") rather than "170." The LXX reads ἑκατὸν ἑβδομήκοντα ("one hundred seventy"). Josephus (Antiquities 1.83) also gives 170. The LXX reading is preferred as the more likely original, consistent with the pattern seen in v3, v6, and v9</note>.</v>
+
+<v id="Gen 5:13">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Qenan" m="2" l="3">Kenan</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Mahalal'el" m="6" l="8,9">Mahalalel</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8" l="-">740</w>
+<w m="9" l="-"></w>
+<w m="10,11" l="10"></w>
+<w m="11" l="13">years</w>,
+<w m="12" l="14,15">and had</w>
+<w m="13" l="16">sons</w>
+<w m="14" l="17,18">and daughters</w><note type="variant" covers="m=7,8">The Masoretic Text reads "840" (אַרְבָּעִים שָׁנָה וּשְׁמֹנֶה מֵאֹת, "forty years and eight hundred") rather than "740." The LXX reads ἑπτακόσια καὶ τεσσαράκοντα ("seven hundred and forty"). Josephus also gives 740. The total lifespan remains 910 years in both traditions (v14), so the LXX reading is preferred: the MT inflated the remaining years by 100 to compensate for deflating the begetting age (v12)</note><note type="variant" covers="l=11,12">The Septuagint renders the number as "700 and forty" (740), using two Greek words where the Hebrew uses two differently. The Greek words καὶ ("and") and τεσσαράκοντα ("forty") have no direct MT equivalent</note>.</v>
+
+<v id="Gen 5:14">
+<w m="1" l="1,2">So</w>
+<pn trans="Qenan" m="4" l="6">Kenan</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6,7,8" l="7,8,9">910</w>
+<w m="9" l="10">years</w>,
+<w m="10" l="-">and then he died</w><note type="variant" covers="l=11,12">The Septuagint renders "and he died" as "and he died" (ἀπέθανεν)</note>.</v>
+
+<v id="Gen 5:15">
+<w m="1" l="1,2">When</w>
+<pn trans="Mahalal'el" m="2" l="3">Mahalalel</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5" l="4,5,6,7">165</w>
+<w m="6" l="8">years old</w>,
+<w m="7" l="9,10">he became the father of</w>
+<w m="8" l="-"></w>
+<pn trans="Yared" m="9" l="11,12">Jared</pn><note type="variant" covers="m=3,4,5">The Masoretic Text reads "65" (חָמֵשׁ וְשִׁשִּׁים שָׁנָה, "five and sixty years") rather than "165." The LXX reads ἑκατὸν καὶ ἑξήκοντα πέντε ("one hundred and sixty-five"). Josephus (Antiquities 1.83) also gives 165. The LXX reading is preferred as the more likely original, consistent with the pattern seen in v3, v6, v9, and v12</note>.</v>
+
+<v id="Gen 5:16">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Mahalal'el" m="2" l="3">Mahalalel</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Yared" m="6" l="8,9">Jared</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8" l="-"></w>
+<w m="9,10" l="10">730</w>
+<w m="11" l="12,13">years</w>,
+<w m="12" l="14,15">and had</w>
+<w m="13" l="16">sons</w>
+<w m="14" l="17,18">and daughters</w><note type="variant" covers="m=9,10">The Masoretic Text reads "830" (שְׁלֹשִׁים שָׁנָה וּשְׁמֹנֶה מֵאֹת, "thirty years and eight hundred") rather than "730." The LXX reads ἑπτακόσια καὶ τριάκοντα ("seven hundred and thirty"). Josephus also gives 730. The total lifespan remains 895 years in both traditions (v17), so the LXX reading is preferred: the MT inflated the remaining years by 100 to compensate for deflating the begetting age (v15)</note><note type="variant" covers="l=11">The Septuagint adds "and" before "thirty," absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:17">
+<w m="1" l="1,2">So</w>
+<pn trans="Mahalal'el" m="4" l="6">Mahalalel</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6" l="-">895</w>
+<w m="7,8,9" l="7,8,9,10"></w>
+<w m="10" l="11,12">years</w>,
+<w m="11" l="-">and then he died</w><note type="variant" covers="l=13">The Septuagint renders "and he died" as "and he died" (ἀπέθανεν)</note>.</v>
+
+<v id="Gen 5:18">
+<w m="1" l="1,2">When</w>
+<pn trans="Yared" m="2" l="3">Jared</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5,6" l="4,5,6,7">162</w>
+<w m="7" l="8">years old</w>,
+<w m="8" l="9,10">he became the father of</w>
+<w m="9" l="-"></w>
+<pn trans="Chanokh" m="10" l="11,12">Enoch</pn><note type="variant">The reading "162" is attested in the MT, LXX, Josephus, and the Syriac Peshitta — all major witnesses agree. The Samaritan Pentateuch reads "62," a deliberate deflation of 100 years to make Jared die before the Flood in the SP chronology. Jerome (5th century AD) reports that his SP manuscripts had the longer reading (162), suggesting the SP deflation occurred after his time</note>.</v>
+
+<v id="Gen 5:19">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Yared" m="2" l="3">Jared</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Chanokh" m="6" l="8,9">Enoch</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8" l="10">800</w>
+<w m="9" l="11">years</w>,
+<w m="10" l="12,13">and had</w>
+<w m="11" l="14">sons</w>
+<w m="12" l="15,16">and daughters</w>.</v>
+
+<v id="Gen 5:20">
+<w m="1" l="1,2">So</w>
+<pn trans="Yared" m="4" l="6">Jared</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6,7" l="-">962</w>
+<w m="8,9" l="7,8,9,10"></w>
+<w m="10" l="11,12">years</w>,
+<w m="11" l="-">and then he died</w><note type="variant" covers="l=13">The Septuagint renders "and he died" as "and he died" (ἀπέθανεν)</note>.</v>
+
+<v id="Gen 5:21">
+<w m="1" l="1,2">When</w>
+<pn trans="Chanokh" m="2" l="3">Enoch</pn>
+<w m="1" l="-">was</w>
+<w m="3,4" l="4,5,6,7">165</w>
+<w m="5" l="8">years old</w>,
+<w m="6" l="9,10">he became the father of</w>
+<w m="7" l="-"></w>
+<pn trans="Metushelach" m="8" l="11,12">Methuselah</pn><note type="variant" covers="m=3,4">The Masoretic Text reads "65" (חָמֵשׁ וְשִׁשִּׁים שָׁנָה, "five and sixty years") rather than "165." The LXX reads ἑκατὸν καὶ ἑξήκοντα πέντε ("one hundred and sixty-five"). Josephus (Antiquities 1.83) also gives 165. The LXX reading is preferred as the more likely original, consistent with the pattern seen in v3, v6, v9, v12, and v15</note>.</v>
+
+<v id="Gen 5:22">
+<w m="1" l="1,2">And</w>
+<w m="5" l="6">after</w>
+<pn trans="Chanokh" m="2" l="3">Enoch</pn>
+<w m="6" l="7,8,9">had become the father of</w>
+<w m="7" l="-"></w>
+<pn trans="Metushelach" m="8" l="10,11">Methuselah</pn>,
+<pn trans="Chanokh" m="2" l="-">Enoch</pn>
+<w m="1" l="-">walked</w>
+<w m="3" l="4">with</w>
+<pn trans="Elohim" m="4" l="5">God</pn>
+<w m="9,10" l="12">200</w>
+<w m="11" l="13">years</w>,
+<w m="12" l="14,15">and had</w>
+<w m="13" l="16">sons</w>
+<w m="14" l="17,18">and daughters</w><note type="variant" covers="m=9,10">The Masoretic Text reads "300" (שְׁלֹשׁ מֵאוֹת, "three hundred") rather than "200." The LXX reads διακόσια ("two hundred"). Josephus also gives 200. The total lifespan remains 365 years in both traditions (v23), so the LXX reading is preferred: the MT inflated the remaining years by 100 to compensate for deflating the begetting age (v21)</note>.</v>
+
+<v id="Gen 5:23">
+<w m="1" l="1,2">So</w>
+<pn trans="Chanokh" m="4" l="6">Enoch</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6" l="7,8,9">365</w>
+<w m="7,8,9" l="-"></w>
+<w m="10" l="10">years</w>.</v>
+
+<v id="Gen 5:24">
+<pn trans="Chanokh" m="2" l="3">Enoch</pn>
+<w m="1" l="1,2">walked</w>
+<w m="3" l="4">with</w>
+<pn trans="Elohim" m="4" l="5">God</pn>,
+<w m="5" l="6,7,8">and then he was no more</w>,
+<w m="6" l="9">because</w>
+<pn trans="Elohim" m="9" l="-">God</pn>
+<w m="7" l="10,11">had taken him away</w><w m="8" l="-"></w><note type="theological">Enoch is one of only two people in the Bible who did not die (the other being Elijah, 2 Kgs 2:11). The phrase "walked with God" (הִתְהַלֵּךְ אֶת־ הָאֱלֹהִים) denotes a life of intimate fellowship with God. The Hebrew says God "took him" (לָקַח), the same verb used for Elijah's translation. The Septuagint renders "was no more" as "was not found" (οὐχ ηὑρίσκετο) and "took" as "transferred" (μετέθηκεν)</note><note type="variant" covers="l=12,13">The Septuagint adds "God" (ὁ θεός) at the end, where the Hebrew has אֱלֹהִים (Elohim) mapped to m=9 with no LXX equivalent</note>.</v>
+
+<v id="Gen 5:25">
+<w m="1" l="1,2">When</w>
+<pn trans="Metushelach" m="2" l="3">Methuselah</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5,6" l="4,5,6,7">187</w>
+<w m="7" l="8">years old</w>,
+<w m="8" l="9,10">he became the father of</w>
+<w m="9" l="-"></w>
+<pn trans="Lamekh" m="10" l="11,12">Lamech</pn><note type="variant">The reading "187" is attested in the MT, the LXX Codex Alexandrinus, the Syriac Peshitta, and Josephus (Antiquities 1.83). Some later LXX minuscules read "167," but this creates the absurdity of Methuselah dying 14 years after the Flood (since 167 + 802 = 969, and the Flood comes in year 1656 AM in the LXX chronology, while Methuselah would die in year 167 + 969 = 1136... the math shows he outlives the Flood). The 187 reading is preferred as original. The Samaritan Pentateuch reads "67," a deliberate deflation to make Methuselah die before the Flood in the SP chronology</note>.</v>
+
+<v id="Gen 5:26">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Metushelach" m="2" l="3">Methuselah</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Lamekh" m="6" l="8,9">Lamech</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8,9" l="-">782</w>
+<w m="10,11" l="10"></w>
+<w m="12" l="12">years</w>,
+<w m="13" l="13,14">and had</w>
+<w m="14" l="15">sons</w>
+<w m="15" l="16,17">and daughters</w><note type="variant" covers="l=11">The Septuagint renders the number as "800 and two" (802), differing from the Hebrew total of 782. The Greek word δύο ("two") has no MT equivalent</note>.</v>
+
+<v id="Gen 5:27">
+<w m="1" l="1,2">So</w>
+<pn trans="Metushelach" m="4" l="6">Methuselah</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6,7" l="-">969</w>
+<w m="8,9" l="9,12"></w>
+<w m="10" l="13">years</w>,
+<w m="11" l="-">and then he died</w><note type="variant" covers="l=7,8,10,11,14,15">The Septuagint adds "which he lived" (l=7-8), "and sixty" (l=10-11), and renders "and he died" as "and he died" (ἀπέθανεν, l=14-15), absent in the Hebrew text</note>.</v>
+
+<v id="Gen 5:28">
+<w m="1" l="1,2">When</w>
+<pn trans="Lamekh" m="2" l="3">Lamech</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5,6" l="4,5,6">182</w>
+<w m="7" l="7">years old</w>,
+<w m="8" l="8,9">he had</w>
+<w m="9" l="10">a son</w><note type="variant" covers="l=4,5,6">The Septuagint reads "188" (ἑκατὸν ὀγδοήκοντα ὀκτώ, "one hundred eighty-eight") rather than "182." The MT reading is preferred here: Josephus (Antiquities 1.83) and the Syriac Peshitta both agree with the MT's 182, and the LXX's 188 appears to be a scribal error or deliberate alteration, since it breaks the pattern — the LXX does not follow its own +100 convention for Lamech's begetting age. The Samaritan Pentateuch reads "53," a further deflation to make Lamech die before the Flood in the SP chronology</note>.</v>
+
+<v id="Gen 5:29">
+<w m="1" l="1,2">And he named</w>
+<w m="2" l="-"></w>
+<w m="3" l="3,5">him</w>
+<pn trans="Noach" m="4" l="6">Noah</pn>,
+<w m="5" l="7">saying</w>,
+"<w m="6" l="8">This one</w>
+<w m="7" l="9,10">will comfort us</w>
+<w m="8" l="11,12,13,14">in the labor</w>
+<w m="9" l="15,16,17,18">and toil</w>
+<w m="10" l="19,20,21">of our hands</w>
+<w m="11,12" l="22,23,24,25">caused by the ground</w>
+<w m="13" l="26">that</w>
+<pn trans="Yahweh" m="15" l="28">the LORD</pn>
+<w m="14" l="27">has cursed</w><note type="lexical">Hebrew: נֹחַ (Noach, "Noah") sounds like נָחַם (nacham, "to comfort"). Lamech names Noah based on this wordplay: "This one will comfort us (yenachamenu) from the labor and toil of our hands caused by the ground that the LORD has cursed." The name embodies the hope for relief from the curse of Gen 3:17</note><note type="variant" covers="l=4,29,30">The Septuagint adds "name" after "the" and "God" after "Lord," absent in the Hebrew text</note>."</v>
+
+<v id="Gen 5:30">
+<w m="1" l="1,2">And</w>
+<w m="3" l="4">after</w>
+<pn trans="Lamekh" m="2" l="3">Lamech</pn>
+<w m="4" l="5,6,7">had become the father of</w>
+<w m="5" l="-"></w>
+<pn trans="Noach" m="6" l="8,9">Noah</pn>,
+<w m="1" l="-">he lived</w>
+<w m="7,8,9" l="-">595</w>
+<w m="10,11" l="10"></w>
+<w m="12" l="13,14">years</w>,
+<w m="13" l="15,16">and had</w>
+<w m="14" l="17">sons</w>
+<w m="15" l="18,19">and daughters</w><note type="variant" covers="l=11,12">The Septuagint reads "565" (πεντακόσια καὶ ἑξήκοντα πέντε, "five hundred and sixty-five") rather than "595." The MT reading is preferred: Josephus and the Syriac Peshitta both agree with the MT's 595. The LXX's 565 is consistent with its (likely erroneous) begetting age of 188 (v28) — if Lamech was 188 at fatherhood and lived 753 total years (v31), the remaining years would be 565. But since the MT's 182 and 777 are better attested, the MT's 595 is preferred. The Samaritan Pentateuch reads "600," a different reading entirely</note>.</v>
+
+<v id="Gen 5:31">
+<w m="1" l="1,2">So</w>
+<pn trans="Lamekh" m="4" l="6">Lamech</pn>
+<w m="1" l="-">lived</w>
+<w m="2" l="3,4,5">a total of</w>
+<w m="3" l="-"></w>
+<w m="5,6,7" l="-">777</w>
+<w m="8,9" l="7,9"></w>
+<w m="10" l="11">years</w>,
+<w m="11" l="-">and then he died</w><note type="variant" covers="l=8,10,12,13">The Septuagint reads "753" (ἑπτακόσια καὶ πεντήκοντα τρία, "seven hundred and fifty-three") rather than "777." The MT reading is preferred: Josephus and the Syriac Peshitta both agree with the MT's 777. The LXX's 753 is internally consistent with its (likely erroneous) begetting age of 188 (v28) and remaining years of 565 (v30), but since the MT's 182 and 595 are better attested, the MT's total of 777 is preferred. The Samaritan Pentateuch reads "653," a further deflation</note>.</v>
+
+<v id="Gen 5:32">
+<w m="1" l="1,2">After</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">was</w>
+<w m="3,4,5" l="-">500</w>
+<w m="6" l="4">years old</w>,
+<w m="7,8" l="6,7,8">he became the father of</w>
+<w m="9" l="11"></w>
+<pn trans="Shem" m="10" l="12">Shem</pn>,
+<w m="11" l="13"></w>
+<pn trans="Cham" m="12" l="14">Ham</pn>,
+<w m="13" l="15"></w>
+<pn trans="Yefet" m="14" l="16">and Japheth</pn><note type="variant" covers="l=5,9,10">The Septuagint renders "500 years" as "500 years" (πεντακοσίων) and adds "three sons" as explicit words, absent in the Hebrew text</note>.</v>
+
+<h>The Corruption of Humanity</h>
+
+<v id="Gen 6:1">
+<w m="1" l="1,2">Now</w>
+<w m="2" l="3">when</w>
+<w m="4" l="5,6">mankind</w>
+<w m="3" l="4">began</w>
+<w m="5" l="7,8">to multiply</w>
+<w m="6,7,8" l="9,10,11">on the face of the ground</w>,
+<w m="9" l="12,13">and daughters</w>
+<w m="10" l="14">were born</w>
+<w m="11" l="15">to them</w>,</v>
+
+<v id="Gen 6:2">
+<w m="2" l="3,4">The sons</w>
+<w m="3" l="5,6">of God</w>
+<w m="1" l="1,2">saw</w>
+<w m="4" l="7"></w>
+<w m="5,6" l="8,9,10">that the daughters of mankind</w>
+<w m="7,8,9" l="11,12,13">were beautiful</w>,
+<w m="10" l="14">and they took</w>
+<w m="12" l="16">wives</w>
+<w m="11" l="15">for themselves</w>
+<w m="13" l="17">from</w>
+<w m="14,15" l="19,20">whomever they chose</w><note type="theological">The "sons of God" (בְּנֵי הָאֱלֹהִים, b'nei ha-elohim) is a debated phrase. Three main interpretations exist: (1) The angelic/demonic view — supernatural beings who took human wives, producing the Nephilim (the oldest interpretation, reflected in 1 Enoch 6-16, Jude 6-7, 2 Peter 2:4). (2) The Sethite view — the godly line of Seth intermarried with the ungodly line of Cain. (3) The dynastic view — royal/kingly figures ("sons of God" as divine council members or kings) took women as they pleased. The Septuagint renders "sons of God" as οἱ υἱοὶ τοῦ θεοῦ, preserving the literal phrase. The phrase elsewhere in the OT (Job 1:6, 2:1, 38:7; Ps 29:1) refers to divine beings, not human lineages. The earliest Jewish and Christian interpreters understood this as angelic rebellion, and this is likely the original sense</note><note type="variant" covers="l=18">The Septuagint adds πασῶν ("of all") before "whomever they chose," making explicit the totality of the choice. The MT expresses the same sense with מִכֹּל אֲשֶׁר בָּחָרוּ ("from whomever they chose") without a separate equivalent for πασῶν</note>.</v>
+
+<v id="Gen 6:3">
+<w m="1" l="1,2">So</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="-">said</w>,
+“<divine><w m="5" l="9,10,11">My Spirit</w>
+<w m="3" l="6,7">will not</w>
+<w m="4" l="8">remain</w>
+<w m="6" l="12,13,14">with mankind</w>
+<w m="7" l="16,17,18">forever</w>,
+<w m="8" l="19">because</w>
+<w m="9" l="20,21,22">they are</w>
+<w m="10" l="-">flesh</w><note type="lexical">Hebrew: בְּשַׁגַּם (b'shagam), a rare construction meaning "in that also" or "inasmuch as." The Septuagint renders it διὰ τὸ εἶναι αὐτοὺς σάρκα ("because they are flesh"). The point is that humans are mortal flesh — God's Spirit will not indefinitely strive with corrupt humanity</note>;
+<w m="12" l="26,27,28">their days</w>
+<w m="11" l="24,25">will be</w>
+<w m="13,14" l="29,30">120</w>
+<w m="15" l="31">years</w>.</divine>”<note type="theological">The "120 years" is widely understood as a grace period before the Flood — the time given for humanity to repent. Alternatively, it may refer to a reduced human lifespan, but since later patriarchs (e.g., Abraham at 175, Gen 25:7) lived well beyond 120, the grace-period interpretation is more consistent with the narrative. The Septuagint preserves the same number (ἑκατὸν εἴκοσι ἔτη, "120 years")</note><note type="variant" covers="l=4-5,15,23">The Septuagint reads καταμείνῃ τὸ πνεῦμά μου ("My Spirit shall not remain") rather than the MT's יָדוֹן רוּחִי ("My Spirit shall not contend/judge"). The LXX verb καταμένω ("to remain, dwell") softens the sense from "contend" to "dwell," suggesting God's presence withdrawing rather than active striving. The MT's יָדוֹן (yadon, a hapax legomenon) is debated — it may mean "judge," "contend," or "remain." The LXX also lacks an explicit equivalent for the MT's בְּשַׁגַּם (b'shagam, "in that also"), rendering the sense more directly as "because they are flesh"</note></v>
+
+<v id="Gen 6:4">
+<w m="1" l="1,2,3">The Nephilim</w>
+<w m="2" l="4">were</w>
+<w m="3" l="5,6,7">on the earth</w>
+<w m="4,5" l="8,9,10,11">in those days</w>,
+<w m="6,7,8" l="12,13,14">and also afterward</w>,
+<w m="9" l="15,16">when</w>
+<w m="10,11,12,13" l="17,18,19,20,21,22">the sons of God went in to</w>
+<w m="14,15" l="23,24,25,26">the daughters of mankind</w>,
+<w m="16,17" l="27,28,29">and they bore children to them</w>.
+<w m="18,19" l="30,31,32,33">Those were the mighty men</w>
+<w m="20,21" l="34,36">who were of old</w>,
+<w m="22,23" l="37,38,39,40">men of renown</w><note type="lexical">The Nephilim (הַנְּפִילִים, ha-nephilim) are described as גִּבֹּרִים (gibborim, "mighty men") and אַנְשֵׁי הַשֵּׁם (anshei ha-shem, "men of the name/renown"). The Septuagint renders both הַנְּפִילִים and הַגִּבֹּרִים as οἱ γίγαντες ("the giants"), collapsing the two Hebrew terms into one Greek word. The root נָפַל (naphal, "to fall") suggests "the fallen ones" — those who fell upon others in violence, or who fell from heaven. The Nephilim appear again in Num 13:33, where the spies report seeing them in Canaan, suggesting the term became a byword for giants</note><note type="variant" covers="l=13,35">The Septuagint adds ἐκεῖνο ("that") at l=13 and αἰῶνος ("of the age/eternity") at l=35, expansions not present in the MT. The LXX's αἰῶνος corresponds to the MT's מֵעוֹלָם (m'olam, "from of old"), but the LXX places it differently in the clause structure</note>.</v>
+
+<v id="Gen 6:5">
+<w m="1" l="1,2">Then</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="-">saw</w>
+<w m="3" l="6">that</w>
+<w m="4,5,6,7" l="7,8,9,10,11,12,13,14">human wickedness was great on the earth</w>,
+<w m="8" l="15,16,17">and every</w>
+<w m="9,10" l="18">inclination of the thoughts</w>
+<w m="11" l="20,21,22">of his heart</w>
+<w m="12,13" l="23,25,26">was only evil</w>
+<w m="14,15" l="27,28,29">all the time</w><note type="theological">The "inclination" (יֵצֶר, yetzer) of the human heart is a key theological concept. The yetzer is the forming or shaping impulse of the human will — what humans are bent toward. Here the diagnosis is total: every (כָּל) inclination, only (רַק) evil, all the time (כָּל הַיּוֹם). The threefold "all/only/all" conveys the universality and totality of human corruption. This sets up the necessity of the Flood and anticipates Gen 8:21, where God acknowledges the same reality even after the Flood — the problem is not solved by judgment but by grace</note><note type="variant" covers="l=4-5,19,24">The Septuagint renders וַיַּרְא יְהוָה ("the LORD saw") as ἰδὼν δὲ κύριος ("the LORD, having seen"), using a participle rather than a finite verb. It also includes prepositions (ἐν, ἐπὶ) not separately represented in the MT's more compact syntax. The overall sense is the same, but the Greek construction is more explicit and dependent</note>.</v>
+
+<v id="Gen 6:6">
+<w m="1" l="1,2">And</w>
+<pn trans="Yahweh" m="2" l="3,4">the LORD</pn>
+<w m="1" l="-">regretted</w>
+<w m="3" l="5">that</w>
+<w m="4,5,6,7" l="6,7,8,9,10,11">He had made man on the earth</w>,
+<w m="8,9,10" l="12,13">and was grieved in His heart</w><note type="theological">The Hebrew וַיִּנָּחֶם (wayyinnachem) is from נָחַם (nacham), which can mean "to comfort" or "to be moved to pity / to regret." Here it describes God's grief over human wickedness. This is anthropomorphic language — God is described in human emotional terms to convey the gravity of the situation. The Septuagint renders it ἐνεθυμήθη ("He pondered/considered"), softening the emotional language. The parallel verb וַיִּתְעַצֵּב (wayyit'atstsev, "He was grieved") conveys deep pain — the Hitpael of עָצַב (atsav), the same root used for the woman's pain in Gen 3:16. God's grief echoes the pain of the curse</note>.</v>
+
+<v id="Gen 6:7">
+<w m="1" l="1,2">So</w>
+<pn trans="Yahweh" m="2" l="3,4">the LORD</pn>
+<w m="1" l="-">said</w>,
+“<divine><w m="-" l="-">I </w><w m="3" l="5">will blot out</w>
+<w m="4,5" l="6,7">man</w>
+<w m="6,7" l="8,9">whom I have created</w>
+<w m="8,9,10" l="10,11,12,13">from the face of the ground</w>—<w m="11" l="14,15">from man</w>
+<w m="12,13" l="16,17">to animals</w>,
+<w m="14,15" l="18,19,20">and to crawling creatures</w>,
+<w m="16,17,18" l="21,22,23,24,25">and to the birds of the heavens</w>—<w m="19" l="26">for I</w>
+<w m="20" l="27">am grieved</w>
+<w m="21" l="28">that</w>
+<w m="22" l="29,30">I have made them</w>.</divine>”</v>
+
+<v id="Gen 6:8">
+<w m="1" l="2">But</w>
+<pn trans="Noach" m="1" l="1">Noah</pn>
+<w m="2" l="3">found</w>
+<w m="3" l="4">favor</w>
+<w m="4" l="5">in the eyes of</w>
+<pn trans="Yahweh" m="5" l="6">the LORD</pn><note type="lexical">The wordplay between חֵן (chen, "favor, grace") and נֹחַ (Noach, "Noah") is lost in English but powerful in Hebrew: Noah (נֹחַ) found grace (חֵן). The root of "favor" (חָנַן, chanan) and the name Noah (from נוּחַ, nuach, "to rest") create a phonetic echo — the one who brings rest (Gen 5:29) receives grace. This is the first occurrence of חֵן ("favor, grace") in the Bible</note><note type="variant" covers="l=7-8">The Septuagint adds τοῦ θεοῦ ("of God") after κυρίου ("the Lord"), expanding the MT's simple divine name. The sense remains "before the LORD"</note>.</v>
+
+<h>Noah and the Flood</h>
+
+<v id="Gen 6:9">
+<w m="1" l="1,2">This</w>
+<w m="-" l="-">is</w>
+<w m="2" l="3,4">the account</w>
+<pn trans="Noach" m="3" l="5">of Noah</pn>.
+<pn trans="Noach" m="4" l="6">Noah</pn>
+<w m="8" l="10">was</w>
+<w m="5,6" l="7,8">a righteous man</w>,
+<w m="7" l="9">blameless</w>
+<w m="9" l="11,12,13,14">in his generation</w>;
+<pn trans="Noach" m="13" l="18">Noah</pn>
+<w m="10,11,12" l="15,16,17">walked with God</w><note type="lexical">The same phrase, הִתְהַלֵּךְ אֶת־ הָאֱלֹהִים ("walked with God"), is used of Enoch in Gen 5:22, 5:24. The Hitpael verb הִתְהַלֵּךְ (hit'halek) conveys habitual, ongoing walking — intimate fellowship and consistent devotion. Noah is the second person in Genesis described this way. The Septuagint renders it εὐηρέστησεν τῷ θεῷ ("pleased God" / "was well-pleasing to God"), shifting from the walking metaphor to a more direct statement of divine approval. "Righteous" (צַדִּיק, tsaddiq) and "blameless" (תָּמִים, tamim) are paired — the first refers to right conduct, the second to wholeness or integrity</note>.</v>
+
+<v id="Gen 6:10">
+<w m="1" l="1,2">And</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">had</w>
+<w m="3,4" l="4,5">three sons</w>:
+<w m="5" l="6"></w><pn trans="Shem" m="6" l="7">Shem</pn>,
+<w m="7" l="8"></w><pn trans="Cham" m="8" l="9">Ham</pn>,
+<w m="9" l="10"></w><pn trans="Yefet" m="10" l="11">and Japheth</pn>.</v>
+
+<v id="Gen 6:11">
+<w m="2" l="3,4">The earth</w>
+<w m="1" l="1,2">was corrupt</w>
+<w m="3,4" l="5,6,7">before God</w>,
+<w m="6" l="10,11">and the earth</w>
+<w m="5" l="8,9">was filled</w>
+<w m="7" l="12">with violence</w><note type="lexical">The Hebrew חָמָס (chamas) means "violence" or "wrong" — not just physical violence but injustice and destructive conduct. The Septuagint renders it ἀδικίας ("injustice, unrighteousness"), broadening the sense beyond physical violence to include moral corruption. The root שָׁחַת (shachat, "corrupt, destroy") appears three times in this passage (v11, v12, v13, v17) — the earth was corrupt (Nifal), all flesh had corrupted (Hifil) their way, and God would destroy (Hifil) them. The same root ties the human corruption to its consequence</note>.</v>
+
+<v id="Gen 6:12">
+<w m="1" l="1,2">And</w>
+<pn trans="Elohim" m="2" l="4,5">God</pn>
+<w m="1" l="-">saw</w>
+<w m="3" l="6"></w>
+<w m="4" l="7">the earth</w>,
+<w m="5,6" l="8,9,10">and saw that it was corrupt</w>,
+<w m="7" l="11">for</w>
+<w m="8,9,10,11,12" l="12,13,14,15,16,17">all flesh had corrupted its way</w>
+<w m="13,14" l="18,19,20">on the earth</w><note type="variant" covers="l=3">The Septuagint adds κύριος ("the Lord") before "God" here, reading "the Lord God" where the MT has simply אֱלֹהִים ("God")</note>.</v>
+
+<v id="Gen 6:13">
+<w m="1" l="1,2">So</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">said</w>
+<w m="3" l="5">to</w>
+<pn trans="Noach" m="3" l="6">Noah</pn>,
+“<divine><w m="4,5,6" l="7,8,9">The end of all flesh</w>
+<w m="7" l="10">has come</w>
+<w m="8" l="11,12">before Me</w>,
+<w m="9" l="13">because</w>
+<w m="10,11,12,13" l="14,15,16,17,18,19">the earth is filled with violence through them</w>,
+<w m="14" l="20,21">and behold</w>,
+<w m="-" l="-">I </w><w m="15,16,17" l="22,23,24,25,26,27">will destroy them and the earth</w>.</divine>”</v>
+
+<v id="Gen 6:14">
+“<divine><w m="1" l="1">Make</w>
+<w m="2" l="2,3">for yourself</w>
+<w m="3" l="4">an ark</w>
+<w m="4,5" l="5,6,7">of gopher wood</w><note type="lexical">Hebrew: גֹּפֶר (gopher) — a hapax legomenon of uncertain meaning. Most scholars identify it as a type of wood, possibly cypress (from the resinous quality) or cedar. The Septuagint renders it ξύλων τετραγώνων ("squared/four-cornered wood"), interpreting the term as describing the shape of the planks rather than the species of tree. The traditional "gopher wood" preserves the Hebrew as a transliteration</note>;
+<w m="6" l="8">with rooms</w>
+<w m="7,8,9" l="9,10,11">make the ark</w>,
+<w m="10,11,12" l="12,13,14,15">and coat it inside</w>
+<w m="13,14" l="16,17,18,19">and outside with pitch</w>.</divine>”<note type="lexical">The "ark" (תֵּבָה, tevah) is a unique term used only here and for the basket of Moses (Exod 2:3-5). The Septuagint renders it κιβωτός ("chest, box"), the same word used for the ark of the covenant. The "rooms" (קִנִּים, qinnim) literally means "nests" — the LXX renders it νοσσιὰς ("brood-nests"), preserving the tender imagery of compartments as nests for the animals. The "pitch" (כֹּפֶר, kopher) is from the same root as כִּפֶּר ("atonement, covering") — the ark is "covered" to make it waterproof, a linguistic echo of atonement</note><note type="variant" covers="l=2">The Septuagint adds οὖν ("therefore/then") at l=2, a connective particle absent in the MT. The LXX also renders "gopher" (גֹּפֶר) as τετραγώνων ("four-cornered"), interpreting the wood type as a description of the plank shape</note></v>
+
+<v id="Gen 6:15">
+“<divine><w m="1,2,3,4" l="1,2,3,4,5">And this is how you are to make it</w>:
+<w m="5,6,7" l="6,7">300 cubits</w>
+<w m="8,9" l="8,9,10,11">the ark's length</w>,
+<w m="10,11" l="12,13,14">50 cubits</w>
+<w m="12" l="15,16">its width</w>,
+<w m="13,14" l="17,18,19">and 30 cubits</w>
+<w m="15" l="20,21,22">its height</w>.</divine>”<note type="cultural">A cubit (אַמָּה, ammah) is the length from the elbow to the fingertip, approximately 18 inches (45 cm). The ark's dimensions — 300 × 50 × 30 cubits — would be roughly 450 × 75 × 45 feet (137 × 23 × 14 meters), giving it a displacement of about 43,000 tons. This is the dimensions of a large cargo vessel, designed for stability and capacity rather than navigation. The Septuagint preserves the same dimensions</note></v>
+
+<v id="Gen 6:16">
+“<divine><w m="1,2,3" l="1,2,3,4">You are to make a roof for the ark</w>,
+<w m="4,5,6,7" l="5,6,7,8,9,10">and finish it to a cubit from the top</w>.
+<w m="8,9,10,11" l="11,12,13,14,15,16,17,18">And you are to place the ark's door in its side</w>.
+<w m="12,13,14,15" l="19,20,21,22,23,24">Make it with lower, second, and third decks</w>.</divine>”<note type="lexical">The "roof" (צֹהַר, tsohar) is a unique term, possibly meaning "light" or "opening" — the root צְהֹרִים means "noon, midday." Some interpret this as a window or skylight that lets in light, finished to within a cubit of the top. The Septuagint renders it ἐπισυνάγων ("gathering together"), interpreting it as the action of completing the roof. The "decks" are implied — the Hebrew uses ordinal adjectives (תַּחְתִּיִּים שְׁנִיִּים וּשְׁלִשִׁים, "lower, second, and third"), which the LXX renders as κατάγαια ("ground-floor"), διώροφα ("two-storied"), and τριώροφα ("three-storied")</note></v>
+
+<v id="Gen 6:17">
+“<divine><w m="1,2" l="1,2,3">And behold, I</w>
+<w m="3" l="4">am bringing</w>
+<w m="4" l="5"></w>
+<w m="5,6" l="6,7">the floodwaters</w>
+<w m="7,8" l="8,9,10">upon the earth</w>
+<w m="9" l="11">to destroy</w>
+<w m="10,11" l="12,13">all flesh</w>
+<w m="12,13,14,15" l="14,15,16,17,18">in which is the breath of life</w>
+<w m="16,17" l="19,20,21">under the heavens</w>;
+<w m="18,19,20" l="22,23,24,25,26,27,28">everything that is on the earth</w>
+<w m="21" l="29">will perish</w>.</divine>”<note type="lexical">The "floodwaters" (מַבּוּל, mabbul) is a technical term used exclusively for the universal Flood of Noah — it appears only in Genesis 6-11 and Ps 29:10. The Septuagint renders it κατακλυσμός ("cataclysm, deluge"), from which English "cataclysm" derives. The "breath of life" (רוּחַ חַיִּים, ruach chayyim) is the same phrase used in Gen 7:15 — the life-breath that animates all flesh. The phrase "everything on the earth will perish" (יִגְוָע, yigva) uses a verb meaning "to expire, breathe one's last" — the same word used of death in the patriarchal narratives</note></v>
+
+<v id="Gen 6:18">
+“<divine><w m="1" l="1">But</w><w m="-" l="-"> I </w><w m="1" l="2">will establish</w>
+<w m="2,3" l="3,5">My covenant</w>
+<w m="4" l="6">with you</w>,
+<w m="-" l="-"> and you </w><w m="5" l="9">will enter</w>
+<w m="6,7" l="10,11,12">the ark</w>—<w m="8" l="-">you</w>,
+<w m="9" l="14,15,16,17">your sons</w>,
+<w m="10" l="18,19,20,21">your wife</w>,
+<w m="11,12" l="22,23,24,25,26,27">and your sons' wives</w>
+<w m="13" l="28,29">with you</w>.</divine>”<note type="theological">This is the first explicit mention of "covenant" (בְּרִית, berit) in the Bible. The Septuagint renders it διαθήκη ("covenant, testament"), the standard LXX term for berit. The covenant with Noah is universal — it is not with one nation but with all humanity and all creation (cf. Gen 9:9-11). The phrase "I will establish" (וַהֲקִמֹתִי, Hifil conjugation) conveys the sense of confirming or upholding an existing promise, not initiating a new one — God's commitment to Noah flows from His purposes in creation</note><note type="variant" covers="l=4,7-8,13">The Septuagint adds several words not present in the MT: διαθήκην at l=4 and emphatic pronouns/verb forms at l=7-8 and l=13. These are stylistic expansions that do not materially change the sense</note></v>
+
+<v id="Gen 6:19">
+“<divine><w m="1,2" l="4,5,6,7,8">And from every living thing</w>,
+<w m="3,4" l="9,16,17,18,19">from all flesh</w>,
+<w m="5" l="20">two</w>
+<w m="6,7" l="21,22,23,24">of every kind you shall bring</w>
+<w m="8,9" l="25,26,27">into the ark</w>
+<w m="10" l="28,29">to keep them alive</w>
+<w m="11" l="30,31">with you</w>;
+<w m="12" l="32">male</w>
+<w m="13" l="33,34">and female</w>
+<w m="14" l="35">they shall be</w>.</divine>”<note type="variant" covers="l=1-3,10-15,21,24">The Septuagint expands this verse with extra animal categories and connective wording, spelling out groups more fully than the compressed MT phrasing. The core instruction remains the same: Noah is to bring male and female pairs into the ark to preserve life</note></v>
+
+<v id="Gen 6:20">
+“<divine><w m="1,2" l="1,2,3,4,5,6,7,8">From the birds according to their kinds</w>,
+<w m="3,4,5" l="9,10,11,12,13,14,15">and from the animals according to their kinds</w>,
+<w m="6,7,8,9" l="16,17,18,19,20,21,22,23,24,25,26,27,28">and from every crawling creature of the ground according to its kind</w>—<w m="10,11" l="29,30,31,32">two of every kind</w>
+<w m="12" l="33">will come</w>
+<w m="13" l="34">to you</w>
+<w m="14" l="35,36,37,38,39,40,41">to be kept alive</w>.</divine>”<note type="lexical">The phrase לְמִינֵהוּ (l'minehu, "according to its kind") appears three times in this verse — for birds, animals, and crawling creatures. The same phrase recurs in the creation account (Gen 1:11-12, 21, 24-25) for plants and animals reproducing "according to their kinds." The Septuagint renders it κατὰ γένος ("according to genus/kind"), preserving the taxonomic sense. The animals "will come to you" (יָבֹאוּ אֵלֶיךָ) — God Himself directs the animals to Noah; Noah does not have to hunt or gather them</note></v>
+
+<v id="Gen 6:21">
+“<divine><w m="1" l="1,2">And you</w>
+<w m="2" l="3">are to take</w>
+<w m="3" l="4">for yourself</w>
+<w m="4,5" l="5,6,7,8">every kind of food</w>
+<w m="6,7" l="9,10">that is eaten</w>,
+<w m="8" l="11,12">and gather it</w>
+<w m="9" l="13,14">to yourself</w>;
+<w m="10" l="15,16">and it will be</w>
+<w m="11" l="17">for you</w>
+<w m="12" l="18,19">and for them</w>
+<w m="13" l="20">as food</w>.</divine>”<note type="cultural">This is the first mention of food storage in the Bible. The diet before the Flood was vegetarian (Gen 1:29-30); permission to eat meat comes only after the Flood (Gen 9:3). The "food that is eaten" (מַאֲכָל אֲשֶׁר יֵאָכֵל) refers to the plant-based diet prescribed in Gen 1:29. The Septuagint renders "food" as βρωμάτων ("foods") and "as food" as φαγεῖν ("to eat"), using two different Greek words for the same Hebrew root אָכַל (akhal, "to eat")</note></v>
+
+<v id="Gen 6:22">
+<w m="1" l="1,2">So</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">did</w>
+<w m="3,4" l="4,5">everything that</w>
+<w m="5,6" l="6,7">had been commanded to him by</w>
+<pn trans="Elohim" m="7" l="8,9,10">God</pn>;
+<w m="8,9" l="11,12">that is what he did</w><note type="theological">Noah's obedience is presented as complete and exact: he did "everything" (כְּכֹל, "according to all") that God commanded, "precisely so" (כֵּן, "thus"). This echoes the formula used of Moses' obedience in building the tabernacle (Exod 39:42-43, 40:16) — Noah is portrayed as a new Adam, a new builder, whose obedience stands in stark contrast to the corruption of "all flesh" (v12)</note>.</v>
+<v id="Gen 7:1">
+<w m="1" l="1,2">Then</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="-">said</w>
+<w m="3" l="6,7">to Noah</w>,
+“<divine><w m="4,8,9" l="8,15,16,17">Go into the ark</w>,
+<w m="5" l="-">you</w>
+<w m="6,7" l="10,11,12,13,14">and all your household</w>,
+<w m="10" l="18">because</w>
+<w m="11,12,13" l="19,20,21">I have seen you righteous</w>
+<w m="14" l="22,23">before Me</w>
+<w m="15,16" l="24,25,26,27">in this generation</w>.</divine>”<note type="theological">Noah is not called righteous because he is sinless, but because he stands in faithful contrast to a corrupt generation. Genesis presents Noah as a righteous and blameless man in his generation (Gen 6:9), and here the LORD Himself confirms that assessment</note><note type="variant" covers="l=4-5,9,19">The Septuagint expands the address with "the God" and additional pronouns ("you"), but the sense remains unchanged: Noah and his household are to enter the ark because Noah has been found righteous before God</note></v>
+
+<v id="Gen 7:2">
+“<divine><w m="1,2,3" l="1,2,3,4,5,6">From every clean animal</w>
+<w m="4,5" l="7,8">you are to take with you</w>
+<w m="6,7" l="10,11">seven pairs</w>,
+<w m="8,9" l="12,13,14">a male and its mate</w>;
+<w m="10,11,12,13" l="15,16,17,18,19,20,21">and from the unclean animals</w>,
+<w m="14,15,16,17,18" l="22,23,24,25,26">two, a male and its mate</w>.</divine>”<note type="cultural">This is the first appearance of the clean/unclean animal distinction in Scripture, prior to Sinai. The larger number of clean animals likely anticipates post-flood sacrifice (Gen 8:20) and continued preservation for breeding</note><note type="variant" covers="l=7,9">The Septuagint uses an explicit imperative "bring in" and an extra pronoun "you" in the first clause, but the instruction is the same</note></v>
+
+<v id="Gen 7:3">
+“<divine><w m="1,2,3" l="1,2,3,4,5,6">Also from the birds of the heavens</w>,
+<w m="4,5" l="9,10">seven pairs</w>,
+<w m="6,7" l="11,12,13">male and female</w>,
+<w m="8,9" l="26,27">to keep offspring alive</w>
+<w m="10,11,12,13" l="28,29,30,31">on the face of all the earth</w>.</divine>”<note type="variant" covers="l=7-8,14-25">The Septuagint greatly expands this verse with an explanatory phrase about preserving seed for all the earth. The MT is more compact, but the core meaning is the same: the birds are preserved for continued life after the flood</note></v>
+
+<v id="Gen 7:4">
+“<divine><w m="1,2,3,4" l="1,2,3,4">For in seven more days</w>,
+<w m="5" l="5">I</w>
+<w m="6" l="6,7">will send rain</w>
+<w m="7,8" l="8,9,10">upon the earth</w>
+<w m="9,10" l="11,12">for forty days</w>
+<w m="11,12" l="13,14,15">and forty nights</w>;
+<w m="13,14" l="16,17,18">and I will wipe out</w>
+<w m="15,16,17,18" l="19,20,21,22">every living thing that I have made</w>
+<w m="19,20,21" l="23,24,25,26">from the face of the ground</w>.</divine>”<note type="lexical">The word הַיְקוּם (ha-yequm) refers to everything that stands up or has arisen into life — all living existence established on the ground. The judgment is portrayed as a reversal of creation</note></v>
+
+<v id="Gen 7:5">
+<w m="1" l="1,2">So</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">did</w>
+<w m="3,4" l="4,5">all that</w>
+<pn trans="Yahweh" m="6" l="8">the LORD</pn>
+<w m="5" l="6,7">had commanded him</w><note type="theological">As in Gen 6:22, Noah's obedience is immediate and comprehensive. The repeated obedience formula underscores that Noah survives not by ingenuity but by trusting response to divine command</note><note type="variant" covers="l=9-10">The Septuagint adds "the God" after "Lord" here, but the basic sense remains the same</note>.</v>
+
+<v id="Gen 7:6">
+<pn trans="Noach" m="1" l="1">Noah</pn>
+<w m="1" l="2">was</w>
+<w m="2,3,4,5" l="3,4,5">600 years old</w>
+<w m="6,7,8,9,10" l="6,7,8,9,10,11,12,13">when the floodwaters came upon the earth</w><note type="variant" covers="l=3,5">The Septuagint makes the age formula more explicit with separate equivalents for "was" and "six hundred," but the chronological statement is the same</note>.</v>
+
+<v id="Gen 7:7">
+<w m="1" l="1,2">Then</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">entered</w>
+<w m="3" l="4,5,6,7">with his sons</w>,
+<w m="4" l="8,9,10,11">his wife</w>,
+<w m="5,6" l="12,13,14,15,16,17">and his sons' wives</w>
+<w m="7,8,9" l="18,19,20,21,22">into the ark with him</w>
+<w m="10,11,12" l="23,24,25,26,27">because of the waters of the flood</w><note type="variant" covers="l=1,18">The Septuagint adds an explicit verb for entering and an extra preposition for "with," but the narrative sense is unchanged</note>.</v>
+
+<v id="Gen 7:8">
+<w m="1,2,3" l="5,6,7,8,9,10">From the clean animals</w>,
+<w m="4,5,6,7,8" l="11,12,13,14,15,16,17">and from the unclean animals</w>,
+<w m="9,10" l="-">and from the birds</w>,
+<w m="11,12,13,14,15" l="18,19,20,21,22,23,24,25,26">and everything that crawls on the ground</w><note type="variant" covers="l=1-4,15">The Septuagint leads with the birds and compresses some of the Hebrew relative phrasing. The MT lists the categories in a slightly different order</note>,</v>
+
+<v id="Gen 7:9">
+<w m="1,2" l="1,2">two by two</w>
+<w m="3,4,5,6,7" l="3,4,5,6,7,8">came to Noah into the ark</w>,
+<w m="8,9" l="9,10,11">male and female</w>,
+<w m="10,11,12,13,14" l="12,13,14,15,16">just as God had commanded Noah</w><note type="variant" covers="l=3">The Septuagint adds an extra connective before the comparison clause, but the sense remains the same</note>.</v>
+
+<v id="Gen 7:10">
+<w m="1" l="1,2">And it happened</w>
+<w m="2,3" l="3,4,5,6">after seven days</w>
+<w m="4,5,6,7,8" l="7,8,9,10,11,12,13,14,15">that the waters of the flood came upon the earth</w>.</v>
+
+<v id="Gen 7:11">
+<w m="1,2,3,4,5" l="1,2,3,4,5,6,7">In the 600th year of</w>
+<pn trans="Noach" m="6" l="8,9">Noah's</pn>
+<w m="1,2,3,4,5" l="-">life</w>,
+<w m="7,8" l="10,11,12">in the second month</w>,
+<w m="9,10,11,12" l="13,14,15,16,17">on the seventeenth day of the month</w>,
+<w m="13,14" l="18,19,20">on that day</w>
+<w m="15,16,17,18,19" l="21,22,23,24,25,26">all the fountains of the great deep burst open</w>,
+<w m="20,21,22" l="27,28,29,30,31,32">and the floodgates of the heavens were opened</w><note type="lexical">The flood is described from below and above: the "fountains of the deep" and the "floodgates of the heavens." The imagery reverses the separation of waters established in Genesis 1, portraying the deluge as an undoing of creation order</note><note type="variant" covers="m=19;l=10-11">The MT includes "great" with "the deep," while the Septuagint makes "second" explicit with separate Greek words in the date formula. These are stylistic differences in otherwise parallel descriptions</note>.</v>
+
+<v id="Gen 7:12">
+<w m="1" l="1,2">And there was</w>
+<w m="2,3,4" l="3,4,5,6,7">rain upon the earth</w>
+<w m="5,6" l="8,9">forty days</w>
+<w m="7,8" l="10,11,12">and forty nights</w>.</v>
+
+<v id="Gen 7:13">
+<w m="1,2,3" l="1,2,3,4">On that very day</w>,
+<pn trans="Noach" m="5" l="6">Noah</pn>
+<w m="4" l="5">entered</w>
+<w m="17,18" l="25,26,27">the ark</w>
+<w m="-" l="-">with</w>
+<pn trans="Shem" m="6" l="7">Shem</pn>,
+<pn trans="Cham" m="7" l="8">Ham</pn>,
+<pn trans="Yefet" m="8" l="9">and Japheth</pn>,
+<w m="9" l="10">the sons</w>
+<w m="10" l="11">of Noah</w>,
+<w m="11,12" l="12,13,14,15">Noah's wife</w>,
+<w m="13,14,15,16" l="16,17,18,19,20,21,22,23,24">and the three wives of his sons with them</w><note type="variant" covers="l=5,23">The Septuagint adds an explicit entry verb and an extra "with" before the ark phrase, but the list of those entering is the same</note>.</v>
+
+<v id="Gen 7:14">
+<w m="1" l="-">They</w>
+<w m="2,3,4" l="1,2,3,4,5,6">and every wild animal according to its kind</w>,
+<w m="5,6,7" l="7,8,9,10,11,12">every livestock animal according to its kind</w>,
+<w m="8,9,10,11,12,13" l="13,14,15,16,17,18,19,20,21">every crawling creature that crawls on the earth according to its kind</w>,
+<w m="14,15,16" l="22,23,24,25,26">and every bird according to its kind</w>,
+<w m="17,18,19,20" l="-">every winged creature of every sort</w>.</v>
+
+<v id="Gen 7:15">
+<w m="1" l="1">And</w>
+<w m="1" l="-">they</w>
+<w m="2,3,4,5" l="2,3,4,5,6">came to Noah into the ark</w>,
+<w m="6,7" l="7,8">two by two</w>,
+<w m="8,9" l="9,10,11">from every creature</w>
+<w m="10,11,12,13" l="12,13,14,15,16">in which was the breath of life</w><note type="variant" covers="l=1,13">The Septuagint adds an explicit entry verb and an extra relative pronoun, but the sense matches the MT closely</note>.</v>
+
+<v id="Gen 7:16">
+<w m="1" l="1,2,3">And those that entered</w>,
+<w m="2,3" l="4,5,6">male and female</w>
+<w m="4,5,6" l="7,8,9,10">from every living thing</w>,
+<w m="7,8,9,10" l="11,12,13,14,15,16">entered just as God had commanded him</w>;
+<w m="11" l="17">and</w>
+<pn trans="Yahweh" m="12" l="19">the LORD</pn>
+<w m="11,13" l="18,22,23">shut him in</w><note type="theological">The final securing of the ark is done by the LORD Himself. Noah enters in obedience, but God closes him in safety. The preservation of life in the ark is therefore explicitly divine protection, not merely human preparation</note><note type="variant" covers="l=10,20-21,24-25">The Septuagint adds "the God" and explicitly mentions the ark at the end of the verse, clarifying that the LORD shut the ark from the outside</note>.</v>
+
+<v id="Gen 7:17">
+<w m="1,2" l="1,2,3,4">And the flood came</w>
+<w m="3,4" l="5,6">forty days</w>
+<w m="5,6" l="10,11,12">upon the earth</w>;
+<w m="7,8" l="13,14,15,16">and the waters increased</w>
+<w m="9,10,11" l="17,18,19,20">and lifted up the ark</w>,
+<w m="12,13,14" l="21,22,23,24,25">and it rose above the earth</w><note type="variant" covers="l=7-9">The Septuagint repeats "forty nights" here in addition to "forty days," harmonizing with v12. The MT here mentions only the forty days</note>.</v>
+
+<v id="Gen 7:18">
+<w m="1,2" l="1,2,3,4">And the waters prevailed</w>
+<w m="3,4" l="5,6,7">and increased greatly</w>
+<w m="5,6" l="8,9,10">upon the earth</w>,
+<w m="7,8,9,10,11" l="11,12,13,14,15,16,17">and the ark floated on the surface of the waters</w>.</v>
+
+<v id="Gen 7:19">
+<w m="1,2" l="1,2,3,4">And the waters prevailed</w>
+<w m="3,4" l="5,6">overwhelmingly</w>
+<w m="5,6" l="7,8,9">upon the earth</w>,
+<w m="7,8,9,10,11,12,13,14" l="10,11,12,13,14,15,16,17,18,19,20,21">and all the high mountains under all the heavens were covered</w><note type="lexical">The doubled מְאֹד מְאֹד (me'od me'od) intensifies the statement: the waters prevailed exceedingly, overwhelmingly. The flood is described in deliberately total terms</note>.</v>
+
+<v id="Gen 7:20">
+<w m="5,6" l="4,5,6,7">The waters rose</w>
+<w m="1,2,3" l="1,2,3">fifteen cubits</w>
+<w m="4" l="-">above</w>,
+<w m="7,8" l="8,9,10,11,12,13,14">and covered the mountains</w><note type="lexical">The Hebrew מִלְמַעְלָה (milma'lah, "upward/above") indicates the waters covered the mountaintops to a depth of fifteen cubits — the water level was fifteen cubits above the highest peaks</note><note type="variant" covers="l=10,13-14">The Septuagint explicitly adds "all" and "high" to the mountains here, echoing the fuller statement of v19</note>.</v>
+
+<v id="Gen 7:21">
+<w m="1" l="1,2">And</w>
+<w m="2,3,4,5,6" l="3,4,5,6,7,8">every living thing that moved on the earth</w>
+<w m="1" l="-">perished</w>:
+<w m="7" l="9,10">the birds</w>,
+<w m="8" l="11,12,13">the livestock</w>,
+<w m="9" l="14,15,16">the wild animals</w>,
+<w m="10,11,12,13,14" l="17,18,19,20,21,22,23">every swarming creature that swarmed on the earth</w>,
+<w m="15,16" l="24,25,26">and all mankind</w><note type="variant" covers="l=4">The Septuagint adds an explicit equivalent for "flesh" here, slightly expanding the opening clause</note>.</v>
+
+<v id="Gen 7:22">
+<w m="1,2,3,4,5,6" l="1,2,3,4,5,6">Everything that had the breath of life in its nostrils</w>,
+<w m="7,8,9" l="7,8,9,10,11,12,13">everything that was on dry land</w>,
+<w m="10" l="14">died</w><note type="lexical">"The breath of life in its nostrils" recalls God's life-giving breath in Gen 2:7. The flood does not merely end biological existence; it withdraws the life-breath from the land-dwelling world</note>.</v>
+
+<v id="Gen 7:23">
+<w m="1" l="1,2">So</w>
+<w m="1,2" l="-">He blotted out</w>
+<w m="3,4,5,6,7,8" l="3,4,5,6,7,8,9,10,11,12">every living thing that was on the face of the ground</w>—<w m="9,10,11" l="13,14,15,16">from man to livestock</w>,
+<w m="12,13" l="17,18">to crawling creatures</w>,
+<w m="14,15,16" l="19,20,21,22,23">and to the birds of the heavens</w>.
+<w m="17,18,19" l="24,25,26,27,28">They were blotted out from the earth</w>,
+<w m="20,21,22,23,24,25" l="29,30,31,32,33,34,35,36,37,38,39">and only Noah remained, and those with him in the ark</w><note type="variant" covers="l=9-10,35">The Septuagint expands "the face of the ground" with additional wording and includes an extra preposition before "with him." The overall meaning remains the same: all land life outside the ark was erased, and only Noah and those with him survived</note>.</v>
+
+<v id="Gen 7:24">
+<w m="1,2" l="1,2,3,4">And the waters prevailed</w>
+<w m="3,4" l="5,6,7">upon the earth</w>
+<w m="5,6,7" l="8,9,10">150 days</w>.</v>
+
+<v id="Gen 8:1">
+<w m="1" l="1,2">And</w>
+<pn trans="Elohim" m="2" l="3,4">God</pn>
+<w m="1" l="-">remembered</w>
+<pn trans="Noach" m="3,4" l="5,6">Noah</pn>,
+<w m="5,6,7" l="7,8,9,10">and every animal</w>,
+<w m="8,9,10" l="11,12,13,14">and all the livestock</w>
+<w m="11" l="23,24">that</w>
+<w m="12,13" l="26,27,28,29">were with him in the ark</w>;
+<w m="14" l="30,31">and</w>
+<pn trans="Elohim" m="15" l="32,33">God</pn>
+<w m="14" l="-">sent</w>
+<w m="16" l="34">a wind</w>
+<w m="17,18" l="35,36,37">across the earth</w>,
+<w m="19" l="38">and</w>
+<w m="20" l="40,41">the waters</w>
+<w m="19" l="39">began to subside</w><note type="theological">God "remembering" in Scripture is not a recovery from forgetfulness but the activation of covenant faithfulness — God acts on behalf of the one He remembers. Here God's remembrance of Noah is the turning point of the flood narrative: judgment gives way to preservation and restoration</note><note type="variant" covers="l=15-22,25">The Septuagint expands the list of creatures with explicit "birds" and "creeping things" phrases and an extra preposition "with," but the sense matches the MT</note>.</v>
+
+<v id="Gen 8:2">
+<w m="1" l="1,2">And</w>
+<w m="2,3" l="3,4,5,6">the springs of the deep</w>
+<w m="4,5" l="7,8,9,10,11">and the floodgates of the heavens</w>
+<w m="1" l="-">were closed</w>;
+<w m="6" l="12">and</w>
+<w m="7" l="14,15">the rain</w>
+<w m="6" l="13">was restrained</w>
+<w m="8,9" l="16,17,18">from the sky</w>.</v>
+
+<v id="Gen 8:3">
+<w m="1" l="1,2">And</w>
+<w m="2" l="3,4">the waters</w>
+<w m="1" l="-">receded</w>
+<w m="5,6" l="9">steadily</w><note type="idiom" covers="m=5,6">Hebrew: הָלוֹךְ וָשׁוֹב (haloch vashov), literally "going and returning" — an idiom of continuous, alternating motion, conveying the sense of "steadily" or "continually back and forth." The same idiom pattern appears in Gen 8:7 of the raven's restless flight</note>
+<w m="3,4" l="6,7,8">from the earth</w>;
+<w m="7" l="10,11">and</w>
+<w m="8" l="12,13">the waters</w>
+<w m="7" l="-">had gone down</w>
+<w m="9,10,11,12" l="14,15,16,17,18">after 150 days</w><note type="variant" covers="l=5,16">The Septuagint adds a participle "going" and an extra conjunction, but the chronological statement is the same</note>.</v>
+
+<v id="Gen 8:4">
+<w m="1" l="1,2">And</w>
+<w m="3,4" l="5,6,7,8">in the seventh month</w>,
+<w m="5,6,7,8" l="9,10,11,12,13">on the seventeenth day of the month</w>,
+<w m="2" l="3,4">the ark</w>
+<w m="1" l="-">came to rest</w>
+<w m="9,10" l="14,15,16">on the mountains</w>
+<pn trans="Ararat" m="11" l="17,18">of Ararat</pn><note type="lexical">Ararat in Scripture refers to a highland region (roughly modern eastern Turkey/Armenia), not a single peak. The plural "mountains of Ararat" indicates the ark lodged somewhere in that mountainous region</note>.</v>
+
+<v id="Gen 8:5">
+<w m="1" l="1,2,3">And the waters</w>
+<w m="2" l="-">were</w>
+<w m="3,4" l="4,5">continuing to recede</w>
+<w m="5,6,7" l="6,9,10,11,12,13,14">until the tenth month</w>;
+<w m="8,9,10" l="15,16,17,18">on the first day of the month</w>,
+<w m="11,12,13" l="19,20,21,22,23">the tops of the mountains became visible</w>.<note type="variant" covers="l=7-8">The Septuagint adds an explicit "the tenth" here, but the chronological statement is the same</note></v>
+
+<v id="Gen 8:6">
+<w m="1" l="1,2">After</w>
+<w m="2,3,4" l="3,4,5">forty days</w>,
+<pn trans="Noach" m="6" l="7">Noah</pn>
+<w m="5" l="6">opened</w>
+<w m="7,8,9" l="8,9,10,11">the window of the ark</w>
+<w m="10,11" l="12,13">he had made</w>.</v>
+
+<v id="Gen 8:7">
+<w m="1" l="1,2">and sent out</w>
+<w m="2,3" l="3,4">a raven</w>;
+<w m="4,5,6" l="11,12,14">it kept flying back and forth</w>
+<w m="7,8,9,10,11" l="15,16,17,18,19,20,21,22">until the waters had dried up from the earth</w><note type="variant" covers="l=5-10,13">The Septuagint expands the raven episode with an explicit purpose clause ("to see if the water had abated") and an explicit negative ("did not return"). The MT is more compact, portraying the raven's restless circling</note>.</v>
+
+<v id="Gen 8:8">
+<w m="1" l="1,2">Then he sent out</w>
+<w m="2,3" l="3,4">a dove</w>
+<w m="4" l="5,6">from him</w>
+<w m="5,6" l="7,8,9">to see if the waters had receded</w>
+<w m="7,8,9,10" l="10,11,12,14,15">from the surface of the ground</w><note type="variant" covers="l=13">The Septuagint adds an explicit equivalent for "face/surface" here, but the sense is the same</note>.</v>
+
+<v id="Gen 8:9">
+<w m="1,2" l="1,2,3">But the dove found</w>
+<w m="3,4,5,6" l="4,5,6,7,9">no resting place for her foot</w>,
+<w m="7" l="10">so she returned</w>
+<w m="8" l="11,12">to him</w>,
+<w m="9,10" l="13,14,15">to the ark</w>,
+<w m="11,12,13,14,15,16" l="16,17,18,19,22,23,24">because the waters were still on the surface of all the earth</w>;
+<w m="17" l="25,26">so he reached out</w>
+<w m="18" l="27,28,29">his hand</w>,
+<w m="19" l="30,31">took her</w>,
+<w m="20" l="32">and brought</w>
+<w m="21,22,23,24" l="34,35,36,37,38,39">her back to him into the ark</w><note type="variant" covers="l=8,18,20-21,33">The Septuagint adds an explicit "foot," a copula "was," an extra "all/every," "face," and a verb "brought in" — all stylistic expansions of the same narrative</note>.</v>
+
+<v id="Gen 8:10">
+<w m="1" l="1,2">He waited</w>
+<w m="2,3,4,5" l="3,4,5,6">seven more days</w>,
+<w m="6,7" l="7,8">and again sent out</w>
+<w m="8,9" l="9,10">the dove</w>
+<w m="10,11" l="11,12,13">from the ark</w>.</v>
+
+<v id="Gen 8:11">
+<w m="1" l="1,2">And</w>
+<w m="2,3" l="3,4,5,6">the dove returned to him</w>
+<w m="4,5" l="7,9">at evening time</w>,
+<w m="6" l="10,11">and behold</w>,
+<w m="7,8,9,10" l="12,13,14,15,16,17,18">in her beak was a freshly plucked olive leaf</w>;
+<w m="11" l="19,20">So</w>
+<pn trans="Noach" m="12" l="21">Noah</pn>
+<w m="11" l="-">knew</w>
+<w m="13,14,15,16,17" l="22,23,24,25,26,27,28">that the waters had receded from the earth</w><note type="lexical">The olive leaf is significant: olive trees survive flooding only at moderate depths, so a fresh leaf signals that vegetation has re-emerged. The dove's return with this evidence marks the first sign of new life after the deluge</note><note type="variant" covers="l=8">The Septuagint adds an extra preposition "toward" before evening, but the sense is the same</note>.</v>
+
+<v id="Gen 8:12">
+<w m="1" l="1,2">So he waited</w>
+<w m="2,3,4,5" l="3,4,5,6">seven more days</w>
+<w m="6" l="8">and sent out</w>
+<w m="7,8" l="9,10">the dove</w>,
+<w m="9,10,11,12,13" l="11,12,14,15,16,17,18">but this time she did not return to him again</w><note type="variant" covers="l=7,13">The Septuagint adds "again" and an explicit verb "added/continued," but the sense — the dove did not return — is the same</note>.</v>
+
+<v id="Gen 8:13">
+<w m="1" l="1,2">In the 601st year</w>,
+<w m="2,3,4,5,6,7,8" l="3,5,7,8,12,15,16,17,18,19">on the first day of the first month</w>,
+<w m="9,10,11,12" l="20,21,22,23,24,25">the waters had dried up from the earth</w>;
+<w m="13" l="26,27">and</w>
+<pn trans="Noach" m="14" l="28">Noah</pn>
+<w m="13" l="-">removed</w>
+<w m="15,16,17" l="29,30,31,32">the covering of the ark</w>,
+<w m="18" l="35,36">and looked</w>,
+<w m="19" l="-">and behold</w>,
+<w m="20,21,22" l="39,40,41,42,43,44">the surface of the ground was dry</w><note type="variant" covers="l=4,6,9-11,13-14,33-34,37-42">The Septuagint adds explicit equivalents for "the," "and," "in," "the life of," "Noah," "which," "he made," "that," "ceased," and "the water from the face of" — all stylistic expansions of the same chronological statement</note>.</v>
+
+<v id="Gen 8:14">
+<w m="1,2,3,4,5,6" l="1,2,3,4,5,6,7,8,9,10,11">By the twenty-seventh day of the second month</w>,
+<w m="7,8" l="12,13,14">the earth was fully dry</w>.</v>
+
+<v id="Gen 8:15">
+<w m="1" l="1,2">Then</w>
+<pn trans="Elohim" m="2" l="4,5">God</pn>
+<w m="1" l="-">spoke</w>
+<w m="3,4,5" l="6,7,8">to Noah, saying</w><note type="variant" covers="l=3">The Septuagint adds "the Lord" before "the God" here, but the speaker is the same</note>.</v>
+
+<v id="Gen 8:16">
+“<divine><w m="1,2,3" l="1,2,3,4">Come out of the ark</w>,
+<w m="4" l="-">you</w>
+<w m="5" l="7,8,9">and your wife</w>,
+<w m="6" l="10,11,12,13">your sons</w>,
+<w m="7,8,9" l="14,15,16,17,18,19,20,21">and your sons' wives with you</w>.</divine>”<note type="variant" covers="l=5,6">The Septuagint adds an explicit "you" pronoun and an extra conjunction, but the instruction is the same</note></v>
+
+<v id="Gen 8:17">
+“<divine><w m="1,2,3,4" l="1,2,3,4,5,6,7,8">Bring out with you every living creature that is with you</w>—<w m="5,6,7,8,9,10,11,12,13" l="9,10,12,13,14,15,16,17,18,19,20,21,22">from all flesh, birds, livestock, and every crawling creature that crawls on the ground</w>—<w m="14,15" l="23,24,25">so that they may spread out</w>
+<w m="16,17" l="-">over the earth</w>,
+<w m="18,19" l="26,27,28,29">and be fruitful and multiply</w>
+<w m="20,21" l="30,31,32">upon the earth</w>.</divine>”<note type="theological">The command to "be fruitful and multiply" echoes Genesis 1:28, signaling that after the flood God renews the creational mandate. The post-flood world is a fresh beginning under the same blessing and charge</note><note type="variant" covers="l=11">The Septuagint adds an explicit "flesh" here, but the list of creatures is the same</note></v>
+
+<v id="Gen 8:18">
+<w m="1" l="1,2">So</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">came out</w>,
+<w m="3,4,5,6,7" l="4,5,6,7,8,9,10,11,12,13,14,15,16,17,19">with his sons and his wife and his sons' wives with him</w><note type="variant" covers="l=18">The Septuagint adds an extra preposition "with," but the list of those exiting is the same</note>.</v>
+
+<v id="Gen 8:19">
+<w m="1,2" l="1,2,3,4">Every living creature</w>,
+<w m="3,4" l="5,6">every creeping thing</w>,
+<w m="5,6" l="9,10,11">every bird</w>,
+<w m="7,8,9,10" l="12,13,15,16,17,18">and everything that moves on the earth</w>—<w m="11" l="19,20,21">kind by kind</w>,
+<w m="12,13,14" l="22,23,24,25">came out of the ark</w><note type="variant" covers="l=7-8,14">The Septuagint explicitly adds "the livestock" and "creeping thing" here, but the list of creatures exiting is the same</note>.</v>
+
+<v id="Gen 8:20">
+<w m="1" l="1,2">Then</w>
+<pn trans="Noach" m="2" l="3">Noah</pn>
+<w m="1" l="-">built</w>
+<w m="3" l="4">an altar</w>
+<pn trans="Yahweh" m="4" l="5,6">to the LORD</pn>;
+<w m="5" l="7,8">and taking</w>
+<w m="6,7,8" l="9,10,11,12,13,14">from every clean animal</w>
+<w m="9,10,11" l="15,16,17,18,19,20,21">and from every clean bird</w>,
+<w m="12" l="22,23">he offered</w>
+<w m="13" l="24">burnt offerings</w>
+<w m="14" l="25,26,27">on the altar</w><note type="cultural">This is the first explicit mention of an altar in Scripture. Noah's first act upon leaving the ark is worship, not reconstruction. The sacrifice of clean animals (preserved in sevens for this very purpose, Gen 7:2) acknowledges God as the source of deliverance and consecrates the renewed earth</note>.</v>
+
+<v id="Gen 8:21">
+<w m="1" l="1,2">When</w>
+<pn trans="Yahweh" m="2" l="3">the LORD</pn>
+<w m="1" l="-">smelled</w>
+<w m="3,4,5" l="6,7">the pleasing aroma</w>,
+<pn trans="Yahweh" m="7" l="10">the LORD</pn>
+<w m="6" l="8,9">said</w>
+<w m="8,9" l="13">in His heart</w>,
+“<divine><w m="10,11,12,13" l="14,15,16,17,18,19,20">Never again will I curse the ground</w>
+<w m="14,15,16,17" l="21,22,23,24,25">because of man</w>,
+<w m="18,19,20,21,22,23" l="26,27,28,29,30,31,34,35,36,37">even though every inclination of the heart of man is evil from his youth</w>;
+<w m="24,25,26,27" l="38,39,41,42,43">and never again will I destroy</w>
+<w m="28,29,30" l="43,45">every living creature</w>
+<w m="31,32" l="46,47">as I have done</w>.</divine>”<note type="theological">The divine resolution is striking: God's response to the pleasing aroma of sacrifice is not merely satisfaction but a covenantal resolve of mercy. Even though humanity's inclination toward evil persists (echoing Gen 6:5), God commits to restraint. Grace, not human improvement, becomes the basis for the world's continuance</note><note type="lexical">"The pleasing aroma" (רֵיחַ הַנִּיחֹחַ, reiach ha-nichoach) is a technical phrase for sacrifice accepted by God. It appears throughout the Torah's sacrificial laws. The imagery is anthropomorphic — God "smells" the offering — but conveys genuine divine acceptance</note><note type="variant" covers="l=4-5,11-12,32,33,40,44">The Septuagint adds "the God" twice, an adverb "carefully," "on," "then," and "flesh" — all stylistic expansions of the same divine resolution</note></v>
+
+<v id="Gen 8:22">
+“<divine><w m="1,2,3,4" l="1,2,3,4,5">As long as the earth endures</w>,
+<w m="5" l="6">seedtime</w>
+<w m="6" l="7,8">and harvest</w>,
+<w m="7" l="9">cold</w>
+<w m="8" l="10,11">and heat</w>,
+<w m="9" l="12">summer</w>
+<w m="10" l="13,14">and winter</w>,
+<w m="11" l="15">day</w>
+<w m="12" l="16,17">and night</w>,
+<w m="13,14" l="18,19">shall never cease</w>.</divine>”<note type="literary">The verse is a poetic catalogue of paired opposites — agricultural, climatic, and astronomical — that together constitute the stable order of creation. The promise is that these rhythms will persist as long as the earth endures, grounding human life and labor in divine faithfulness rather than human merit</note></v>
+</book>
+

@@ -1,0 +1,1024 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book name="Galatians" abbr="Gal">
+
+<h>Greeting</h>
+<v id="Gal 1:1"><pn trans="Paulos" hebrew="Shaul" g="1">Paul</pn>,
+<w g="2">an apostle</w>—<w g="3,4,5">not from men</w>
+<w g="6,7,8">nor through a man</w>,
+<w g="9,10">but through</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="11">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn><note type="lexical">Greek: Χριστός (Christos), literally "Anointed One," corresponding to Hebrew מָשִׁיחַ (Mashiach). Rendered "Messiah" rather than "Christ" so the title remains visible to modern readers rather than functioning like a surname</note>
+<w g="13">and</w>
+<pn trans="Theos" hebrew="Elohim" g="14">God</pn>
+<w g="15">the Father</w>,
+<w g="16,17">who raised</w>
+<w g="18">Him</w>
+<w g="19,20">from the dead</w>—</v>
+
+<v id="Gal 1:2"><w g="1,2,5,6">and all the brothers</w>
+<w g="3,4">with me</w>,
+<w g="7,8">to the assemblies</w><note type="lexical">Greek: ἐκκλησία (ekklēsia), literally "a called-out assembly" or "congregation." Rendered "assembly" rather than the traditional "church" to preserve the literal meaning. In the first century, ἐκκλησία referred to a gathered people, not a building or institution</note>
+<w g="9">of</w>
+<pn trans="Galatia" hebrew="Galatia" g="10">Galatia</pn><note type="cultural">Galatia was a Roman province in central Anatolia. The assemblies there likely included both Jewish and Gentile believers within the wider diaspora setting. The Greek text itself does not settle the exact ethnic makeup of the recipients, so the translation does not narrow it</note>:</v>
+
+<v id="Gal 1:3"><w g="1">Grace</w>
+<w g="2">to you</w>
+<w g="3">and</w>
+<w g="4">peace</w>
+<w g="5">from</w>
+<pn trans="Theos" hebrew="Elohim" g="6">God</pn>
+<w g="7,8">our Father</w>
+<w g="9">and</w>
+<pn trans="Kyrios" hebrew="Adonai" g="10">the Lord</pn>
+<pn trans="Iēsous" hebrew="Yeshua" g="11">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn>,</v>
+
+<v id="Gal 1:4"><w g="1,2,3">who gave Himself</w>
+<w g="4,5,6,7">for our sins</w>,
+<w g="8,9,10">so that He might deliver us</w>
+<w g="11,12">from the</w>
+<w g="13,14,15,16">present evil age</w>,
+<w g="17">according to</w>
+<w g="18,19">the will</w>
+<w g="20,24">of our</w>
+<w g="21,22,23">God and Father</w>,</v>
+
+<v id="Gal 1:5"><w g="1,2,3">to whom be the glory</w>
+<w g="4,5,6">forever</w>
+<w g="7,8">and ever</w>.
+<w g="9">Amen</w>.</v>
+
+<h>No Other Good News</h>
+<v id="Gal 1:6"><w g="1">I am astonished</w>
+<w g="2">that</w>
+<w g="3,4">so quickly</w>
+<w g="5,6,7">you are turning away from the One</w>
+<w g="8,9">who called you</w>
+<w g="10,11">by the grace of</w>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn>
+<w g="13,14,15">to a different good news</w><note type="crossref">Greek: εὐαγγέλιον (euangelion), literally "good news," corresponding to Hebrew בְּשָׂרָה (besorah). The term is rooted in the OT proclamation of God's victory and deliverance (Isa 52:7; Ps 40:9; Nah 1:15). Rendered "good news" rather than the traditional "gospel" to keep the meaning clear in modern English</note>,</v>
+
+<v id="Gal 1:7"><w g="1,2,3,4">which is not really another one</w>.
+<w g="5,6,7,8">There are only some</w>
+<w g="9,10,11">who are troubling you</w>
+<w g="12,13,14">and want to distort</w>
+<w g="15,16,17,18">the good news of Messiah</w>.</v>
+
+<v id="Gal 1:8"><w g="1,2,3">But even if</w>
+<w g="4">we</w>
+<w g="5">or</w>
+<w g="6">an angel</w>
+<w g="7,8">from heaven</w>
+<w g="9,10">should proclaim good news</w>
+<w g="11,12">contrary to what</w>
+<w g="13,14">we proclaimed to you</w>,
+<w g="15,16">let him be accursed</w>.</v>
+
+<v id="Gal 1:9"><w g="1,2">As we have said before</w>,
+<w g="3,4,5,6">so now I say again</w>:
+<w g="7,8">if anyone</w>
+<w g="9,10">proclaims good news to you</w>
+<w g="11,12">contrary to what</w>
+<w g="13">you received</w>,
+<w g="14,15">let him be accursed</w>.</v>
+
+<v id="Gal 1:10"><w g="1,2">For now</w>
+<w g="3,4">am I seeking approval from men</w>
+<w g="5,6,7">or from God</w>?
+<w g="8,9,10,11">Or am I seeking to please men</w>?
+<w g="12,13,14,15">If I were still pleasing men</w>,
+<w g="18,19,20">I would not be</w>
+<pn trans="Christos" hebrew="Mashiach" g="16">Messiah's</pn>
+<w g="17">servant</w>.</v>
+
+<h>Paul's Message Came from God</h>
+<v id="Gal 1:11"><w g="1,2,3">For I make known to you</w>,
+<w g="4">brothers</w>,
+<w g="5,6,7">that the good news</w><note type="crossref">The language of "good news" is continuous with the OT proclamation of God's saving victory (Isa 52:7; Ps 40:9; Nah 1:15). Paul's message is not a new religious slogan but the announced fulfillment of God's promised deliverance</note>
+<w g="8,9,10">proclaimed by me</w>
+<w g="11,12,13">is not</w>
+<w g="14,15">of human origin</w>;</v>
+
+<v id="Gal 1:12"><w g="1,2,3">for neither did I</w>
+<w g="4,5,6,7">receive it from man</w>
+<w g="8,9">nor was I taught it</w>,
+<w g="10,11,12">but through a revelation</w>
+<w g="13">of</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="13">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="14">Messiah</pn>.</v>
+
+<v id="Gal 1:13"><w g="1,2">For you heard</w>
+<w g="3,4,5,6">about my former way of life</w>
+<w g="7,8,9">in Judaism</w>,
+<w g="10,11,12,13">how excessively I persecuted</w>
+<w g="14,15,16,17">the assembly of God</w>
+<w g="18,19,20">and was trying to destroy it</w>,</v>
+
+<v id="Gal 1:14"><w g="1,2">and I was advancing</w>
+<w g="3,4,5">in Judaism</w>
+<w g="6,7,8">beyond many contemporaries</w>
+<w g="9,10,11,12">among my own people</w>,
+<w g="13,14,15">being far more zealous</w>
+<w g="16,17,18,19">for the traditions of my fathers</w>.</v>
+
+<v id="Gal 1:15"><w g="1,2,3">But when He was pleased</w>,
+<w g="4,5,6">the One who set me apart</w>
+<w g="7,8,9,10">from my mother's womb</w>
+<w g="11,12,13,14">and called me</w>
+<w g="15,16">by His grace</w>,</v>
+
+<v id="Gal 1:16"><w g="1,2,3,4">to reveal His Son</w>
+<w g="5,6">in me</w>,
+<w g="7,8,9">so that I might proclaim Him</w>
+<w g="10,11,12">among the Gentiles</w>,
+<w g="13,14,15">I did not immediately consult</w>
+<w g="16,17,18">with any human being</w><note type="idiom">Greek: σαρκὶ καὶ αἵματι, literally "flesh and blood," an idiom meaning a human being or human source. Rendered descriptively here for modern clarity</note>,</v>
+
+<v id="Gal 1:17"><w g="1,2">nor did I go up</w>
+<w g="3,4">to Jerusalem</w>
+<w g="5,6,9">to those who were apostles</w>
+<w g="7,8">before me</w>,
+<w g="10,11,12,13">but I went away into Arabia</w>,
+<w g="14,15,16">and returned again</w>
+<w g="17,18">to Damascus</w>.</v>
+
+<v id="Gal 1:18"><w g="1,2,3,4">Then after three years</w>
+<w g="5,6,7">I went up to Jerusalem</w>
+<w g="8">to get acquainted with</w>
+<pn trans="Kēphas" hebrew="Kefa" g="9">Cephas</pn><note type="lexical">Paul's letter to the Galatians uses both Κηφᾶς (Kēphas, from Aramaic כיפא / Kefa, "rock") and Πέτρος (Petros, "Peter") for the same apostle in different verses. This translation preserves that source-level distinction rather than normalizing all occurrences to one English form. No square brackets are used here because the variation belongs to the wording of the text itself, not to a conjectural expansion for readability</note>,
+<w g="10,11,12,13">and I stayed with him</w>
+<w g="14,15">fifteen days</w>;</v>
+
+<v id="Gal 1:19"><w g="2,5,6">but I saw none</w>
+<w g="1,3,4">of the other apostles</w>
+<w g="7,8">except</w>
+<pn trans="Iakōbos" hebrew="Yaakov" g="9">James</pn>,
+<w g="10,11,12,13">the Lord's brother</w>.</v>
+
+<v id="Gal 1:20"><w g="1,2,3,4">Now what I am writing to you</w>—<w g="5">behold</w>,
+<w g="6,7,8">before God</w>,
+<w g="9,10,11">I do not lie</w>.</v>
+
+<v id="Gal 1:21"><w g="1,2,3">Then I went into</w>
+<w g="4,5">the regions</w>
+<w g="6">of</w>
+<pn trans="Syria" hebrew="Aram" g="7">Syria</pn>
+<w g="8">and</w>
+<w g="9">of</w>
+<pn trans="Kilikia" hebrew="Kilikia" g="10">Cilicia</pn>.</v>
+
+<v id="Gal 1:22"><w g="1,2">But I was</w>
+<w g="3,4,5">personally unknown</w>
+<w g="6,7">to the assemblies</w>
+<w g="8">of</w>
+<pn trans="Ioudaia" hebrew="Yehudah" g="9">Judea</pn>
+<w g="10,11">that are in</w>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn>.</v>
+
+<v id="Gal 1:23"><w g="1,2,3,4">They were only hearing</w>
+<w g="5">that</w>:
+“<w g="6,7,8,9">The one who formerly persecuted us</w>
+<w g="10,11">now proclaims</w>
+<w g="12,13">the faith</w>
+<w g="14,15,16">he once was destroying</w>,”</v>
+
+<v id="Gal 1:24"><w g="1,2">and they were glorifying</w>
+<pn trans="Theos" hebrew="Elohim" g="5,6">God</pn>
+<w g="3,4">because of me</w>.</v>
+
+<h>Paul Accepted in Jerusalem</h>
+<v id="Gal 2:1"><w g="1,2,3,4">Then after fourteen years</w>
+<w g="5,6,7,8">I went up again to Jerusalem</w>
+<w g="9">with</w>
+<pn trans="Barnabas" hebrew="Bar-Nabba" g="10">Barnabas</pn>,
+<w g="11,12">also taking with me</w>
+<pn trans="Titos" hebrew="Titos" g="13">Titus</pn>.</v>
+
+<v id="Gal 2:2"><w g="1,2,3,4">I went up by revelation</w>,
+<w g="5,6,7">and I presented to them</w>
+<w g="8,9,10">the good news</w>
+<w g="10,11">that I proclaim</w>
+<w g="12,13,14">among the Gentiles</w>,
+<w g="15,16,17">but privately</w>
+<w g="18,19">before those held in esteem</w>,
+<w g="20,21">lest somehow</w>
+<w g="24">I should be running</w>
+<w g="25,26,22,23">or had run in vain</w>.</v>
+
+<v id="Gal 2:3"><w g="1,2">But not even</w>
+<pn trans="Titos" hebrew="Titos" g="3">Titus</pn>,
+<w g="4,5,6">who was with me</w>,
+<w g="7,8">being a Greek</w>,
+<w g="9,10">was compelled to be circumcised</w>.</v>
+
+<v id="Gal 2:4"><w g="1,2,3">But because of</w>
+<w g="3,5">the false brothers</w>
+<w g="4">brought in secretly</w>,
+<w g="6,7,8">who slipped in</w>
+<w g="9,10,11">to spy out our freedom</w>
+<w g="12,13">that we have</w>
+<w g="14,15,16">in Jesus Messiah</w>,
+<w g="17,18,19">so that they might enslave us</w>—</v>
+
+<v id="Gal 2:5"><w g="5,6,7">we did not yield</w>
+<w g="1">to them</w>
+<w g="2,3,4">even for an hour</w>,
+<w g="8,9,10">so that the truth</w>
+<w g="11,12">of the good news</w>
+<w g="13,14,15">might remain with you</w>.</v>
+
+<v id="Gal 2:6"><w g="1,2,3">Now from those</w>
+<w g="4,5,6">who seemed to be something</w>—<w g="7,8,9">whatever they once were</w>
+<w g="10,11,12">makes no difference to me</w>;
+<w g="14,15">God</w>
+<w g="13,16,17,18">shows no favoritism</w><note type="idiom">Greek: πρόσωπον ... οὐ λαμβάνει, literally "does not receive the face" of a person. This is a Semitic idiom meaning to show no partiality or favoritism. Rendered descriptively here for modern clarity while preserving the sense</note>—<w g="20,21,22">for those held in esteem</w>
+<w g="19,23,24">added nothing to me</w>,</v>
+
+<v id="Gal 2:7"><w g="1,2,3,4">but on the contrary, seeing that</w>
+<w g="5,6,7">I have been entrusted with</w>
+<w g="8,9">the good news for the uncircumcised</w>,
+<w g="10">just as</w>
+<pn trans="Petros" hebrew="Kefa" g="11">Peter</pn>
+<w g="12,13">with the good news for the circumcised</w><note type="lexical">Here Paul uses Πέτρος (Petros, "Peter") rather than Κηφᾶς (Kēphas, "Cephas"). The distinction is preserved in English because the Greek wording itself shifts. Since this is not a textual uncertainty but an authorial naming variation, no square brackets are needed</note>,</v>
+
+<v id="Gal 2:8"><w g="1,2,3,4">for the One who worked in Peter</w>
+<w g="5,6,7,8">for apostleship to the circumcised</w>
+<w g="9,10,11">also worked in me</w>
+<w g="12,13,14">toward the Gentiles</w>—</v>
+
+<v id="Gal 2:9"><w g="1,2,3,4">and recognizing the grace</w>
+<w g="5,6,7">that had been given to me</w>,
+<pn trans="Iakōbos" hebrew="Yaakov" g="8">James</pn>
+<w g="9">and</w>
+<pn trans="Kēphas" hebrew="Kefa" g="10">Cephas</pn>
+<w g="11">and</w>
+<pn trans="Iōannēs" hebrew="Yochanan" g="12">John</pn>,
+<w g="13,14,15,16">who were held to be pillars</w>,
+<w g="18,19">gave to me</w>
+<w g="20,21">and Barnabas</w>
+<w g="17,22">the right hand of fellowship</w>,
+<w g="23,24">so that we might go</w>
+<w g="25,26,27">to the Gentiles</w>;
+<w g="28,29">and they</w>
+<w g="30,31,32">to the circumcised</w>.</v>
+
+<v id="Gal 2:10"><w g="1">Only</w>
+<w g="4,5">that we should remember</w>
+<w g="2,3">the poor</w>,
+<w g="9,10">the very thing</w>
+<w g="6,7,8">I also was eager</w>
+<w g="11">to do</w>.</v>
+
+<h>Cephas Confronted at Antioch</h>
+<v id="Gal 2:11"><w g="1,2">But when</w>
+<pn trans="Kēphas" hebrew="Kefa" g="4">Cephas</pn>
+<w g="3">came</w>
+<w g="5,6">to Antioch</w>,
+<w g="7,8,9,10">I opposed him to his face</w>,
+<w g="11,12,13">because he stood condemned</w><note type="cultural">The Antioch confrontation fits a documented first-century divide within Pharisaic Judaism. The more lenient school of Hillel allowed greater table fellowship with Gentiles, while the stricter school of Shammai pushed separation and full proselyte conversion. Paul's rebuke is not about personal rudeness but about whether Gentile believers could share full fellowship without becoming Jewish proselytes</note>.</v>
+
+<v id="Gal 2:12"><w g="1,2,3">For before</w>
+<w g="4,5">certain men came</w>
+<w g="6,7">from James</w>,
+<w g="8,9,10,11">he used to eat with the Gentiles</w>;
+<w g="12,13,14">but when they came</w>,
+<w g="15,16,17,18">he began to draw back and separate himself</w>,
+<w g="19,20,21,22">fearing those of the circumcision</w><note type="cultural">In this controversy, "circumcision" is shorthand for the broader proselyte-conversion program current in stricter Jewish circles: circumcision, immersion, and covenantal incorporation. The issue is not the surgical act alone, but whether Gentile believers must become full Jewish proselytes in order to belong</note>.</v>
+
+<v id="Gal 2:13"><w g="1,2,3">And also with him</w>
+<w g="4,5,6,7">the rest of the Jews acted hypocritically</w>,
+<w g="8,9,10">so that even Barnabas</w>
+<w g="11,12,13,14">was carried away by their hypocrisy</w>.</v>
+
+<v id="Gal 2:14"><w g="1,2,3,4">But when I saw that</w>
+<w g="5,6">they were not walking straight</w>
+<w g="7,8,9">according to the truth</w>
+<w g="10,11">of the good news</w>,
+<w g="12,13,14">I said to Cephas</w>
+<w g="15,16">before everyone</w>:
+“<w g="17,18,19,20">If you, though being a Jew</w>,
+<w g="25,21">live like a Gentile</w>
+<w g="22,23,24">and not like a Jew</w>,
+<w g="26,29">how do you compel</w>
+<w g="27,28,30">the Gentiles to live like Jews</w>?”</v>
+
+<h>Declared Righteous by Faith</h>
+<v id="Gal 2:15"><w g="1,2,3">We are Jews by birth</w>
+<w g="4,5,8">and not sinners</w>
+<w g="6,7">from among the Gentiles</w>,</v>
+
+<v id="Gal 2:16"><w g="1,2,3">yet knowing that</w><note type="lexical">Greek: δικαιόω (dikaioō), a declarative/legal term meaning to vindicate or declare righteous, not to make someone internally righteous. Rendered "declared righteous" rather than the traditional "justified" because "justify" no longer reliably communicates the courtroom sense to many modern readers</note>
+<w g="4,5,6">a person is not declared righteous</w>
+<w g="7,8,9">by works of the law</w><note type="lexical">Greek: ἔργων νόμου (ergōn nomou), literally "works of the law." This was a recognized technical phrase in first-century Jewish discourse (attested in 4QMMT), referring to a defined body of legal observances, not generic "good deeds." The literal rendering is kept so the phrase's technical force is not lost</note>,
+<w g="10,11,12">except through</w>
+<w g="13,14,15">the faith of Jesus Messiah</w><note type="lexical">Greek: πίστις / πιστεύω (pistis / pisteuō), "faith" / "believe." The Hebrew background includes שָׁמַע (shama, "hear and obey"), and Paul's own phrase "obedience of faith" shows that biblical faith includes trusting allegiance, not mere mental assent. Here the phrase πίστις Χριστοῦ is rendered literally as "the faith of Jesus Messiah" because the Greek genitive can mean either "faith in Messiah" or "Messiah's faithfulness." The translation preserves that ambiguity rather than resolving the debate for the reader</note>,
+<w g="16,17,21">and even we have believed</w>
+<w g="18,19,20">in Jesus Messiah</w>,
+<w g="22,23">so that we might be declared righteous</w>
+<w g="24,25,26">by the faith of Messiah</w>
+<w g="27,28">and not</w>
+<w g="29,30,31">by works of the law</w>,
+<w g="32,33,34,35">because by works of the law</w>
+<w g="36,37,38,39">no flesh will be declared righteous</w>.</v>
+
+<v id="Gal 2:17"><w g="1,2,3">But if, while seeking</w>
+<w g="4,5,6">to be declared righteous in Messiah</w>,
+<w g="7,8,9,10">we ourselves were also found to be sinners</w>,
+<w g="11,12,13,14">is Messiah then a servant of sin</w>?
+<w g="15,16">Absolutely not</w>!</v>
+
+<v id="Gal 2:18"><w g="1,2,6,7">For if I rebuild</w>
+<w g="3,4,5">these things that I tore down</w>,
+<w g="8,9,10">I prove myself a transgressor</w>.</v>
+
+<v id="Gal 2:19"><w g="2,3,4">For through the law</w>
+<w g="1,5,6">I died to the law</w>,
+<w g="7,8,9">so that I might live</w>
+<pn trans="Theos" hebrew="Elohim" g="8">to God</pn>.
+<w g="10,11">I have been crucified with</w>
+<pn trans="Christos" hebrew="Mashiach" g="10">Messiah</pn>.</v>
+
+<v id="Gal 2:20"><w g="1,2,3,4">I no longer live</w>,
+<w g="6,9,5">but Messiah lives</w>
+<w g="7,8">in me</w>;
+<w g="10,11,12,13">and the life I now live</w>
+<w g="14,15">in the flesh</w>,
+<w g="16,17,18,19">I live by the faith</w>
+<w g="20,21,22,23">of the Son of God</w><note type="lexical">As in Gal 2:16, the genitive construction preserves an intentional ambiguity. "The faith of the Son of God" can be heard as faith directed toward Him or as His own faithful obedience. The literal rendering keeps both possibilities in view</note>,
+<w g="24,25,26">who loved me</w>
+<w g="27,28,29">and gave Himself</w>
+<w g="30,31">for me</w>.</v>
+
+<v id="Gal 2:21"><w g="1,2">I do not set aside</w>
+<w g="3,4,5,6">the grace of God</w>;
+<w g="7,8">for if</w>
+<w g="9,10,11">righteousness is through the law</w><note type="lexical">Greek: δικαιοσύνη (dikaiosynē), "righteousness." In both Greek and its Hebrew background (צְדָקָה), the term includes not only declared right standing but also right conduct and covenant faithfulness. The note guards against reading the word as purely forensic in every context</note>,
+<w g="12,13,14,15">then Messiah died for nothing</w>.</v>
+
+<h>Law and Promise</h>
+<v id="Gal 3:1"><w g="1">O</w>
+<w g="2">foolish</w>
+<pn trans="Galatia" hebrew="Galatia" g="3">Galatians</pn>!
+<w g="4">Who</w>
+<w g="5">has bewitched</w>
+<w g="6">you</w>,
+<w g="7,8,9">before whose eyes</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="10">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="11">Messiah</pn>
+<w g="12">was publicly portrayed</w>
+<w g="13">as having been crucified</w>?</v>
+
+<v id="Gal 3:2"><w g="1,2">This only</w>
+<w g="3,4">I want to learn</w>
+<w g="5,6">from you</w>:
+<w g="10,11,12">did you receive the Spirit</w>
+<w g="7,8,9">by works of the law</w>,
+<w g="13">or</w>
+<w g="14,15,16">by the hearing of faith</w><note type="lexical">Greek: ἀκοὴ πίστεως (akoē pisteōs), literally "the hearing of faith." A debated phrase: "the message of faith" or "faith that comes by hearing." Rendered literally to preserve the ambiguity. The Hebrew concept of שָׁמַע (shama, "hear and obey") underlies the overlap between hearing and faith in Paul's usage</note>?</v>
+
+<v id="Gal 3:3"><w g="1,2,3">Are you so foolish</w>?
+<w g="4,5">Having begun in the Spirit</w>,
+<w g="6,7,8">are you now being perfected in the flesh</w>?</v>
+
+<v id="Gal 3:4"><w g="1,2,3">Did you suffer so many things in vain</w>—<w g="4,5,6,7">if indeed even in vain</w>?</v>
+
+<v id="Gal 3:5"><w g="1,2,3">Therefore the One who supplies</w>
+<w g="5,6">the Spirit</w>
+<w g="4">to you</w>
+<w g="7,8,9">and works miracles</w>
+<w g="10,11">among you</w>,
+<w g="12,13,14">is it by works of the law</w>
+<w g="15">or</w>
+<w g="16,17,18">by the hearing of faith</w><note type="lexical">Greek: ἀκοὴ πίστεως (akoē pisteōs), literally "the hearing of faith." As noted at Gal 3:2, this is a debated phrase: "the message of faith" or "faith that comes by hearing." The Hebrew concept of שָׁמַע (shama, "hear and obey") underlies the overlap between hearing and faith in Paul's usage</note>?</v>
+
+<v id="Gal 3:6"><w g="1">Just as</w>
+<pn trans="Abraam" hebrew="Avraham" g="2">Abraham</pn>
+<w g="3,4,5">believed God</w>,
+<w g="6,7">and it was reckoned</w>
+<w g="8">to him</w>
+<w g="9,10">as righteousness</w><note type="crossref">Quotation of Gen 15:6. The Hebrew verb חָשַׁב (chashav) means "to reckon" or "to account," and the LXX renders it with ἐλογίσθη (elogisthē, "was reckoned"). Paul's argument in Galatians hinges on this verse: Abraham's right standing before God was established by his faith, before circumcision (Gen 17) and before the law (Exod 20), making faith — not works of the law — the basis of covenant membership</note>.</v>
+
+<v id="Gal 3:7"><w g="1,2,3">Know then</w>
+<w g="4,5,6">that those of faith</w>,
+<w g="7,8,9,10">these are the sons of Abraham</w>.</v>
+
+<v id="Gal 3:8"><w g="2,3,4">And the Scripture</w>,
+<w g="1">having foreseen</w>
+<w g="5,11,12">that God</w>
+<w g="8,9,10">declares the Gentiles righteous</w>
+<w g="6,7">by faith</w>,
+<w g="13,14,15,16">proclaimed the good news beforehand to Abraham, saying</w>:
+"<w g="20,21,22">All the nations</w>
+<w g="17">will be blessed</w>
+<w g="18,19">in you</w>"<note type="crossref">Quotation of Gen 12:3 (cf. Gen 18:18). Paul reads the Abrahamic promise as itself a proclamation of good news — the Gentiles' blessing by faith was embedded in the original covenant promise, not added later</note>.</v>
+
+<v id="Gal 3:9"><w g="1">So then</w>,
+<w g="2,3,4">those of faith</w>
+<w g="5">are blessed</w>
+<w g="6,7,8,9">along with the believing Abraham</w>.</v>
+
+<v id="Gal 3:10"><w g="1,2">For as many as</w>
+<w g="3,4,5,6">are of works of the law</w>
+<w g="7,8,9">are under a curse</w>;
+<w g="10,11,12">for it is written</w>:
+“<w g="13,14">Cursed is everyone</w>
+<w g="15,16,17">who does not continue</w>
+<w g="18,19,20,21">in all things written</w>
+<w g="22,23,24,25">in the book of the law</w>,
+<w g="26,27,28">to do them</w>”<note type="crossref">Quotation of Deut 27:26. The curse falls on anyone who fails to keep the entire law — not merely part of it. Paul's point: relying on works of the law places one under obligation to the whole law, and therefore under its curse, since no one fulfills it perfectly</note>.</v>
+
+<v id="Gal 3:11"><w g="1,2,5">Now that no one</w>
+<w g="6">is declared righteous</w>
+<w g="3,4">by the law</w>
+<w g="7,8,9">before God</w>
+<w g="10">is evident</w>,
+<w g="11">because</w>:
+"<w g="12,13">The righteous</w>
+<w g="14,15,16">will live by faith</w>"<note type="crossref">Quotation of Hab 2:4. Paul cites the same verse in Rom 1:17 and Heb 10:38 draws on it as well. The Hebrew reads "his faith" (אֱמוּנָתוֹ), which can mean either the righteous person's own faithfulness or his faith; the LXX and Paul render it as "by faith" (ἐκ πίστεως), making faith the basis of the righteous one's life</note>.</v>
+
+<v id="Gal 3:12"><w g="1,2,3">And the law</w>
+<w g="4,5,6,7">is not of faith</w>;
+<w g="8">rather</w>,
+"<w g="9,10,11">The one who does these things</w>
+<w g="12,13,14">will live by them</w>"<note type="crossref">Quotation of Lev 18:5. The law operates on a doing-based principle: life comes through performing its commandments. Paul contrasts this with the faith-based principle of Hab 2:4 to show that the two covenants operate on different terms</note>.</v>
+
+<v id="Gal 3:13"><pn trans="Christos" hebrew="Mashiach" g="1">Messiah</pn>
+<w g="2,3">redeemed us</w>
+<w g="4,5,6">from the curse</w>
+<w g="7,8">of the law</w>,
+<w g="9,10,11,12">having become a curse for us</w>,
+<w g="13,14">for it is written</w>:
+“<w g="15,16">Cursed is everyone</w>
+<w g="17,18,19,20">who hangs on a tree</w>”<note type="crossref">Quotation of Deut 21:23. In Torah, a corpse exposed on a tree is under God's curse. Paul applies this to Messiah's crucifixion: by hanging on the cross (the "tree"), Messiah took the law's curse onto Himself, freeing those under the law's curse to receive the Abrahamic blessing by faith</note>,</v>
+
+<v id="Gal 3:14"><w g="1,5,6">so that the blessing</w>
+<w g="7,8">of Abraham</w>
+<w g="2,3,4,9">might come to the Gentiles</w>,
+<w g="10,11,12">in Jesus Messiah</w>,
+<w g="13,18">so that we might receive</w>
+<w g="14,15,16,17">the promise of the Spirit</w>
+<w g="19,20,21">through faith</w>.</v>
+
+<v id="Gal 3:15"><w g="1">Brothers</w>,
+<w g="2,3,4">I am speaking according to man</w><note type="idiom">Greek: κατὰ ἄνθρωπον λέγω, literally "I speak according to man," an idiom meaning "I am using a human analogy" or "I am speaking in human terms." Paul draws an illustration from ordinary human legal practice to make his point about God's covenant</note>.
+<w g="5,6">Though it is a man's</w>
+<w g="7,8">ratified covenant</w>,
+<w g="9,10">no one sets aside</w>
+<w g="11,12">or adds to it</w>.</v>
+
+<v id="Gal 3:16"><w g="2,5,6">Now the promises</w>
+<w g="1,3,4">were spoken to Abraham</w>
+<w g="7,8,9,10">and to his offspring</w><note type="lexical">Greek: σπέρμα (sperma), literally "seed." Rendered "offspring" for modern relatability while preserving the collective-or-singular ambiguity that Paul's argument depends on. The Greek singular noun σπέρμα can refer to one descendant or to a collective group of descendants</note><note type="cultural">Paul's singular-plural argument here reflects a recognized Jewish hermeneutical method of his day. Trained under Gamaliel I (Acts 22:3), Paul employs rabbinic exegesis techniques — the singular "seed" vs. plural "seeds" distinction is not arbitrary proof-texting but a valid form of contemporary Jewish scriptural argument. The method is factual background; what the argument "proves" is a matter of interpretation</note>.
+<w g="11,12">It does not say</w>,
+"<w g="13,14,15">and to offsprings</w>,"
+<w g="16,17,18">as of many</w>;
+<w g="19,20,21,22">but as of one</w>:
+"<w g="23,24,25,26">and to your offspring</w>,"
+<w g="27,28,29">who is Messiah</w>.</v>
+
+<v id="Gal 3:17"><w g="1,2,3">Now I say this</w>:
+<w g="4">the covenant</w>
+<w g="5">having been ratified beforehand</w>
+<w g="6,7,8">by God</w>,
+<w g="9,10,15,16">the law that came</w>
+<w g="11,12,13,14">four hundred and thirty years later</w>
+<w g="17,18">does not annul</w>,
+<w g="19,20,21">so as to nullify</w>
+<w g="22,23">the promise</w>.</v>
+
+<v id="Gal 3:18"><w g="1,2,5,6">For if the inheritance</w>
+<w g="3,4">is by the law</w>,
+<w g="7,8,9">it is no longer by promise</w>;
+<w g="10,11,12">but to Abraham</w>
+<w g="15,16,17">God granted it</w>
+<w g="13,14">through a promise</w>.</v>
+
+<v id="Gal 3:19"><w g="1,2,3,4">Why then the law</w>?
+<w g="5,6,7,8">It was added on account of transgressions</w>,
+<w g="9">until</w>
+<w g="10,11,12,13">the offspring should come</w>
+<w g="14,15">to whom the promise had been made</w>,
+<w g="16">having been ordained</w>
+<w g="17,18">through angels</w>
+<w g="19,20,21">by the hand of a mediator</w>.</v>
+
+<v id="Gal 3:20"><w g="1,2,3">Now a mediator</w>
+<w g="4,5,6">is not of one</w>,
+<w g="7,8,9">but God</w>
+<w g="10,11">is one</w>.</v>
+
+<v id="Gal 3:21"><w g="1,2,3">Is the law then</w>
+<w g="4,5,6">contrary to the promises</w>
+<w g="7,8">of God</w>?
+<w g="9,10">Absolutely not</w>!
+<w g="11,12,13,14">For if a law had been given</w>
+<w g="15,16,17">that could impart life</w>,
+<w g="18,23,24">indeed righteousness</w>
+<w g="19,20,21,22">would have been by the law</w>.</v>
+
+<v id="Gal 3:22"><w g="1,3,4">But the Scripture</w>
+<w g="2,5,6">imprisoned all things</w>
+<w g="7,8">under sin</w>,
+<w g="9,10,11">so that the promise</w>
+<w g="12,13,14,15">by the faith of Jesus Messiah</w>
+<w g="16,17,18">might be given to those who believe</w><note type="lexical">As in Gal 2:16, the genitive construction πίστεως Ἰησοῦ Χριστοῦ preserves an intentional ambiguity. "The faith of Jesus Messiah" can be heard as faith directed toward Him or as His own faithful obedience. The literal rendering keeps both possibilities in view</note>.</v>
+
+<v id="Gal 3:23"><w g="1,2,3">Now before</w>
+<w g="4,5,6">faith came</w>,
+<w g="7,8,9">we were held in custody under the law</w><note type="lexical">Greek: ὑπὸ νόμον (hypo nomon), literally "under the law." A debated phrase with three main scholarly readings: (1) under the law's jurisdiction or power, (2) under the law's curse or condemnation, (3) under the law as a regime or era. The literal rendering preserves the ambiguity the Greek carries rather than narrowing it to one interpretation</note>,
+<w g="10">locked up</w>
+<w g="11,12,14">until the faith</w>
+<w g="13,15">that was about to be revealed</w>.</v>
+
+<v id="Gal 3:24"><w g="1,2,3">So the law</w>
+<w g="4,5,6">became our guardian</w><note type="cultural">Greek: παιδαγωγός (paidagōgos). In the Greco-Roman world, a παιδαγωγός was not a teacher but a slave entrusted with escorting a minor to and from school and supervising the child's conduct until the age of majority. Rendered "guardian" rather than "tutor" or "schoolmaster," which are misleading. The metaphor: the law supervised and restrained God's people until Messiah came</note>
+<w g="7,8">until Messiah</w>,
+<w g="9,12">so that we might be declared righteous</w>
+<w g="10,11">by faith</w>.</v>
+
+<v id="Gal 3:25"><w g="1,2,3,4">But now that faith has come</w>,
+<w g="5,6,7,8">we are no longer under a guardian</w>.</v>
+
+<h>Sons of God</h>
+<v id="Gal 3:26"><w g="1,2,5">For you are all</w>
+<w g="3,4">sons of God</w><note type="lexical">Greek: υἱοί (huioi), "sons." Rendered "sons" rather than "children" to preserve the lexical distinction Paul makes between υἱός (son, with status and inheritance overtones) and τέκνον (child, emphasizing birth relationship). In the adoption context of Gal 4:5-7, the υἱός language carries inheritance/status that "son" captures well in English</note>
+<w g="6,7,8">through faith</w>
+<w g="9,10,11">in Jesus Messiah</w>.</v>
+
+<v id="Gal 3:27"><w g="1,2">For as many of you as</w>
+<w g="3,4,5">were baptized into Messiah</w>
+<w g="6,7">have put on Messiah</w>.</v>
+
+<v id="Gal 3:28"><w g="1,2,3">There is neither Jew</w>
+<w g="4,5">nor Greek</w>;
+<w g="6,7,8">there is neither slave</w>
+<w g="9,10">nor free</w>;
+<w g="11,12,13">there is neither male</w>
+<w g="14,15">and female</w>;
+<w g="16,17,18">for you are all</w>
+<w g="19,20">one</w>
+<w g="21,22,23">in Jesus Messiah</w>.</v>
+
+<v id="Gal 3:29"><w g="1,2,3,4">And if you are of Messiah</w>,
+<w g="5,9">then you are</w>
+<w g="6,7,8">Abraham's offspring</w>,
+<w g="10,11,12">heirs according to the promise</w>.</v>
+
+<h>Sons and Heirs</h>
+<v id="Gal 4:1"><w g="1,2">Now I say</w>:
+<w g="3,4,5">as long as the time</w>
+<w g="6,7">the heir</w>
+<w g="8,9">is a child</w>,
+<w g="10,11">he differs nothing</w>
+<w g="12">from a slave</w>,
+<w g="13,14,15">though being owner of everything</w>.</v>
+
+<v id="Gal 4:2"><w g="1">Instead</w>,
+<w g="2,3,4">he is under guardians</w>
+<w g="5,6">and trustees</w>
+<w g="7,8,9">until the time appointed</w>
+<w g="10,11">by his father</w>.</v>
+
+<v id="Gal 4:3"><w g="1,2">So also</w>
+<w g="3">we</w>,
+<w g="4,5,6">when we were children</w>,
+<w g="7,8,9">were held in bondage</w>
+<w g="10,11">under the elemental spiritual forces</w>
+<w g="12,13">of the world</w><note type="lexical">Greek: στοιχεῖα (stoicheia), literally "elements." A genuinely debated term with three main scholarly readings: (1) cosmic/spiritual powers — elemental spirits governing the pre-Christian age (most modern commentators; cf. Col 2:8, 20); (2) elementary teachings or basic religious instruction (cf. Heb 5:12); (3) material elements — the physical components of the world. The phrase "weak and beggarly" in Gal 4:9 and the parallel in Col 2:8, 20 strongly favor reading #1. Rendered "elemental spiritual forces" rather than the opaque "elements" or "basic principles"</note>.</v>
+
+<v id="Gal 4:4"><w g="1,2">When however</w>
+<w g="3,4,5,6">the fullness of time</w>
+<w g="7,8,9">had come</w>,
+<w g="10">God</w>
+<w g="11,12,13">sent forth His Son</w>,
+<w g="14,15,16">born of a woman</w>,
+<w g="17,18,19">born under the law</w><note type="lexical">The phrase "under the law" (ὑπὸ νόμον) appears here in the context of Messiah's incarnation. As noted at Gal 3:23, this is a debated phrase. Here it likely means Messiah placed Himself under the law's jurisdiction to redeem those under it</note>,</v>
+
+<v id="Gal 4:5"><w g="1">that</w>
+<w g="2,3,4,5">He might redeem those under the law</w>,
+<w g="6">so that</w>
+<w g="7,8,9">we might receive the adoption as sons</w><note type="lexical">Greek: υἱοθεσία (huiothesia), literally "son-placement." In the Greco-Roman world, adoption conferred full legal status as a son, including inheritance rights. Paul's use of υἱός ("son") in this adoption context (Gal 4:5-7) carries inheritance and status overtones that "son" captures well in English. Rendered τέκνον as "child" and υἱός as "son" to preserve the lexical distinction without imposing a rigid maturity binary</note>.</v>
+
+<v id="Gal 4:6"><w g="1,2">Because now</w>
+<w g="3,4">you are sons</w>,
+<w g="5,6,7">God sent forth</w>
+<w g="8,9,10">the Spirit</w>
+<w g="11,12">of His Son</w>
+<w g="13,14,15,16">into our hearts</w>,
+<w g="17">crying out</w>, "<w g="18">Abba</w>,
+<w g="19,20">Father</w>!"<note type="cultural">Greek: Ἀββᾶ (Abba) is an Aramaic word for "father," used here alongside the Greek ὁ Πατήρ. The double expression "Abba, Father" reflects the bilingual worship of early Jewish and Gentile believers. "Abba" was not a childish term (the "daddy" interpretation is a popular misconception) but a respectful yet intimate address used by adult sons</note>.</v>
+
+<v id="Gal 4:7"><w g="1,2,3,4">So you are no longer a slave</w>,
+<w g="5,6">but a son</w>;
+<w g="7,8,9">and if a son</w>,
+<w g="10,11,12,13">also an heir through God</w>.</v>
+
+<h>Paul's Concern for the Galatians</h>
+<v id="Gal 4:8"><w g="1,2,3">But at that time</w>,
+<w g="4,5">not knowing</w>
+<w g="6">God</w>,
+<w g="7,8,9">you were enslaved</w>
+<w g="10,11,12">to those by nature not being gods</w>.</v>
+
+<v id="Gal 4:9"><w g="1,2">But now</w>,
+<w g="3,4">having known God</w>—<w g="5,6,7">or rather having been known</w>
+<w g="8,9">by God</w>—<w g="10,11,12">how do you turn again</w>
+<w g="13,14,15,16">to the weak and destitute</w>
+<w g="17,18">elemental forces</w><note type="lexical">Greek: στοιχεῖα (stoicheia), as in Gal 4:3. Here Paul qualifies them as "weak" (ἀσθενῆ) and "destitute" (πτωχά), reinforcing the reading that these are spiritual powers, not merely abstract principles. The Galatians' observance of days and seasons (v. 10) suggests a return to a regime governed by these forces, whether Jewish or pagan</note>,
+<w g="19,20,21">to which you desire again</w>
+<w g="22,23">to be enslaved anew</w>?</v>
+
+<v id="Gal 4:10"><w g="1,2">Days you observe</w>,
+<w g="3,4">and months</w>
+<w g="5,6">and seasons</w>
+<w g="7,8">and years</w>.</v>
+
+<v id="Gal 4:11"><w g="1,2">I fear for you</w>,
+<w g="3,4,5">lest perhaps in vain</w>
+<w g="6,7,8">I have toiled for you</w>.</v>
+
+<v id="Gal 4:12"><w g="1,2,3">Become as I am</w>,
+<w g="4,5,6,7">because I also have become as you</w>,
+<w g="8">brothers</w>,
+<w g="9,10">I implore you</w>.
+<w g="11,12,13">In nothing have you wronged me</w>.</v>
+
+<v id="Gal 4:13"><w g="1,2,3">You know now</w>
+<w g="4,5,6,7">that in weakness of the flesh</w>
+<w g="8,9,10,11">I proclaimed the good news to you at the first</w>.</v>
+
+<v id="Gal 4:14"><w g="1,2,3,4">And the test of you in my flesh</w>
+<w g="5,6,7,8">you did not despise</w>
+<w g="9,10,11,12">nor reject with contempt</w>,
+<w g="13,14,15,16">but as an angel of God</w>
+<w g="17,18">you received me</w>,
+<w g="19,20,21">even as Messiah Jesus</w>.</v>
+
+<v id="Gal 4:15"><w g="1,2,3,4">What then has become of your blessedness</w>?
+<w g="5,6,7,8">For I testify to you</w>
+<w g="9,10,11,12">that if possible</w>,
+<w g="13,14,15">having gouged out</w>
+<w g="16,17">your eyes</w>,
+<w g="14,15,16,17">you would have given them to me</w>.</v>
+
+<v id="Gal 4:16"><w g="1,2,3,4">So have I become your enemy</w>
+<w g="5,6">by speaking truth to you</w>?</v>
+
+<v id="Gal 4:17"><w g="1,2,3,4">They are zealous for you not rightly</w>,
+<w g="5,6,7,8">but they desire to exclude you</w>,
+<w g="9,10,11">so that you might be zealous for them</w>.</v>
+
+<v id="Gal 4:18"><w g="1,2,3">Now it is good</w>
+<w g="4,5">to be zealous in a right thing</w>
+<w g="6">at all times</w>,
+<w g="7,8,9">and not only</w>
+<w g="10,11,12,13">in my being present</w>
+<w g="14,15">with you</w>.</v>
+
+<v id="Gal 4:19"><w g="1,2">My children</w>,
+<w g="3,4,5">of whom I again travail</w>
+<w g="6,7,8">until Messiah is formed</w>
+<w g="9,10,11">in you</w>—</v>
+
+<v id="Gal 4:20"><w g="1,2,3">I was wishing indeed</w>
+<w g="4,5">to be present with you</w>
+<w g="6">now</w>,
+<w g="7,8,9">and to change</w>
+<w g="10,11">my tone</w>,
+<w g="12,13,14,15">because I am perplexed about you</w>.</v>
+
+<h>Example of Hagar and Sarah</h>
+<v id="Gal 4:21"><w g="1,2">Tell me</w>,
+<w g="3,4,5">you who desire</w>
+<w g="6,7">to be under the law</w>,
+<w g="8,9,10,11">do you not listen to the law</w>?</v>
+
+<v id="Gal 4:22"><w g="1,2,3">For it is written</w>
+<w g="4,5,6,7">that Abraham had two sons</w>,
+<w g="8,9,10,11">one of the slave woman</w>
+<w g="12,13,14">and one</w>
+<w g="15,16">of the free woman</w>.</v>
+
+<v id="Gal 4:23"><w g="1,2,3,4">But the one</w>
+<w g="5,6">of the slave woman</w>
+<w g="7,8,9">has been born according to flesh</w>;
+<w g="10,11,12,13">but the one of the free woman</w>
+<w g="14,15,16,17">through the promise</w>.</v>
+
+<v id="Gal 4:24"><w g="1,2,3">Which things are allegorized</w>:
+<w g="4,5,6">for these are</w>
+<w g="7,8">two covenants</w>,
+<w g="9,10,11">one indeed</w>
+<w g="12,13">from Mount Sinai</w>,
+<w g="14,15,16">begetting for slavery</w>,
+<w g="17,18,19">which is Hagar</w><note type="cultural">Greek: ἀλληγορέω (allēgoreō), "to speak allegorically." Paul's interpretation of Hagar and Sarah as representing two covenants reflects a recognized Jewish hermeneutical method of his day. Trained under Gamaliel I (Acts 22:3), Paul employs rabbinic exegetical techniques — here, an allegorical reading that maps the Genesis narrative onto the law-versus-promise contrast of Galatians 3. The method is factual background; what the allegory "proves" is a matter of interpretation</note>.</v>
+
+<v id="Gal 4:25"><w g="1,2,3">Now Hagar</w>
+<w g="4,5">is Mount Sinai</w>
+<w g="6,7,8,9">in Arabia</w>,
+<w g="10,11,12,13">and she corresponds to the present</w>
+<w g="14">Jerusalem</w>,
+<w g="15,16,17">for she is in slavery</w>
+<w g="18,19,20">with her children</w>.</v>
+
+<v id="Gal 4:26"><w g="1,2,3,4">But the Jerusalem above</w>
+<w g="5,6">is free</w>;
+<w g="7,8,9,10">who is our mother</w>.</v>
+
+<v id="Gal 4:27"><w g="1,2">For it is written</w>:
+"<w g="3,4,5">Rejoice, O barren woman</w>,
+<w g="6,7">the one not bearing</w>;
+<w g="8,9,10">break forth and call aloud</w>,
+<w g="11,12,13">the one not travailing</w>;
+<w g="14,15,16">because many</w>
+<w g="17,18,19,20">are the children of the desolate woman</w>
+<w g="21,22,23">more than</w>
+<w g="24,25">of her having the husband</w>"<note type="crossref">Quotation of Isa 54:1. Paul applies Isaiah's prophecy of the barren woman's rejoicing to the Galatians' situation. The "barren woman" (Jerusalem above, the free woman) will have more children than the one with a husband (present Jerusalem, in slavery). The quotation supports Paul's argument that the children of promise — not the children of the law — are the true heirs</note>.</v>
+
+<v id="Gal 4:28"><w g="1,2,3">Now you, brothers</w>,
+<w g="4,5,6">like Isaac</w>,
+<w g="7,8">are children of promise</w>.</v>
+
+<v id="Gal 4:29"><w g="1,2,3,4">But just as at that time</w>
+<w g="5,6,7,8">the one born according to flesh</w>
+<w g="8,9,10,11">was persecuting the one born according to Spirit</w>,
+<w g="12,13,14">so also it is now</w>.</v>
+
+<v id="Gal 4:30"><w g="1,2,3,4">But what does the Scripture</w>
+<w g="5">say</w>?
+"<w g="6,7,8">Cast out the slave woman</w>
+<w g="9,10,11,12">and her son</w>;
+<w g="13,14,15,16">for no, the son of the slave woman</w>
+<w g="17,18,19,20">will inherit</w>
+<w g="21,22,23">along with the son</w>
+<w g="24,25">of the free woman</w>"<note type="crossref">Quotation of Gen 21:10. Sarah's demand to cast out Hagar and Ishmael is cited by Paul as scriptural warrant for the separation of law-slavery from promise-freedom. The inheritance belongs to the son of the free woman, not to the son of the slave</note>.</v>
+
+<v id="Gal 4:31"><w g="1,2">So then, brothers</w>,
+<w g="3,4,5,6">we are not children of the slave woman</w>,
+<w g="7,8,9">but of the free</w>.</v>
+
+<h>Walk by the Spirit</h>
+<v id="Gal 5:1"><w g="1,2">In freedom</w>
+<w g="3,4,5">Messiah has set us free</w>.
+<w g="6,7">Stand firm therefore</w>,
+<w g="8,9,10">and do not again</w>
+<w g="11,12,13">entangle yourselves in a yoke of slavery</w>.</v>
+
+<v id="Gal 5:2"><w g="1">Behold</w>,
+<w g="2,3,4">I, Paul, say</w>
+<w g="5,6">to you</w>
+<w g="7,8,9">that if you become circumcised</w>,
+<w g="10,11,12">Messiah will profit you nothing</w>.</v>
+
+<v id="Gal 5:3"><w g="1,2,3">Now I testify again</w>
+<w g="4,5,6">to every man being circumcised</w>
+<w g="7,8,9,10">that he is a debtor</w>
+<w g="11,12,13">to keep the entire law</w>.</v>
+
+<v id="Gal 5:4"><w g="1,2,3">You are severed from Messiah</w>,
+<w g="4,5,6,7">whoever in the law are being declared righteous</w>;
+<w g="8,9,10">you have fallen away from grace</w>.</v>
+
+<v id="Gal 5:5"><w g="1,2">For we</w>,
+<w g="3,4,5">through the Spirit by faith</w>,
+<w g="6,7,8">eagerly await the hope of righteousness</w>.</v>
+
+<v id="Gal 5:6"><w g="1,2,3,4">For in Messiah Jesus</w>
+<w g="5,6,7,8">neither circumcision has any power</w>
+<w g="9,10">nor uncircumcision</w>,
+<w g="11,12,13">but only faith</w>
+<w g="14,15">working through love</w>.</v>
+
+<v id="Gal 5:7"><w g="1,2">You were running well</w>.
+<w g="3,4,5">Who cut you off</w>
+<w g="6,7,8">from the truth, not to obey</w>?</v>
+
+<v id="Gal 5:8"><w g="1,2,3">This persuasion is not</w>
+<w g="4,5,6,7">of the One calling you</w>.</v>
+
+<v id="Gal 5:9"><w g="1,2">A little leaven</w>
+<w g="3,4,5,6">leavens the whole lump</w>.</v>
+
+<v id="Gal 5:10"><w g="1,2,3,4">I am confident as to you</w>
+<w g="5,6,7">in the Lord</w>,
+<w g="8,9,10">that you will have no other mind</w>.
+<w g="11,12,13,14">But the one troubling you</w>
+<w g="15,16,17">will bear the judgment</w>,
+<w g="18,19,20">whoever he might be</w>.</v>
+
+<v id="Gal 5:11"><w g="1,2,3">Now I, brothers</w>,
+<w g="4,5,6,7">if I still proclaim circumcision</w>,
+<w g="8,9,10">why am I still persecuted</w>?
+<w g="11,12,13,14">In that case the offense of the cross</w>
+<w g="15,16">has been abolished</w>.</v>
+
+<v id="Gal 5:12"><w g="1,2,3">I wish also</w>
+<w g="4,5,6">that those upsetting you</w>
+<w g="3">would emasculate themselves</w>.</v>
+
+<v id="Gal 5:13"><w g="1,2,3,4">For you were called to freedom</w>,
+<w g="5">brothers</w>;
+<w g="6,7,8,9">only do not turn the freedom</w>
+<w g="10,11,12">into an opportunity</w>
+<w g="13,14">for the flesh</w>,
+<w g="15,16,17,18">but through love</w>
+<w g="19,20">serve one another</w>.</v>
+
+<v id="Gal 5:14"><w g="1,2,3,4">For the entire law</w>
+<w g="5,6,7,8">is fulfilled in one word</w>:
+<w g="9,10,11,12">You shall love your neighbor</w>
+<w g="13,14,15,16">as yourself</w><note type="crossref">Quotation of Lev 19:18. Jesus cites this same commandment as the second great commandment (Matt 22:39). Paul, like Jesus, treats it as the summary of the law's ethical demands. The "one word" in which the entire law is fulfilled is this command to love</note>.</v>
+
+<v id="Gal 5:15"><w g="1,2,3,4">But if you bite</w>
+<w g="5,6">and devour one another</w>,
+<w g="7,8,9,10">take heed lest you be consumed</w>
+<w g="11">by one another</w>.</v>
+
+<v id="Gal 5:16"><w g="1,2">Now I say</w>:
+<w g="3,4">walk by the Spirit</w>,
+<w g="5,8,9,10">and you will by no means gratify</w>
+<w g="6,7">the desire of the flesh</w>.</v>
+
+<v id="Gal 5:17"><w g="1,2,3,4">For the flesh desires</w>
+<w g="5,6,7">against the Spirit</w>,
+<w g="8,9,10">but the Spirit</w>
+<w g="11,12,13">against the flesh</w>;
+<w g="14,15,16,17">for these are opposed to one another</w>,
+<w g="18,19,20">so that you might not do</w>
+<w g="21,22,23,24">whatever you might wish</w>.</v>
+
+<v id="Gal 5:18"><w g="1,2,3,4">But if you are led by the Spirit</w>,
+<w g="5,6,7,8">you are not under the law</w><note type="lexical">As noted at Gal 3:23, "under the law" (ὑπὸ νόμον) is a debated phrase. Here Paul contrasts being led by the Spirit with being under the law — the two are presented as mutually exclusive regimes. The literal rendering preserves the ambiguity of the Greek</note>.</v>
+
+<h>Works of the Flesh and Fruit of the Spirit</h>
+<v id="Gal 5:19"><w g="1,2,3,4">Now evident are the works</w>
+<w g="5,6,7">of the flesh</w>,
+<w g="8,9,10">which are: sexual immorality</w>,
+<w g="11">impurity</w>,
+<w g="12">sensuality</w>,</v>
+
+<v id="Gal 5:20"><w g="1">idolatry</w>,
+<w g="2">sorcery</w>,
+<w g="3">enmities</w>,
+<w g="4">strife</w>,
+<w g="5">jealousy</w>,
+<w g="6">outbursts of anger</w>,
+<w g="7">contentions</w>,
+<w g="8">dissensions</w>,
+<w g="9">factions</w>,</v>
+
+<v id="Gal 5:21"><w g="1">envyings</w>,
+<w g="2">drunkennesses</w>,
+<w g="3">carousing</w>,
+<w g="4,5,6,7">and things like these</w>,
+<w g="8,9,10,11">as to which I forewarn you</w>,
+<w g="12,13">even as I warned before</w>,
+<w g="14,15,16,17">that those practicing such things</w>
+<w g="18,19,20,21">will not inherit the kingdom of God</w>.</v>
+
+<v id="Gal 5:22"><w g="1,2,3">But the fruit</w>
+<w g="4,5,6">of the Spirit is</w>:
+<w g="7">love</w>,
+<w g="8">joy</w>,
+<w g="9">peace</w>,
+<w g="10">patience</w>,
+<w g="11">kindness</w>,
+<w g="12">goodness</w>,
+<w g="13">faithfulness</w>,</v>
+
+<v id="Gal 5:23"><w g="1">gentleness</w>,
+<w g="2">self-control</w>;
+<w g="3,4,5,6">against such things</w>
+<w g="7,8">there is no law</w>.</v>
+
+<v id="Gal 5:24"><w g="1,2,3">Now those of Messiah</w>
+<w g="4,5">Jesus</w>
+<w g="6,7,8">have crucified the flesh</w>
+<w g="9,10,11">with its passions</w>
+<w g="12,13,14">and desires</w>.</v>
+
+<v id="Gal 5:25"><w g="1,2,3">If we live by the Spirit</w>,
+<w g="4,5,6">by the Spirit also we should walk</w>.</v>
+
+<v id="Gal 5:26"><w g="1,2,3">Let us not become boastful</w>,
+<w g="4,5">provoking one another</w>,
+<w g="6,7">envying one another</w>.</v>
+
+<h>Final Instructions and Benediction</h>
+<v id="Gal 6:1"><w g="1">Brothers</w>,
+<w g="2,3,4">if even a man should be overcome</w>
+<w g="5,6,7,8">in some trespass</w>,
+<w g="9,10,11">you, the spiritual ones</w>,
+<w g="12,13,14">restore such a one</w>
+<w g="15,16,17">in a spirit of gentleness</w>,
+<w g="18,19">considering yourself</w>,
+<w g="20,21,22,23">lest also you be tempted</w>.</v>
+
+<v id="Gal 6:2"><w g="1,2,3,4">Bear one another's burdens</w>,
+<w g="5,6,7">and thus you shall fulfill</w>
+<w g="8,9,10,11">the law of Messiah</w>.</v>
+
+<v id="Gal 6:3"><w g="1,2,3,4">For if anyone thinks himself</w>
+<w g="5,6,7,8">to be something, being nothing</w>,
+<w g="9,10">he deceives himself</w>.</v>
+
+<v id="Gal 6:4"><w g="1,2,5,6">But let each one test</w>
+<w g="3,4">his own work</w>,
+<w g="7,8,14">and then he will have</w>
+<w g="12,13">the ground of boasting</w>
+<w g="9,10,11">in himself alone</w>,
+<w g="15,16">and not</w>
+<w g="17,18,19">in another</w>.</v>
+
+<v id="Gal 6:5"><w g="1,2">For each</w>
+<w g="3,4,5,6">shall bear his own load</w>.</v>
+
+<v id="Gal 6:6"><w g="1,2,3,4">Now let the one being taught</w>
+<w g="5,6">the word share</w>
+<w g="7,8">with the one teaching</w>
+<w g="9,10,11">in all good things</w>.</v>
+
+<v id="Gal 6:7"><w g="1,2">Do not be misled</w>:
+<w g="3,4,5">God is not mocked</w>.
+<w g="6,7">For whatever</w>
+<w g="8,9,10">a man might sow</w>,
+<w g="11,12,13">that also he will reap</w>.</v>
+
+<v id="Gal 6:8"><w g="1,2,3">For the one sowing</w>
+<w g="4,5,6,7">to his own flesh</w>
+<w g="11,12">will reap decay</w>
+<w g="8,9,10">from the flesh</w>,
+<w g="13,14,15">but the one sowing</w>
+<w g="16,17,18">to the Spirit</w>
+<w g="22,23,24">will reap eternal life</w>
+<w g="19,20,21">from the Spirit</w>.</v>
+
+<v id="Gal 6:9"><w g="1,2,3,4">And in doing good</w>,
+<w g="5,6">let us not grow weary</w>;
+<w g="7,8,9">for in due time</w>
+<w g="10">we will reap a harvest</w>,
+<w g="11,12">not giving up</w>.</v>
+
+<v id="Gal 6:10"><w g="1,2">So then</w>,
+<w g="3,4,5">as we have occasion</w>,
+<w g="6,7,8">we should work good</w>
+<w g="9,10">toward all</w>,
+<w g="11,12,13,14">especially toward those</w>
+<w g="15,16,17">of the household of faith</w>.</v>
+
+<v id="Gal 6:11"><w g="1,2,4">See with what large letters</w>
+<w g="3">to you</w>
+<w g="5,6,7,8">I have written with my own hand</w>.</v>
+
+<v id="Gal 6:12"><w g="1,2">As many as wish</w>
+<w g="3,4,5">to have a fair appearance in the flesh</w>,
+<w g="6,7,8,9">these compel you to be circumcised</w>,
+<w g="10,11">only that</w>
+<w g="12,13,14,15">for the cross of Messiah</w>
+<w g="16,17">they might not be persecuted</w>.</v>
+
+<v id="Gal 6:13"><w g="1,2,3,4">For not even those being circumcised</w>
+<w g="5,6,7">themselves keep the law</w>,
+<w g="8,9,10,11">but they desire you to be circumcised</w>,
+<w g="12">so that</w>
+<w g="13,14,15,16">in your flesh</w>
+<w g="17">they may boast</w>.</v>
+
+<v id="Gal 6:14"><w g="1,2">But for me</w>,
+<w g="3,4">may it never be</w>
+<w g="5">to boast</w>
+<w g="6,7">except</w>
+<w g="8,9,10">in the cross</w>
+<w g="11,12,13,14">of our Lord Jesus</w>
+<w g="15">Messiah</w>,
+<w g="16,17">through which</w>
+<w g="18">to me</w>
+<w g="19,20">the world has been crucified</w>,
+<w g="21,22">and I to the world</w>.</v>
+
+<v id="Gal 6:15"><w g="1,2,3">For neither circumcision</w>
+<w g="4,5">is anything</w>
+<w g="6,7">nor uncircumcision</w>,
+<w g="8,9,10">but a new creation</w><note type="theological">The phrase "new creation" (καινὴ κτίσις) is one of Paul's most concentrated theological statements. Echoing Isa 65:17 and 66:22, it presents the Messiah-event as the inauguration of God's eschatological renewal. The "new creation" is not merely individual transformation but cosmic renewal — the age to age has broken into the present through the cross and resurrection</note>.</v>
+
+<v id="Gal 6:16"><w g="1,2">And as many as</w>
+<w g="3,4,5,6">will walk by this rule</w>:
+<w g="7,10,11">peace and mercy</w>
+<w g="8,9">be upon them</w>,
+<w g="12,13,14,15">and upon the Israel</w>
+<w g="16,17">of God</w><note type="lexical">The phrase "Israel of God" (τὸν Ἰσραὴλ τοῦ Θεοῦ) is debated. Three main readings: (1) the church as the true/spiritual Israel (replacement reading); (2) Jewish believers within the church (complementary reading); (3) ethnic Israel as an eschatological hope. The undetermined article τό and the blessing formula parallel suggest this is a distinct group from "as many as walk by this rule" — favoring reading (2) or (3) over (1). Rendered literally to preserve the ambiguity</note>.</v>
+
+<v id="Gal 6:17"><w g="1,2">From now on</w>,
+<w g="3,4,5,6">let no one give me troubles</w>;
+<w g="7,8,17">for I bear</w>
+<w g="9,10,11,12">the marks of Jesus</w>
+<w g="13,14,15,16">on my body</w><note type="cultural">Greek: στίγματα (stigmata), "marks" or "brands." In the ancient world, slaves were sometimes branded with their owner's mark. Paul's "marks" likely refer to scars from persecutions (cf. 2 Cor 11:23-25). He presents himself as a slave of Messiah (cf. Gal 1:10), whose body bears the evidence of his allegiance. The term also counters the circumcision advocates: they bear the mark of circumcision; Paul bears the marks of Messiah's suffering</note>.</v>
+
+<v id="Gal 6:18"><w g="1,2">The grace</w>
+<w g="3,4,5">of our Lord</w>
+<w g="6,7">Jesus Messiah</w>
+<w g="8,9,10,11">be with your spirit</w>,
+<w g="12">brothers</w>.
+<w g="13">Amen</w>.</v>
+
+</book>

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+	--background: #ffffff;
+	--foreground: #1c1c1c;
+	--muted: #6b7280;
+	--accent: #b91c1c; /* red-letter color */
+	--note-lexical: #2563eb;
+	--note-variant: #b45309;
+	--note-crossref: #6d28d9;
+	--note-cultural: #0f766e;
+	--note-idiom: #be185d;
+	--note-literary: #4b5563;
+	--note-theological: #92400e;
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-muted: var(--muted);
+	--color-accent: var(--accent);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #0b0b0c;
+		--foreground: #ededed;
+		--muted: #9ca3af;
+		--accent: #f87171;
+		--note-lexical: #93c5fd;
+		--note-variant: #fbbf24;
+		--note-crossref: #c4b5fd;
+		--note-cultural: #5eead4;
+		--note-idiom: #f9a8d4;
+		--note-literary: #d1d5db;
+		--note-theological: #fcd34d;
+	}
+}
+
+body {
+	background: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Note marker superscript dot */
+.note-marker {
+	cursor: help;
+	font-size: 0.7em;
+	vertical-align: super;
+	line-height: 0;
+	user-select: none;
+}
+
+/* Red-letter (words of God / divine) */
+.divine {
+	color: var(--accent);
+}
+
+/* Interlinear source word styling */
+.src-word {
+	font-family: var(--font-mono), ui-monospace, monospace;
+	font-size: 0.85em;
+}

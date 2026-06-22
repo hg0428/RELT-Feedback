@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book name="Ephesians" abbr="Eph">
+
+<h>Greeting</h>
+<v id="Eph 1:1"><pn trans="Paulos" hebrew="Shaul" g="1">Paul</pn>,
+<w g="2">an apostle</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="4">of Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="3">Messiah</pn>
+<w g="5">by</w>
+<w g="6">the will</w>
+<pn trans="Theos" hebrew="Elohim" g="7">of God</pn>,
+<w g="8,9">to the holy ones</w><note type="lexical">Greek: ἅγιος (hagios), literally "holy" or "set-apart ones." The term refers to all believers who are set apart by God, not to specially canonized individuals as the traditional "saints" might suggest</note>
+<w g="10,11">who are</w>
+<w g="12">in</w>
+<pn trans="Ephesos" hebrew="Ephesos" g="13">Ephesus</pn><note type="variant" covers="g=13">Some significant early manuscripts (P46, א*, B*) omit "in Ephesus." This may indicate a circular letter intended for multiple churches, or the words may have been accidentally dropped during copying. The traditional attribution to Ephesus is retained</note>,
+<w g="14,15">the believers</w>
+<w g="16">in</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="18">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="17">Messiah</pn>:</v>
+
+<v id="Eph 1:2"><w g="1">Grace</w>
+<w g="2">to you</w>
+<w g="3">and</w>
+<w g="4">peace</w>
+<w g="5">from</w>
+<pn trans="Theos" hebrew="Elohim" g="6">God</pn>
+<w g="7,8">our Father</w>
+<w g="9">and</w>
+<pn trans="Kyrios" hebrew="Adonai" g="10">the Lord</pn>
+<pn trans="Iēsous" hebrew="Yeshua" g="11">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn>.</v>
+
+<h>Spiritual Blessings in Messiah</h>
+<v id="Eph 1:3"><w g="1,2,3">Blessed be the God</w>
+<w g="4">and</w>
+<w g="5">Father</w>
+<w g="6">of</w>
+<pn trans="Kyrios" hebrew="Adonai" g="7,8">our Lord</pn>
+<pn trans="Iēsous" hebrew="Yeshua" g="9">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="10">Messiah</pn>,
+<w g="11">who</w>
+<w g="12">has blessed</w>
+<w g="13">us</w>
+<w g="14">with</w>
+<w g="15">every</w>
+<w g="16,17">spiritual blessing</w>
+<w g="18">in</w>
+<w g="19,20">the heavenly realm</w><note type="lexical">Greek: ἐπουράνιος (epouranios), literally "in the heavenlies" — that which pertains to the heavens. The term conveys a spiritual dimension rather than literal physical places. Paul uses it 5× in Ephesians to describe where Messiah is seated (1:20), where believers are blessed (1:3), and where the spiritual powers operate (3:10, 6:12)</note>
+<w g="21">in</w>
+<pn trans="Christos" hebrew="Mashiach" g="22">Messiah</pn>.</v>
+
+<v id="Eph 1:4"><w g="1">Just as</w>
+<w g="2">He chose</w>
+<w g="3">us</w>
+<w g="4">in</w>
+<w g="5">Him</w>
+<w g="6">before</w>
+<w g="7,8">the foundation of the world</w>,
+<w g="9,10">for us to be</w>
+<w g="11">holy</w>
+<w g="12">and</w>
+<w g="13">blameless</w>
+<w g="14">before</w>
+<w g="15">Him</w>.
+<w g="16">In</w>
+<w g="17">love</w>,</v>
+
+<v id="Eph 1:5"><w g="1">He predestined</w>
+<w g="2">us</w>
+<w g="3">for</w>
+<w g="4">adoption as sons</w><note type="cultural">The Greek word υἱοθεσία (huiothesia) refers to the legal act of adoption in the Roman world, which granted the adopted son full rights and status as a natural-born heir. In the Jewish context, it echoes God's adoption of Israel as His firstborn (Exod 4:22).</note>
+<w g="5">through</w>
+<pn trans="Iēsous" hebrew="Yeshua" g="6">Jesus</pn>
+<pn trans="Christos" hebrew="Mashiach" g="7">Messiah</pn>
+<w g="8,9">to Himself</w>,
+<w g="10">according to</w>
+<w g="11,12">the good pleasure</w>
+<w g="13,14,15">of His will</w>,</v>
+
+<v id="Eph 1:6"><w g="1,2">to the praise</w>
+<w g="3,4">of the glory</w>
+<w g="5,6">of His grace</w>,
+<w g="7">which</w>
+<w g="8">He freely gave</w>
+<w g="9">us</w>
+<w g="10,11,12">in the Beloved One</w><note type="theological">"The Beloved One" (τῷ Ἠγαπημένῳ) is a messianic title echoing the Father's declaration at Jesus' baptism: "This is My beloved Son" (Matt 3:17). The definite article marks it as a unique title, not a general description.</note>.</v>
+
+<v id="Eph 1:7"><w g="1">In</w>
+<w g="2">Him</w>
+<w g="3">we have</w>
+<w g="4,5">redemption</w><note type="lexical">Greek: ἀπολύτρωσις (apolytrōsis), literally "a releasing for a ransom" (from ἀπό "away" + λύτρωσις "ransoming"). In the ancient world, a slave could be freed by payment of a ransom price. Paul applies this image to Messiah's blood as the payment that liberates believers from bondage to sin</note>
+<w g="6">through</w>
+<w g="7,8,9">His blood</w>,
+<w g="10,11">the forgiveness</w>
+<w g="12,13">of transgressions</w>,
+<w g="14">according to</w>
+<w g="15,16">the riches</w>
+<w g="17,18,19">of His grace</w>,</v>
+
+<v id="Eph 1:8"><w g="1">which</w>
+<w g="2">He lavished</w>
+<w g="3">upon</w>
+<w g="4">us</w>
+<w g="5">in</w>
+<w g="6">all</w>
+<w g="7">wisdom</w>
+<w g="8">and</w>
+<w g="9">insight</w><note type="lexical">Greek: φρόνησις (phronēsis), distinct from σοφία (sophia, "wisdom"). σοφία is theoretical wisdom — knowledge of divine things; φρόνησις is practical wisdom — the insight to apply that knowledge. The distinction is between knowing divine truth and knowing how to live it out</note>.</v>
+
+<v id="Eph 1:9"><w g="1">He made known</w>
+<w g="2">to us</w>
+<w g="3">the</w>
+<w g="4">mystery</w><note type="lexical">Greek: μυστήριον (mystērion), not a puzzle or something unknowable, but a truth previously hidden by God that He has now revealed. In Paul, the "mystery" is specifically God's plan to unite Jews and Gentiles in Messiah (Eph 3:4-6)</note>
+<w g="5,6,7">of His will</w>,
+<w g="8">according to</w>
+<w g="9,10,11">His good pleasure</w>,
+<w g="12">which</w>
+<w g="13">He purposed</w>
+<w g="14,15">in Him</w>,</v>
+
+<v id="Eph 1:10"><w g="1">for</w>
+<w g="2">the stewardship</w><note type="lexical">Greek: οἰκονομία (oikonomia), literally "household management" (from οἶκος "house" + νέμω "to manage"). In the ancient world, a steward managed the master's household affairs. Here it refers to God's administration of His plan for the fullness of times — managing the divine household of creation</note>
+<w g="3,4">of the fullness</w>
+<w g="5,6">of the times</w>,
+<w g="7">to bring together</w>
+<w g="8,9">all things</w>
+<w g="10,11">in</w>
+<pn trans="Christos" hebrew="Mashiach" g="12">Messiah</pn><note type="lexical">The Greek verb ἀνακεφαλαιώσασθαι (anakephalaiōsasthai) literally means "to sum up under a head" (from ἀνά "up" + κεφαλή "head"). It conveys the gathering of all creation under Messiah as its head, uniting heaven and earth under His authority.</note>—<w g="13">the things</w>
+<w g="14,15,16">in the heavens</w>
+<w g="17">and</w>
+<w g="18">the things</w>
+<w g="19,20,21">on the earth</w>—<w g="22,23">in Him</w>.</v>
+
+<v id="Eph 1:11"><w g="1">In</w>
+<w g="2">Him</w>
+<w g="3,4">we have also obtained an inheritance</w>.
+<w g="5">We were predestined</w>
+<w g="6">according to</w>
+<w g="7">the purpose</w>
+<w g="8">of the One</w>
+<w g="9,10,11">who works all things</w>
+<w g="12">according to</w>
+<w g="13">the</w>
+<w g="14">counsel</w>
+<w g="15,16,17">of His will</w>,</v>
+
+<v id="Eph 1:12"><w g="1,2,3,4">for us to be</w>
+<w g="5,6">to the praise</w>
+<w g="7,8">of His glory</w>—<w g="9,10">we who first put our hope</w>
+<w g="11,12">in</w>
+<pn trans="Christos" hebrew="Mashiach" g="13">Messiah</pn>.</v>
+
+<v id="Eph 1:13"><w g="1">In</w>
+<w g="2">Him</w>
+<w g="3,4">you also</w>
+<w g="5">heard</w>
+<w g="6">the</w>
+<w g="7">word</w>
+<w g="8,9">of truth</w>,
+<w g="10">the</w>
+<w g="11">good news</w>
+<w g="12,13,14">of your salvation</w>.
+<w g="15,16,17,18">You believed in Him</w>,
+<w g="-">and</w>
+<w g="19">you were sealed</w>
+<w g="20,21">with the</w>
+<w g="22,23">promised</w>
+<w g="24,25">Holy Spirit</w><note type="lexical">The Greek construction τῷ Πνεύματι τῆς ἐπαγγελίας τῷ Ἁγίῳ uses a repeated article to mark apposition: "the Spirit of promise, the Holy [Spirit]." The Spirit is both the promised one (fulfilling Joel 2:28, Ezek 36:26) and the Holy One.</note><note type="idiom">The Greek uses participles ("having heard," "having believed") subordinate to the main verb "you were sealed." The logical flow is a sequence: you heard, you believed, and you were sealed — the sealing follows the hearing and believing</note>,</v>
+
+<v id="Eph 1:14"><w g="1">who</w>
+<w g="2">is</w>
+<w g="3">the guarantee</w>
+<w g="4,5,6">of our inheritance</w><note type="lexical">The Greek word ἀρραβών (arrabōn) means a deposit or earnest payment — a down payment that guarantees the full amount will follow. The Holy Spirit is thus the first installment of our full redemption.</note>,
+<w g="7,8">to the redemption</w>
+<w g="9,10">of God's possession</w>,
+<w g="11,12">to the praise</w>
+<w g="13,14,15">of His glory</w>.</v>
+
+<h>Paul's Prayer for Spiritual Wisdom</h>
+<v id="Eph 1:15"><w g="1,2">Because of this</w>,
+<w g="3">I too</w>,
+<w g="4">having heard</w>
+<w g="5,6,7">of your</w>
+<w g="8">faith</w>
+<w g="9">in</w>
+<pn trans="Kyrios" hebrew="Adonai" g="10,11,12">the Lord Jesus</pn>
+<w g="13">and</w>
+<w g="14,15,16">your love</w>
+<w g="17">toward</w>
+<w g="18,19,20">all the holy ones</w>,</v>
+
+<v id="Eph 1:16"><w g="1,2">do not cease</w>
+<w g="3">giving thanks</w>
+<w g="4">for</w>
+<w g="5">you</w>,
+<w g="6">making mention</w>
+<w g="7,8">in</w>
+<w g="9,10,11">my prayers</w>,</v>
+
+<v id="Eph 1:17"><w g="1">that</w>
+<pn trans="Theos" hebrew="Elohim" g="2,3">the God</pn>
+<w g="4">of</w>
+<pn trans="Kyrios" hebrew="Adonai" g="5,6,7,8">our Lord Jesus Messiah</pn>,
+<w g="9,10">the Father</w>
+<w g="11,12">of glory</w>,
+<w g="13">may give</w>
+<w g="14">you</w>
+<w g="15">a spirit</w>
+<w g="16">of wisdom</w>
+<w g="17,18">and revelation</w>
+<w g="19,20,21">in the knowledge of Him</w>.</v>
+
+<v id="Eph 1:18"><w g="-">I pray that</w><note type="idiom">The Greek uses a participial phrase ("having enlightened the eyes of your heart") that depends on the prayer request in the previous verse. English requires an explicit subject and verb, so "I pray that" introduces the request as a complete sentence</note>
+<w g="2,3">the eyes</w>
+<w g="4,5,6">of your heart</w>
+<w g="1">may be enlightened</w>,
+<w g="7,8,9,10">so that you may know</w>
+<w g="11,12,13,14">what is the hope</w>
+<w g="15,16,17">of His calling</w>,
+<w g="18,19,20">the riches</w>
+<w g="21,22">of the glory</w>
+<w g="23,24,25">of His inheritance</w>
+<w g="26,27,28">among the holy ones</w>,</v>
+
+<v id="Eph 1:19"><w g="1">and</w>
+<w g="2,3">the</w>
+<w g="4">surpassing</w>
+<w g="5">greatness</w>
+<w g="6,7,8">of His power</w>
+<w g="9,10">toward us</w>
+<w g="11,12">who believe</w>,
+<w g="13,14,15,16">according to the working</w>
+<w g="17,18,19,20">of His mighty strength</w>,</v>
+
+<v id="Eph 1:20"><w g="1,2">which He worked</w>
+<w g="3,4,5">in Messiah</w>,
+<w g="6,7,8,9">raising Him from the dead</w>
+<w g="10">and</w>
+<w g="11,12,13,14">seating Him at His right hand</w>
+<w g="15,16,17">in the heavenly realm</w>,</v>
+
+<v id="Eph 1:21"><w g="1,2,3">above every</w>
+<w g="4">ruler</w>
+<w g="5,6">and authority</w>
+<w g="7,8">and power</w>
+<w g="9,10">and dominion</w>
+<w g="11,12">and every</w>
+<w g="13">name that is named</w><note type="theological">These four terms — ruler (ἀρχή, "first-order cosmic power"), authority (ἐξουσία, "delegated jurisdiction"), power (δύναμις, "inherent force"), and dominion (κυριότης, "lordship") — represent the hierarchical ranks of spiritual beings, both angelic and demonic. Paul asserts that Messiah is exalted above every level of cosmic authority, not only in the present age but in the age to come.</note>,
+<w g="14,15">not only</w>
+<w g="16,17,18,19">in this age</w>
+<w g="20,21">but also</w>
+<w g="22,23,24">in the one to come</w>.</v>
+
+<v id="Eph 1:22"><w g="1,2,3">And He put all things</w>
+<w g="4,5,6,7">under His feet</w>,
+<w g="8,9,10">and gave Him</w>
+<w g="11">as head</w>
+<w g="12">over</w>
+<w g="13">all things</w>
+<w g="14,15">to the assembly</w><note type="lexical">Greek: ἐκκλησία (ekklēsia), literally "a called-out assembly" or "congregation." In the first century, ἐκκλησία referred to a gathering of citizens called out for a purpose — not a building or institution. The assembly is the gathered people of God, not a physical structure</note>,</v>
+
+<v id="Eph 1:23"><w g="1,2">which is</w>
+<w g="3,4,5">His body</w>,
+<w g="6,7,8">the fullness</w>
+<w g="9">of the One</w>
+<w g="10,11,12,13">who fills all things in all</w><note type="theological">The word πλήρωμα (plērōma, "fullness") is rich in theological significance. The assembly, as Messiah's body, is both filled by Him and the instrument through which He fills all creation. The phrase "filling all things in all" emphasizes that Messiah's presence and power permeate every dimension of reality.</note>.</v>
+
+</book>

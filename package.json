@@ -1,0 +1,33 @@
+{
+  "name": "relt-feedback",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build-data && next dev",
+    "prebuild": "npm run build-data",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "build-data": "tsx scripts/build-data.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "fast-glob": "^3.3.3",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.3",
+    "typescript": "^5",
+    "vitest": "^3.2.4"
+  }
+}
