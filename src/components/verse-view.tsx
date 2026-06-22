@@ -27,10 +27,10 @@ function TokenCell({ token, interlinear }: { token: Token; interlinear?: boolean
   const src = token.src;
   const hasSrc = src && (src.m?.length || src.l?.length || src.g?.length);
   return (
-    <span className="inline-flex flex-col items-start align-top mr-2 mb-2">
+    <span className="inline-flex flex-col items-start align-top mr-2 mb-3 max-w-full">
       <TokenText token={token} />
       {hasSrc ? (
-        <span className="src-word text-[var(--muted)] leading-tight">
+        <span className="src-word text-[var(--muted)] leading-tight text-xs sm:text-sm break-words">
           {src.m && src.m.length > 0 && (
             <span className="block" lang="hbo" dir="rtl">
               {src.m.join(" ")}
@@ -49,7 +49,7 @@ function TokenCell({ token, interlinear }: { token: Token; interlinear?: boolean
         </span>
       ) : null}
       {token.trans ? (
-        <span className="text-[0.65em] italic text-[var(--muted)]">
+        <span className="text-[0.65em] italic text-[var(--muted)] break-words">
           {token.trans}
           {token.hebrew ? ` · ${token.hebrew}` : ""}
         </span>

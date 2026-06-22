@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useId } from "react";
+import { useState, useId, useRef, useEffect, useCallback } from "react";
 import type { Note } from "@/lib/parse/types";
 import { NOTE_TYPE_LABELS, NOTE_TYPE_COLORS, NOTE_TYPE_SYMBOLS } from "@/lib/notes";
 
@@ -15,10 +15,41 @@ export function NoteMarker({ note, number }: Props) {
   const id = useId();
   const color = NOTE_TYPE_COLORS[note.type];
   const symbol = NOTE_TYPE_SYMBOLS[note.type];
+  const btnRef = useRef<HTMLButtonElement>(null);
+  const popoverRef = useRef<HTMLSpanElement>(null);
+
+  const close = useCallback(() => setOpen(false), []);
+
+  // Click-outside to close (important for touch).
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent | TouchEvent) => {
+      const target = e.target as Node;
+      if (
+        btnRef.current?.contains(target) ||
+        popoverRef.current?.contains(target)
+      ) {
+        return;
+      }
+      close();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") close();
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("touchstart", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("touchstart", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open, close]);
 
   return (
     <span className="relative inline-block">
       <button
+        ref={btnRef}
         type="button"
         aria-describedby={id}
         aria-expanded={open}
@@ -36,16 +67,28 @@ export function NoteMarker({ note, number }: Props) {
       </button>
       {open && (
         <span
+          ref={popoverRef}
           id={id}
           role="tooltip"
-          className="absolute z-30 left-1/2 -translate-x-1/2 top-full mt-2 w-72 max-w-[80vw] rounded-lg border border-black/10 dark:border-white/15 bg-[var(--background)] shadow-lg p-3 text-sm leading-relaxed text-[var(--foreground)] normal-case"
+          // Position: try centered, but clamp to viewport edges on mobile.
+          // Using fixed positioning with left/right clamping via CSS.
+          className="fixed z-50 top-auto left-2 right-2 sm:absolute sm:left-1/2 sm:right-auto sm:-translate-x-1/2 sm:w-72 sm:max-w-[80vw] mt-2 rounded-lg border border-black/10 dark:border-white/15 bg-[var(--background)] shadow-lg p-3 text-sm leading-relaxed text-[var(--foreground)] normal-case"
+          style={
+            typeof window !== "undefined" && btnRef.current
+              ? {
+                  top: btnRef.current.getBoundingClientRect().bottom + 6,
+                }
+              : undefined
+          }
         >
           <span
             className="block text-[0.7rem] font-semibold uppercase tracking-wider mb-1"
             style={{ color }}
           >
             {NOTE_TYPE_LABELS[note.type]}
-            {note.covers ? <span className="text-[var(--muted)]"> · {note.covers}</span> : null}
+            {note.covers ? (
+              <span className="text-[var(--muted)]"> · {note.covers}</span>
+            ) : null}
           </span>
           <span className="block whitespace-normal">{note.body}</span>
         </span>

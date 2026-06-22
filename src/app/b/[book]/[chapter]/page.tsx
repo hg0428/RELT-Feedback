@@ -87,18 +87,18 @@ export default async function ChapterPage({
       <article
         className={
           interlinear
-            ? "space-y-6 leading-relaxed"
+            ? "space-y-6 leading-relaxed text-base sm:text-lg"
             : "prose-reader space-y-4 leading-relaxed text-lg"
         }
       >
         {runs.map((run, i) => (
           <section key={i} className="space-y-3">
             {run.heading ? (
-              <h2 className="text-base font-semibold uppercase tracking-wider text-[var(--muted)] mt-6 first:mt-0">
+              <h2 className="text-sm sm:text-base font-semibold uppercase tracking-wider text-[var(--muted)] mt-6 first:mt-0">
                 {run.heading}
               </h2>
             ) : null}
-            <div className={interlinear ? "flex flex-wrap items-start gap-y-3" : undefined}>
+            <div className={interlinear ? "flex flex-col sm:flex-row sm:flex-wrap sm:items-start gap-y-4 sm:gap-y-3" : undefined}>
               {run.verses.map((v) => {
                 const openCount = openCounts.get(v.id) ?? 0;
                 return (
@@ -106,7 +106,7 @@ export default async function ChapterPage({
                     key={v.id}
                     className={
                       interlinear
-                        ? "mr-6 mb-3"
+                        ? "sm:mr-6 mb-3 block sm:inline"
                         : "mr-4"
                     }
                   >

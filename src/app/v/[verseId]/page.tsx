@@ -136,9 +136,9 @@ export default async function VersePage({
             const lVal = src?.l?.join(" ") ?? (t.l?.join(",") ?? "");
             const gVal = src?.g?.join(" ") ?? (t.g?.join(",") ?? "");
             return (
-              <li key={t.i} className="rounded border border-black/10 dark:border-white/10 p-2">
+              <li key={t.i} className="rounded border border-black/10 dark:border-white/10 p-2 break-words">
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className="font-medium">{t.text}</span>
+                  <span className="font-medium break-words">{t.text}</span>
                   {t.trans ? (
                     <span className="text-xs italic text-[var(--muted)]">
                       {t.trans}{t.hebrew ? ` · ${t.hebrew}` : ""}

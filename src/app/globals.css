@@ -64,3 +64,15 @@ body {
 	font-family: var(--font-mono), ui-monospace, monospace;
 	font-size: 0.85em;
 }
+
+/* Mobile safe-area padding (notch / home indicator) */
+.safe-bottom {
+	padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+/* Extra-small breakpoint for tight mobile nav */
+@media (min-width: 400px) {
+	.xs\:inline {
+		display: inline;
+	}
+}

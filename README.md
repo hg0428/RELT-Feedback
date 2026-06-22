@@ -261,6 +261,29 @@ review_actions (
 - Mobile responsiveness pass on note popovers and interlinear.
 - Loading/empty states, error boundaries.
 
+## Deployment
+
+### Prerequisites
+1. A Supabase project (https://supabase.com).
+2. The schema applied: run `supabase/schema.sql` in the Supabase SQL editor or via `psql`.
+3. Auth redirect URLs configured in Supabase: add your local + production callback URLs (e.g. `http://localhost:3000/auth/callback` and `https://your-app.vercel.app/auth/callback`).
+
+### Vercel
+1. Import the GitHub repo at https://vercel.com/new.
+2. Vercel auto-detects Next.js — no build config needed (see `vercel.json`).
+3. Add environment variables in Project Settings → Environment Variables:
+   - `NEXT_PUBLIC_SUPABASE_URL` — your project URL (`https://<ref>.supabase.co`)
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY` — the publishable key (`sb_publishable_...`)
+   - `SUPABASE_SERVICE_ROLE_KEY` — the secret key (`sb_secret_...`, server-only)
+4. Deploy. The `prebuild` hook runs `npm run build-data` to parse the XML + sources into JSON before `next build`.
+
+### Local development
+```bash
+cp .env.example .env.local   # fill in your Supabase values
+npm install
+npm run dev                  # runs build-data then next dev
+```
+
 ### Phase 6 (post-MVP) — Draft merge tooling
 - Script to apply accepted proposals/corrections back into `data/relt/*.xml` for the next draft release.
 - Proposal versioning / superseding.
