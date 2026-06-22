@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { findBookEntry, loadBook, slugifyBook } from "@/lib/data";
 import { VerseView } from "@/components/verse-view";
 import { InterlinearToggle } from "@/components/interlinear-toggle";
+import { createClient } from "@/lib/supabase-server";
 import type { Verse } from "@/lib/parse/types";
 
 export default async function ChapterPage({
@@ -29,6 +30,24 @@ export default async function ChapterPage({
   const slug = slugifyBook(entry.name);
   const verses = book.verses.filter((v) => v.chapter === chapter);
   if (verses.length === 0) notFound();
+
+  // Open-proposal counts per verse (only when DB is configured + signed-in
+  // readers can see them — RLS allows all signed-in users to read).
+  const openCounts = new Map<string, number>();
+  const supabase = await createClient();
+  if (supabase) {
+    const ids = verses.map((v) => v.id);
+    const { data } = await supabase
+      .from("proposals")
+      .select("verse_id")
+      .eq("status", "open")
+      .in("verse_id", ids);
+    if (data) {
+      for (const row of data as { verse_id: string }[]) {
+        openCounts.set(row.verse_id, (openCounts.get(row.verse_id) ?? 0) + 1);
+      }
+    }
+  }
 
   // Group verses by their nearest preceding heading so we can render
   // headings as block-level elements above the run of verses that share them.
@@ -80,27 +99,39 @@ export default async function ChapterPage({
               </h2>
             ) : null}
             <div className={interlinear ? "flex flex-wrap items-start gap-y-3" : undefined}>
-              {run.verses.map((v) => (
-                <span
-                  key={v.id}
-                  className={
-                    interlinear
-                      ? "mr-6 mb-3"
-                      : "mr-4"
-                  }
-                >
-                  <sup className="text-[0.65em] text-[var(--muted)] mr-1 select-none">
-                    <a
-                      href={`/v/${encodeURIComponent(v.id)}`}
-                      className="hover:underline"
-                      title="Verse detail"
-                    >
-                      {v.verse}
-                    </a>
-                  </sup>
-                  <VerseView verse={v} interlinear={interlinear} />
-                </span>
-              ))}
+              {run.verses.map((v) => {
+                const openCount = openCounts.get(v.id) ?? 0;
+                return (
+                  <span
+                    key={v.id}
+                    className={
+                      interlinear
+                        ? "mr-6 mb-3"
+                        : "mr-4"
+                    }
+                  >
+                    <sup className="text-[0.65em] text-[var(--muted)] mr-1 select-none">
+                      <a
+                        href={`/v/${encodeURIComponent(v.id)}`}
+                        className="hover:underline"
+                        title="Verse detail"
+                      >
+                        {v.verse}
+                      </a>
+                      {openCount > 0 ? (
+                        <a
+                          href={`/v/${encodeURIComponent(v.id)}#proposals`}
+                          className="ml-0.5 inline-flex items-center justify-center min-w-[1.1em] h-[1.1em] px-0.5 rounded-full bg-[var(--accent)] text-white text-[0.8em] no-underline align-middle"
+                          title={`${openCount} open proposal${openCount === 1 ? "" : "s"}`}
+                        >
+                          {openCount}
+                        </a>
+                      ) : null}
+                    </sup>
+                    <VerseView verse={v} interlinear={interlinear} />
+                  </span>
+                );
+              })}
             </div>
           </section>
         ))}
